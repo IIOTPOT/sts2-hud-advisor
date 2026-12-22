@@ -1,0 +1,25 @@
+{
+  "character": "Regent",
+  "act": 1,
+  "floor": 1,
+  "hp": null,
+  "maxHp": null,
+  "gold": null,
+  "deck": [
+    "Strike",
+    "Strike",
+    "Strike",
+    "Strike",
+    "Defend",
+    "Defend",
+    "Defend",
+    "Defend",
+    "Falling Star",
+    "Venerate"
+  ],
+  "relics": [],
+  "acceptedRewards": [],
+  "notes": [
+    "Edit this file if you picked rewards before starting the HUD."
+  ]
+}

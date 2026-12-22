@@ -1,0 +1,1331 @@
+{
+  "notes": "card_reward clean-repro authored from real capture (.debug-captures/reward-follow-predator-prepared.json ocrText, conf 85). Ground truth Follow Through / Predator / Prepared, confident pick. Locks correct behavior; suppression fix must leave this byte-identical (all picks body-supported, not in suppression set). quick-260608-o8m. v0.111.1 rebuild: Follow Through удалена из игры (нет ни класса в sts2.dll, ни строк), её OCR-текст теперь нечётко сопоставляется со Spite (80); пик сдвинулся на Predator. Codex-база (a10:SILENT): Prepared берут в 41% против Predator 5.5% → пик Prepared. Пропуск на данных (2026-12-19): пик Prepared не изменился; акт 1, сообщество пропускает такой набор ~52%, с контекстом ~20% < порога акта 1 (75%); skipThreshold 4.2→4.7 = score, при котором пропуск сравнялся бы с порогом; добавлено поле skipModel. Контекст Codex (2026-12-19, data/codex-context.json, a10:SILENT): пик Prepared не изменился. У Prepared и Predator есть контекстные данные — их ручные правила (роль, discard-пакет, синергия реликвии) заменены поправкой по данным: Prepared 9.4→7.3 (тир S→A), Predator 7.2→2.8 (без ручных +2.5 урон/+0.6 добор/+1 реликвия). Spite (ложное OCR-сопоставление удалённой Follow Through) в таблицах нет — остаётся на ручных правилах, 5.4, и обходит Predator. Пропуск по-прежнему на общей модели (не у всех карт есть клетки), skipThreshold 4.7→5.3. Причины по-русски (2026-12-20): ranked[].reasons теперь переведены в оценщике, исходные английские коды — в новом поле reasonCodes; оценки и порядок не изменились. «Чего не хватает колоде» (2026-12-20, data/deck-role-effects.json): в advice добавлен deckProfile (профиль колоды по ролям); оценки и причины не изменились (ни одно подтверждённое правило не сработало). Связки и пакеты (2026-12-20, src/advisor/synergy.js): Prepared — включатель пакета «сброс и Sly», в колоде уже есть Dagger Throw → причина «в пакет «сброс и Sly»: уже есть Dagger Throw» и бонус собранности +0.2 логита (+0.3 балла), 7.3→7.6; пик Prepared не изменился, contextSkip 0.504→0.464.",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "Slay the Spire 2\n[v0.103.3] (2026.05.29)\nTESTSEED00\nThrough\nWith 5 more cards left over Deal 15 damage.\namong the held ones it hits Brings 2 cards the turn after.\nonce more.\nSkip\nCoe CeCe y rr yy\nS - — e ae\n© g% gQ - & & [v0.103.3] (2026.05.29)\nTESTSEED0O\n“Ze Through Z\n, \\¢)\noom Se . Awe\nmeni s J SS i\n| a y ‘ f\nf attack Attack | Skill :\nDeal 7 damage.\nWith 5 more cards left over Deal 15 damage. Draw 1, then\namong the held ones it hits Brings 2 cards the turn after. discard 1.\nonce more.\nSkip\nLO ,\nSlay the Spire 2\n106\nods\nJAX\n[v0.103.3] (2026.05.29)\nTESTSEED00\nOS e@ KOC\nThrough\n|\nlt\n))\nat\ni\nA\n(Taz\na\nAttack\nAttack\nSkill\nDeal 7 damage.\nWith 5 more cards left over\nDeal 15 damage.\nDraw 1, then\namong the held ones it hits\nBrings 2 cards the turn after\ndiscard 1.\nonce more.\ne\nSk\nip\nSlay the Spire 2\n47/70\n106\n12\n19\n[vO.103.3] (2026.05.29)\nTESTSEED00\nChoose a Card\nFollow Through\nPredator\nPrepared\nAttack\nAttack\nSkill\nDeal 7 damage.\nDeal 15 damage.\nDraw 1, then\nWith 5 more cards left over\namong tne held ones it hits\nBrings 2 cards the turn after.\ndiscard 1.\nonce more.\n47/5\nSkip",
+      "confidence": 85,
+      "lines": [
+        {
+          "text": "Slay the Spire 2",
+          "conf": 85,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "[v0.103.3] (2026.05.29)",
+          "conf": 85,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "TESTSEED00",
+          "conf": 85,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "Through",
+          "conf": 85,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "With 5 more cards left over Deal 15 damage.",
+          "conf": 85,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "among the held ones it hits Brings 2 cards the turn after.",
+          "conf": 85,
+          "top": 120,
+          "left": 0
+        },
+        {
+          "text": "once more.",
+          "conf": 85,
+          "top": 144,
+          "left": 0
+        },
+        {
+          "text": "Skip",
+          "conf": 85,
+          "top": 168,
+          "left": 0
+        },
+        {
+          "text": "Coe CeCe y rr yy",
+          "conf": 85,
+          "top": 192,
+          "left": 0
+        },
+        {
+          "text": "S - — e ae",
+          "conf": 85,
+          "top": 216,
+          "left": 0
+        },
+        {
+          "text": "© g% gQ - & & [v0.103.3] (2026.05.29)",
+          "conf": 85,
+          "top": 240,
+          "left": 0
+        },
+        {
+          "text": "TESTSEED0O",
+          "conf": 85,
+          "top": 264,
+          "left": 0
+        },
+        {
+          "text": "“Ze Through Z",
+          "conf": 85,
+          "top": 288,
+          "left": 0
+        },
+        {
+          "text": ", \\¢)",
+          "conf": 85,
+          "top": 312,
+          "left": 0
+        },
+        {
+          "text": "oom Se . Awe",
+          "conf": 85,
+          "top": 336,
+          "left": 0
+        },
+        {
+          "text": "meni s J SS i",
+          "conf": 85,
+          "top": 360,
+          "left": 0
+        },
+        {
+          "text": "| a y ‘ f",
+          "conf": 85,
+          "top": 384,
+          "left": 0
+        },
+        {
+          "text": "f attack Attack | Skill :",
+          "conf": 85,
+          "top": 408,
+          "left": 0
+        },
+        {
+          "text": "Deal 7 damage.",
+          "conf": 85,
+          "top": 432,
+          "left": 0
+        },
+        {
+          "text": "With 5 more cards left over Deal 15 damage. Draw 1, then",
+          "conf": 85,
+          "top": 456,
+          "left": 0
+        },
+        {
+          "text": "among the held ones it hits Brings 2 cards the turn after. discard 1.",
+          "conf": 85,
+          "top": 480,
+          "left": 0
+        },
+        {
+          "text": "once more.",
+          "conf": 85,
+          "top": 504,
+          "left": 0
+        },
+        {
+          "text": "Skip",
+          "conf": 85,
+          "top": 528,
+          "left": 0
+        },
+        {
+          "text": "LO ,",
+          "conf": 85,
+          "top": 552,
+          "left": 0
+        },
+        {
+          "text": "Slay the Spire 2",
+          "conf": 85,
+          "top": 576,
+          "left": 0
+        },
+        {
+          "text": "106",
+          "conf": 85,
+          "top": 600,
+          "left": 0
+        },
+        {
+          "text": "ods",
+          "conf": 85,
+          "top": 624,
+          "left": 0
+        },
+        {
+          "text": "JAX",
+          "conf": 85,
+          "top": 648,
+          "left": 0
+        },
+        {
+          "text": "[v0.103.3] (2026.05.29)",
+          "conf": 85,
+          "top": 672,
+          "left": 0
+        },
+        {
+          "text": "TESTSEED00",
+          "conf": 85,
+          "top": 696,
+          "left": 0
+        },
+        {
+          "text": "OS e@ KOC",
+          "conf": 85,
+          "top": 720,
+          "left": 0
+        },
+        {
+          "text": "Through",
+          "conf": 85,
+          "top": 744,
+          "left": 0
+        },
+        {
+          "text": "|",
+          "conf": 85,
+          "top": 768,
+          "left": 0
+        },
+        {
+          "text": "lt",
+          "conf": 85,
+          "top": 792,
+          "left": 0
+        },
+        {
+          "text": "))",
+          "conf": 85,
+          "top": 816,
+          "left": 0
+        },
+        {
+          "text": "at",
+          "conf": 85,
+          "top": 840,
+          "left": 0
+        },
+        {
+          "text": "i",
+          "conf": 85,
+          "top": 864,
+          "left": 0
+        },
+        {
+          "text": "A",
+          "conf": 85,
+          "top": 888,
+          "left": 0
+        },
+        {
+          "text": "(Taz",
+          "conf": 85,
+          "top": 912,
+          "left": 0
+        },
+        {
+          "text": "a",
+          "conf": 85,
+          "top": 936,
+          "left": 0
+        },
+        {
+          "text": "Attack",
+          "conf": 85,
+          "top": 960,
+          "left": 0
+        },
+        {
+          "text": "Attack",
+          "conf": 85,
+          "top": 984,
+          "left": 0
+        },
+        {
+          "text": "Skill",
+          "conf": 85,
+          "top": 1008,
+          "left": 0
+        },
+        {
+          "text": "Deal 7 damage.",
+          "conf": 85,
+          "top": 1032,
+          "left": 0
+        },
+        {
+          "text": "With 5 more cards left over",
+          "conf": 85,
+          "top": 1056,
+          "left": 0
+        },
+        {
+          "text": "Deal 15 damage.",
+          "conf": 85,
+          "top": 1080,
+          "left": 0
+        },
+        {
+          "text": "Draw 1, then",
+          "conf": 85,
+          "top": 1104,
+          "left": 0
+        },
+        {
+          "text": "among the held ones it hits",
+          "conf": 85,
+          "top": 1128,
+          "left": 0
+        },
+        {
+          "text": "Brings 2 cards the turn after",
+          "conf": 85,
+          "top": 1152,
+          "left": 0
+        },
+        {
+          "text": "discard 1.",
+          "conf": 85,
+          "top": 1176,
+          "left": 0
+        },
+        {
+          "text": "once more.",
+          "conf": 85,
+          "top": 1200,
+          "left": 0
+        },
+        {
+          "text": "e",
+          "conf": 85,
+          "top": 1224,
+          "left": 0
+        },
+        {
+          "text": "Sk",
+          "conf": 85,
+          "top": 1248,
+          "left": 0
+        },
+        {
+          "text": "ip",
+          "conf": 85,
+          "top": 1272,
+          "left": 0
+        },
+        {
+          "text": "Slay the Spire 2",
+          "conf": 85,
+          "top": 1296,
+          "left": 0
+        },
+        {
+          "text": "47/70",
+          "conf": 85,
+          "top": 1320,
+          "left": 0
+        },
+        {
+          "text": "106",
+          "conf": 85,
+          "top": 1344,
+          "left": 0
+        },
+        {
+          "text": "12",
+          "conf": 85,
+          "top": 1368,
+          "left": 0
+        },
+        {
+          "text": "19",
+          "conf": 85,
+          "top": 1392,
+          "left": 0
+        },
+        {
+          "text": "[vO.103.3] (2026.05.29)",
+          "conf": 85,
+          "top": 1416,
+          "left": 0
+        },
+        {
+          "text": "TESTSEED00",
+          "conf": 85,
+          "top": 1440,
+          "left": 0
+        },
+        {
+          "text": "Choose a Card",
+          "conf": 85,
+          "top": 1464,
+          "left": 0
+        },
+        {
+          "text": "Follow Through",
+          "conf": 85,
+          "top": 1488,
+          "left": 0
+        },
+        {
+          "text": "Predator",
+          "conf": 85,
+          "top": 1512,
+          "left": 0
+        },
+        {
+          "text": "Prepared",
+          "conf": 85,
+          "top": 1536,
+          "left": 0
+        },
+        {
+          "text": "Attack",
+          "conf": 85,
+          "top": 1560,
+          "left": 0
+        },
+        {
+          "text": "Attack",
+          "conf": 85,
+          "top": 1584,
+          "left": 0
+        },
+        {
+          "text": "Skill",
+          "conf": 85,
+          "top": 1608,
+          "left": 0
+        },
+        {
+          "text": "Deal 7 damage.",
+          "conf": 85,
+          "top": 1632,
+          "left": 0
+        },
+        {
+          "text": "Deal 15 damage.",
+          "conf": 85,
+          "top": 1656,
+          "left": 0
+        },
+        {
+          "text": "Draw 1, then",
+          "conf": 85,
+          "top": 1680,
+          "left": 0
+        },
+        {
+          "text": "With 5 more cards left over",
+          "conf": 85,
+          "top": 1704,
+          "left": 0
+        },
+        {
+          "text": "among tne held ones it hits",
+          "conf": 85,
+          "top": 1728,
+          "left": 0
+        },
+        {
+          "text": "Brings 2 cards the turn after.",
+          "conf": 85,
+          "top": 1752,
+          "left": 0
+        },
+        {
+          "text": "discard 1.",
+          "conf": 85,
+          "top": 1776,
+          "left": 0
+        },
+        {
+          "text": "once more.",
+          "conf": 85,
+          "top": 1800,
+          "left": 0
+        },
+        {
+          "text": "47/5",
+          "conf": 85,
+          "top": 1824,
+          "left": 0
+        },
+        {
+          "text": "Skip",
+          "conf": 85,
+          "top": 1848,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Silent",
+      "act": 1,
+      "floor": 12,
+      "hp": 47,
+      "maxHp": 70,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Dagger Throw",
+        "Survivor",
+        "Neutralize",
+        "Backflip",
+        "Deflect"
+      ],
+      "relics": [
+        "Ring of the Snake",
+        "Neow's Bones",
+        "Small Capsule",
+        "Regal Pillow",
+        "Neow's Torment",
+        "Blood Vial"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "card_reward",
+    "confidence": 89,
+    "advice": {
+      "recommendation": "Возьми Prepared",
+      "detail": "Prepared: тир A. берут в 41%, винрейт +3%; в пакет «сброс и Sly»: уже есть Dagger Throw.",
+      "pick": "Prepared",
+      "alternative": "Spite (5.4, C)",
+      "ranked": [
+        {
+          "card": {
+            "id": "CARD.PREPARED",
+            "key": "PREPARED",
+            "name": "Prepared",
+            "class": "Unknown",
+            "mechanicTags": [
+              "draw",
+              "discard"
+            ],
+            "effectTags": [
+              "draw"
+            ],
+            "textSignals": [
+              "discardOrSly",
+              "discard",
+              "drawsCards",
+              "drawWord",
+              "roleDraw"
+            ],
+            "textNumbers": {
+              "draw": 1
+            },
+            "assemblyType": "Prepared",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "draw",
+              "discard"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.49,
+            "priorSource": "auto",
+            "type": "Skill",
+            "baseScore": 6,
+            "tier": "B",
+            "roles": [
+              "draw"
+            ],
+            "archetypes": [
+              "discard"
+            ],
+            "confidence": 0.49
+          },
+          "score": 7.6,
+          "tier": "A",
+          "breakdown": {
+            "basePrior": 7.3,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 0,
+            "synergy": 0.3
+          },
+          "reasons": [
+            "берут в 41%, винрейт +3%",
+            "в пакет «сброс и Sly»: уже есть Dagger Throw"
+          ],
+          "reasonCodes": [
+            "берут в 41%, винрейт +3%",
+            "в пакет «сброс и Sly»: уже есть Dagger Throw"
+          ],
+          "community": {
+            "slice": "a10:SILENT",
+            "pickRate": 40.5,
+            "lift": 2.6,
+            "liftN": 100598,
+            "offered": 284766,
+            "base": 7.3,
+            "priorBase": 6
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.403,
+            "overallRate": 0.4,
+            "actDelta": 0.016,
+            "pairDelta": 0,
+            "scoreAdjust": 0,
+            "actScore": 0,
+            "plus": null,
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.SPITE",
+            "key": "SPITE",
+            "name": "Spite",
+            "class": "Unknown",
+            "mechanicTags": [
+              "damage"
+            ],
+            "effectTags": [
+              "damage"
+            ],
+            "textSignals": [
+              "hpLoss",
+              "roleDamage"
+            ],
+            "assemblyType": "Spite",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "damage"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.41,
+            "priorSource": "auto",
+            "type": "Attack",
+            "baseScore": 5.8,
+            "tier": "B",
+            "roles": [
+              "damage"
+            ],
+            "archetypes": [],
+            "confidence": 0.41
+          },
+          "score": 5.4,
+          "tier": "C",
+          "breakdown": {
+            "basePrior": 2.9,
+            "roleNeed": 2.5,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0
+          },
+          "reasons": [
+            "берут в 2%, винрейт +2%",
+            "ранней колоде всё ещё нужен стабильный урон"
+          ],
+          "reasonCodes": [
+            "берут в 2%, винрейт +2%",
+            "early deck still needs reliable damage"
+          ],
+          "community": {
+            "slice": "a10:SILENT",
+            "pickRate": 2.3,
+            "lift": 2.4,
+            "liftN": 30,
+            "offered": 967,
+            "base": 2.9,
+            "priorBase": 5.8
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.PREDATOR",
+            "key": "PREDATOR",
+            "name": "Predator",
+            "class": "Unknown",
+            "mechanicTags": [
+              "damage",
+              "draw"
+            ],
+            "effectTags": [
+              "damage"
+            ],
+            "textSignals": [
+              "drawsCards",
+              "nextTurn",
+              "roleDamage",
+              "roleDraw"
+            ],
+            "textNumbers": {
+              "draw": 2
+            },
+            "assemblyType": "Predator",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "damage",
+              "draw"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.49,
+            "priorSource": "auto",
+            "type": "Skill",
+            "baseScore": 6.6,
+            "tier": "B",
+            "roles": [
+              "damage",
+              "draw"
+            ],
+            "archetypes": [],
+            "confidence": 0.49
+          },
+          "score": 2.8,
+          "tier": "D",
+          "breakdown": {
+            "basePrior": 3.1,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": -0.3
+          },
+          "reasons": [
+            "берут в 6%, винрейт −1%"
+          ],
+          "reasonCodes": [
+            "берут в 6%, винрейт −1%"
+          ],
+          "community": {
+            "slice": "a10:SILENT",
+            "pickRate": 5.5,
+            "lift": -1.2,
+            "liftN": 17632,
+            "offered": 267610,
+            "base": 3.1,
+            "priorBase": 6.6
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.108,
+            "overallRate": 0.08,
+            "actDelta": 0.33,
+            "pairDelta": -0.491,
+            "scoreAdjust": -0.3,
+            "actScore": 0.5,
+            "plus": null,
+            "minus": "R:BLOOD_VIAL"
+          }
+        }
+      ],
+      "skipReasons": [],
+      "skipThreshold": 5.3,
+      "skipModel": {
+        "source": "community",
+        "bar": 0.75,
+        "communitySkip": 0.517,
+        "contextSkip": 0.464,
+        "threshold": 5.3,
+        "pickRates": [
+          40.5,
+          2.3,
+          5.5
+        ]
+      },
+      "deckProfile": {
+        "size": 14,
+        "basic": 9,
+        "damage": 2,
+        "aoe": 0,
+        "block": 8,
+        "blockShare": 0.57,
+        "scaling": 0,
+        "draw": 2,
+        "upgraded": 0,
+        "upgradedShare": 0,
+        "cycleLength": 2.4
+      },
+      "confidence": 78
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.PREDATOR",
+        "name": "Predator",
+        "type": "Skill",
+        "class": "Unknown",
+        "confidence": 100,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.PREPARED",
+        "name": "Prepared",
+        "type": "Skill",
+        "class": "Unknown",
+        "confidence": 100,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.SPITE",
+        "name": "Spite",
+        "type": "Attack",
+        "class": "Unknown",
+        "confidence": 80,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": {
+      "title": "Colorful Philosophers",
+      "confidence": 90
+    },
+    "observed": {
+      "hp": 47,
+      "maxHp": 70,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "Slay the Spire 2\n[v0.103.3] (2026.05.29)\nTESTSEED00\nThrough\nWith 5 more cards left over Deal 15 damage.\namong the held ones it hits Brings 2 cards the turn after.\nonce more.\nSkip\nCoe CeCe y rr yy\nS - — e ae\n© g% gQ - & & [v0.103.3] (2026.05.29)\nTESTSEED0O\n“Ze Through Z\n, \\¢)\noom Se . Awe\nmeni s J SS i\n| a y ‘ f\nf attack Attack | Skill :\nDeal 7 damage.\nWith 5 more cards left over Deal 15 damage. Draw 1, then\namong the held ones it hits Brings 2 cards the turn after. discard 1.\nonce more.\nSkip\nLO ,\nSlay the Spire 2\n106\nods\nJAX\n[v0.103.3] (2026.05.29)\nTESTSEED00\nOS e@ KOC\nThrough\n|\nlt\n))\nat\ni\nA\n(Taz\na\nAttack\nAttack\nSkill\nDeal 7 damage.\nWith 5 more cards left over\nDeal 15 damage.\nDraw 1, then\namong the held ones it hits\nBrings 2 cards the turn after\ndiscard 1.\nonce more.\ne\nSk\nip\nSlay the Spire 2\n47/70\n106\n12\n19\n[vO.103.3] (2026.05.29)\nTESTSEED00\nChoose a Card\nFollow Through\nPredator\nPrepared\nAttack\nAttack\nSkill\nDeal 7 damage.\nDeal 15 damage.\nDraw 1, then\nWith 5 more cards left over\namong tne held ones it hits\nBrings 2 cards the turn after.\ndiscard 1.\nonce more.\n47/5\nSkip",
+    "ocrLines": [
+      {
+        "text": "Slay the Spire 2",
+        "conf": 85,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "[v0.103.3] (2026.05.29)",
+        "conf": 85,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "TESTSEED00",
+        "conf": 85,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "Through",
+        "conf": 85,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "With 5 more cards left over Deal 15 damage.",
+        "conf": 85,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "among the held ones it hits Brings 2 cards the turn after.",
+        "conf": 85,
+        "top": 120,
+        "left": 0
+      },
+      {
+        "text": "once more.",
+        "conf": 85,
+        "top": 144,
+        "left": 0
+      },
+      {
+        "text": "Skip",
+        "conf": 85,
+        "top": 168,
+        "left": 0
+      },
+      {
+        "text": "Coe CeCe y rr yy",
+        "conf": 85,
+        "top": 192,
+        "left": 0
+      },
+      {
+        "text": "S - — e ae",
+        "conf": 85,
+        "top": 216,
+        "left": 0
+      },
+      {
+        "text": "© g% gQ - & & [v0.103.3] (2026.05.29)",
+        "conf": 85,
+        "top": 240,
+        "left": 0
+      },
+      {
+        "text": "TESTSEED0O",
+        "conf": 85,
+        "top": 264,
+        "left": 0
+      },
+      {
+        "text": "“Ze Through Z",
+        "conf": 85,
+        "top": 288,
+        "left": 0
+      },
+      {
+        "text": ", \\¢)",
+        "conf": 85,
+        "top": 312,
+        "left": 0
+      },
+      {
+        "text": "oom Se . Awe",
+        "conf": 85,
+        "top": 336,
+        "left": 0
+      },
+      {
+        "text": "meni s J SS i",
+        "conf": 85,
+        "top": 360,
+        "left": 0
+      },
+      {
+        "text": "| a y ‘ f",
+        "conf": 85,
+        "top": 384,
+        "left": 0
+      },
+      {
+        "text": "f attack Attack | Skill :",
+        "conf": 85,
+        "top": 408,
+        "left": 0
+      },
+      {
+        "text": "Deal 7 damage.",
+        "conf": 85,
+        "top": 432,
+        "left": 0
+      },
+      {
+        "text": "With 5 more cards left over Deal 15 damage. Draw 1, then",
+        "conf": 85,
+        "top": 456,
+        "left": 0
+      },
+      {
+        "text": "among the held ones it hits Brings 2 cards the turn after. discard 1.",
+        "conf": 85,
+        "top": 480,
+        "left": 0
+      },
+      {
+        "text": "once more.",
+        "conf": 85,
+        "top": 504,
+        "left": 0
+      },
+      {
+        "text": "Skip",
+        "conf": 85,
+        "top": 528,
+        "left": 0
+      },
+      {
+        "text": "LO ,",
+        "conf": 85,
+        "top": 552,
+        "left": 0
+      },
+      {
+        "text": "Slay the Spire 2",
+        "conf": 85,
+        "top": 576,
+        "left": 0
+      },
+      {
+        "text": "106",
+        "conf": 85,
+        "top": 600,
+        "left": 0
+      },
+      {
+        "text": "ods",
+        "conf": 85,
+        "top": 624,
+        "left": 0
+      },
+      {
+        "text": "JAX",
+        "conf": 85,
+        "top": 648,
+        "left": 0
+      },
+      {
+        "text": "[v0.103.3] (2026.05.29)",
+        "conf": 85,
+        "top": 672,
+        "left": 0
+      },
+      {
+        "text": "TESTSEED00",
+        "conf": 85,
+        "top": 696,
+        "left": 0
+      },
+      {
+        "text": "OS e@ KOC",
+        "conf": 85,
+        "top": 720,
+        "left": 0
+      },
+      {
+        "text": "Through",
+        "conf": 85,
+        "top": 744,
+        "left": 0
+      },
+      {
+        "text": "|",
+        "conf": 85,
+        "top": 768,
+        "left": 0
+      },
+      {
+        "text": "lt",
+        "conf": 85,
+        "top": 792,
+        "left": 0
+      },
+      {
+        "text": "))",
+        "conf": 85,
+        "top": 816,
+        "left": 0
+      },
+      {
+        "text": "at",
+        "conf": 85,
+        "top": 840,
+        "left": 0
+      },
+      {
+        "text": "i",
+        "conf": 85,
+        "top": 864,
+        "left": 0
+      },
+      {
+        "text": "A",
+        "conf": 85,
+        "top": 888,
+        "left": 0
+      },
+      {
+        "text": "(Taz",
+        "conf": 85,
+        "top": 912,
+        "left": 0
+      },
+      {
+        "text": "a",
+        "conf": 85,
+        "top": 936,
+        "left": 0
+      },
+      {
+        "text": "Attack",
+        "conf": 85,
+        "top": 960,
+        "left": 0
+      },
+      {
+        "text": "Attack",
+        "conf": 85,
+        "top": 984,
+        "left": 0
+      },
+      {
+        "text": "Skill",
+        "conf": 85,
+        "top": 1008,
+        "left": 0
+      },
+      {
+        "text": "Deal 7 damage.",
+        "conf": 85,
+        "top": 1032,
+        "left": 0
+      },
+      {
+        "text": "With 5 more cards left over",
+        "conf": 85,
+        "top": 1056,
+        "left": 0
+      },
+      {
+        "text": "Deal 15 damage.",
+        "conf": 85,
+        "top": 1080,
+        "left": 0
+      },
+      {
+        "text": "Draw 1, then",
+        "conf": 85,
+        "top": 1104,
+        "left": 0
+      },
+      {
+        "text": "among the held ones it hits",
+        "conf": 85,
+        "top": 1128,
+        "left": 0
+      },
+      {
+        "text": "Brings 2 cards the turn after",
+        "conf": 85,
+        "top": 1152,
+        "left": 0
+      },
+      {
+        "text": "discard 1.",
+        "conf": 85,
+        "top": 1176,
+        "left": 0
+      },
+      {
+        "text": "once more.",
+        "conf": 85,
+        "top": 1200,
+        "left": 0
+      },
+      {
+        "text": "e",
+        "conf": 85,
+        "top": 1224,
+        "left": 0
+      },
+      {
+        "text": "Sk",
+        "conf": 85,
+        "top": 1248,
+        "left": 0
+      },
+      {
+        "text": "ip",
+        "conf": 85,
+        "top": 1272,
+        "left": 0
+      },
+      {
+        "text": "Slay the Spire 2",
+        "conf": 85,
+        "top": 1296,
+        "left": 0
+      },
+      {
+        "text": "47/70",
+        "conf": 85,
+        "top": 1320,
+        "left": 0
+      },
+      {
+        "text": "106",
+        "conf": 85,
+        "top": 1344,
+        "left": 0
+      },
+      {
+        "text": "12",
+        "conf": 85,
+        "top": 1368,
+        "left": 0
+      },
+      {
+        "text": "19",
+        "conf": 85,
+        "top": 1392,
+        "left": 0
+      },
+      {
+        "text": "[vO.103.3] (2026.05.29)",
+        "conf": 85,
+        "top": 1416,
+        "left": 0
+      },
+      {
+        "text": "TESTSEED00",
+        "conf": 85,
+        "top": 1440,
+        "left": 0
+      },
+      {
+        "text": "Choose a Card",
+        "conf": 85,
+        "top": 1464,
+        "left": 0
+      },
+      {
+        "text": "Follow Through",
+        "conf": 85,
+        "top": 1488,
+        "left": 0
+      },
+      {
+        "text": "Predator",
+        "conf": 85,
+        "top": 1512,
+        "left": 0
+      },
+      {
+        "text": "Prepared",
+        "conf": 85,
+        "top": 1536,
+        "left": 0
+      },
+      {
+        "text": "Attack",
+        "conf": 85,
+        "top": 1560,
+        "left": 0
+      },
+      {
+        "text": "Attack",
+        "conf": 85,
+        "top": 1584,
+        "left": 0
+      },
+      {
+        "text": "Skill",
+        "conf": 85,
+        "top": 1608,
+        "left": 0
+      },
+      {
+        "text": "Deal 7 damage.",
+        "conf": 85,
+        "top": 1632,
+        "left": 0
+      },
+      {
+        "text": "Deal 15 damage.",
+        "conf": 85,
+        "top": 1656,
+        "left": 0
+      },
+      {
+        "text": "Draw 1, then",
+        "conf": 85,
+        "top": 1680,
+        "left": 0
+      },
+      {
+        "text": "With 5 more cards left over",
+        "conf": 85,
+        "top": 1704,
+        "left": 0
+      },
+      {
+        "text": "among tne held ones it hits",
+        "conf": 85,
+        "top": 1728,
+        "left": 0
+      },
+      {
+        "text": "Brings 2 cards the turn after.",
+        "conf": 85,
+        "top": 1752,
+        "left": 0
+      },
+      {
+        "text": "discard 1.",
+        "conf": 85,
+        "top": 1776,
+        "left": 0
+      },
+      {
+        "text": "once more.",
+        "conf": 85,
+        "top": 1800,
+        "left": 0
+      },
+      {
+        "text": "47/5",
+        "conf": 85,
+        "top": 1824,
+        "left": 0
+      },
+      {
+        "text": "Skip",
+        "conf": 85,
+        "top": 1848,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

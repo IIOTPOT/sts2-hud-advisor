@@ -1,0 +1,162 @@
+{
+  "schema": "sts-hud-bridge/0.3.3",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.2.0"
+  },
+  "affects_gameplay": false,
+  "inRun": true,
+  "screen": "NMerchantInventory",
+  "shop": {
+    "cards": [],
+    "relics": [],
+    "potions": [
+      {
+        "id": "POTION.FOUL_POTION",
+        "name": "loc:Foul Potion",
+        "cost": 48,
+        "affordable": true
+      },
+      {
+        "id": "POTION.BLOCK_POTION",
+        "name": "loc:Block Potion",
+        "cost": 50,
+        "affordable": true
+      }
+    ],
+    "cardRemoval": {
+      "available": false,
+      "cost": 75
+    }
+  },
+  "screenType": "shop",
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": "loc:Ironclad",
+    "act": 1,
+    "floor": 3,
+    "totalFloor": 3,
+    "ascension": 0,
+    "room": "Monster",
+    "hp": 62,
+    "maxHp": 80,
+    "gold": 300,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "loc:Bash",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD",
+        "name": "loc:Burning Blood"
+      }
+    ],
+    "potions": [
+      {
+        "id": "POTION.FIRE_POTION",
+        "name": "loc:Fire Potion"
+      },
+      {
+        "id": "POTION.WEAK_POTION",
+        "name": "loc:Weak Potion"
+      },
+      {
+        "id": "POTION.SPEED_POTION",
+        "name": "loc:Speed Potion"
+      }
+    ],
+    "potionSlots": 3
+  },
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 1
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STS2 — Settings &amp; Diagnostics</title>
+    <link rel="stylesheet" href="./panel.css" />
+  </head>
+  <body>
+    <main class="panel-shell">
+      <section class="card">
+        <h2 id="diag-title" data-text="p_diag">Diagnostics</h2>
+        <div id="diagnostics" class="diag-grid">
+          <div class="diag-row"><span class="diag-label">Tesseract</span><span class="diag-value" id="diag-tesseract">—</span></div>
+          <div class="diag-row"><span class="diag-label">Swift</span><span class="diag-value" id="diag-swift">—</span></div>
+          <div class="diag-row"><span class="diag-label" id="diag-screen-label">Screen Recording</span><span class="diag-value" id="diag-screenRecording">—</span></div>
+          <div class="diag-row"><span class="diag-label" id="diag-access-label">Accessibility</span><span class="diag-value" id="diag-accessibility">—</span></div>
+          <div class="diag-row"><span class="diag-label" id="diag-window-label" data-text="p_window">Game window</span><span class="diag-value" id="diag-gameWindow">—</span></div>
+          <div class="diag-row"><span class="diag-label" id="diag-save-label" data-text="p_save">Save file</span><span class="diag-value" id="diag-savePath">—</span></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 id="settings-title" data-text="p_settings">Settings</h2>
+        <form id="settings-form">
+          <label class="field">
+            <span id="field-width" data-text="p_width">Overlay width</span>
+            <input type="number" id="overlay-width" min="300" max="1200" step="1" />
+          </label>
+          <label class="field">
+            <span id="field-height" data-text="p_height">Overlay height</span>
+            <input type="number" id="overlay-height" min="170" max="900" step="1" />
+          </label>
+          <label class="field">
+            <span id="field-opacity" data-text="p_opacity">Opacity</span>
+            <input type="number" id="overlay-opacity" min="0.1" max="1" step="0.01" />
+          </label>
+          <label class="field">
+            <span id="field-language" data-text="p_language">Language</span>
+            <select id="language">
+              <option value="en">English</option>
+              <option value="ru">Русский</option>
+            </select>
+          </label>
+          <label class="field">
+            <span id="field-tesseract" data-text="p_tesseract">Tesseract path</span>
+            <input type="text" id="tool-tesseract" placeholder="auto" />
+          </label>
+          <label class="field">
+            <span id="field-swift" data-text="p_swift">Swift path</span>
+            <input type="text" id="tool-swift" placeholder="auto" />
+          </label>
+          <label class="field field-checkbox">
+            <input type="checkbox" id="telemetry-enabled" />
+            <span id="field-telemetry" data-text="p_telemetry">Enable telemetry (opt-in)</span>
+          </label>
+          <p class="telemetry-note" id="telemetry-note" data-text="p_telemetryNote">Telemetry is OFF by default. When enabled, anonymous reward-screen decisions are recorded locally (on this computer only, nothing is sent over the network): screen type, recommended and accepted card, tier. The data goes nowhere and is only used to evaluate advice quality. The file stays local; turn the option off and recording stops completely.</p>
+          <div class="actions">
+            <button type="submit" id="save-button" data-text="p_saveButton">Save</button>
+            <span id="settings-status" class="settings-status"></span>
+          </div>
+        </form>
+      </section>
+    </main>
+    <script src="./strings.js"></script>
+    <script src="./panel.js"></script>
+  </body>
+</html>

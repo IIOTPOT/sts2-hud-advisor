@@ -1,0 +1,690 @@
+{
+  "notes": "card_reward из шумного full-window OCR (low confidence) — test/ocr-smoke.test.js Codex-база (a10:IRONCLAD): Tremble (26%) обгоняет Setup Strike (9%) → пик Tremble. Пропуск на данных (2026-12-19): пик Tremble не изменился; акт 1, набор пропускают ~46%, с контекстом ~28% < 75%; skipThreshold 4.2→0.8; добавлено поле skipModel. Контекст Codex (2026-12-19, a10:IRONCLAD): пик Tremble не изменился. Ручные правила (дебаффы, Bash+Vulnerable, урон, блок) заменены данными: Tremble 7.5→6.5 (тир A→B), Blood Wall (5.3) обгоняет Setup Strike (4.6) — в акте 1 при стартовой колоде их берут в 24% и 17%. Пропуск по клеткам (source context): ~22%, skipThreshold 0.8→1.9. Причины по-русски (2026-12-20): ranked[].reasons теперь переведены в оценщике, исходные английские коды — в новом поле reasonCodes; оценки и порядок не изменились. «Чего не хватает колоде» (2026-12-20, data/deck-role-effects.json): в advice добавлен deckProfile (профиль колоды по ролям). Акт 1, стартовая колода: у Setup Strike «колоде не хватает быстрого урона: 1 из 10 карт» (+0.15 логита → 4.6→4.8); пик Tremble и порядок не изменились, skipThreshold 1.9→1.8.",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      & Gx/20 Ou owe\n      Skil\n      Lose 2 HP.\n      Gain 16 Block.\n      OOO\n      es Om ome LQ\n      = ‘©\n      6\n      e Samsila © UE rremble ~ Ssleoa\\walll\n      Gain 2 Strength this turn. Exhaust. Gain 16 Block.\n      = YW\n      & G68/80\n      ow eae\n      5Oe\n      NS\n      —\n      ——\n      Ar\n      Attack\n      ill\n      Gain 2 Strength this turn.\n    ",
+      "confidence": 59,
+      "lines": [
+        {
+          "text": "",
+          "conf": 59,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      & Gx/20 Ou owe",
+          "conf": 59,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Skil",
+          "conf": 59,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Lose 2 HP.",
+          "conf": 59,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      Gain 16 Block.",
+          "conf": 59,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "      OOO",
+          "conf": 59,
+          "top": 120,
+          "left": 0
+        },
+        {
+          "text": "      es Om ome LQ",
+          "conf": 59,
+          "top": 144,
+          "left": 0
+        },
+        {
+          "text": "      = ‘©",
+          "conf": 59,
+          "top": 168,
+          "left": 0
+        },
+        {
+          "text": "      6",
+          "conf": 59,
+          "top": 192,
+          "left": 0
+        },
+        {
+          "text": "      e Samsila © UE rremble ~ Ssleoa\\walll",
+          "conf": 59,
+          "top": 216,
+          "left": 0
+        },
+        {
+          "text": "      Gain 2 Strength this turn. Exhaust. Gain 16 Block.",
+          "conf": 59,
+          "top": 240,
+          "left": 0
+        },
+        {
+          "text": "      = YW",
+          "conf": 59,
+          "top": 264,
+          "left": 0
+        },
+        {
+          "text": "      & G68/80",
+          "conf": 59,
+          "top": 288,
+          "left": 0
+        },
+        {
+          "text": "      ow eae",
+          "conf": 59,
+          "top": 312,
+          "left": 0
+        },
+        {
+          "text": "      5Oe",
+          "conf": 59,
+          "top": 336,
+          "left": 0
+        },
+        {
+          "text": "      NS",
+          "conf": 59,
+          "top": 360,
+          "left": 0
+        },
+        {
+          "text": "      —",
+          "conf": 59,
+          "top": 384,
+          "left": 0
+        },
+        {
+          "text": "      ——",
+          "conf": 59,
+          "top": 408,
+          "left": 0
+        },
+        {
+          "text": "      Ar",
+          "conf": 59,
+          "top": 432,
+          "left": 0
+        },
+        {
+          "text": "      Attack",
+          "conf": 59,
+          "top": 456,
+          "left": 0
+        },
+        {
+          "text": "      ill",
+          "conf": 59,
+          "top": 480,
+          "left": 0
+        },
+        {
+          "text": "      Gain 2 Strength this turn.",
+          "conf": 59,
+          "top": 504,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 59,
+          "top": 528,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Ironclad",
+      "act": 1,
+      "floor": 2,
+      "hp": 68,
+      "maxHp": 80,
+      "gold": 117,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Bash"
+      ],
+      "relics": [
+        "Burning Blood"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "card_reward",
+    "confidence": 62,
+    "advice": {
+      "recommendation": "Возьми Tremble",
+      "detail": "Tremble: тир B. берут в 26%, винрейт +1%.",
+      "pick": "Tremble",
+      "alternative": "Blood Wall (5.3, C)",
+      "ranked": [
+        {
+          "card": {
+            "id": "CARD.TREMBLE",
+            "key": "TREMBLE",
+            "name": "Tremble",
+            "class": "Ironclad",
+            "mechanicTags": [
+              "vulnerable"
+            ],
+            "effectTags": [
+              "vulnerable"
+            ],
+            "textSignals": [
+              "vulnerable",
+              "power"
+            ],
+            "assemblyType": "Tremble",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "vulnerable",
+              "debuff",
+              "exhaust"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.35,
+            "priorSource": "auto",
+            "type": "Skill",
+            "baseScore": 4,
+            "tier": "C",
+            "roles": [
+              "debuff"
+            ],
+            "archetypes": [
+              "vulnerable"
+            ],
+            "confidence": 0.35,
+            "cost": 1,
+            "summary": "Apply Vulnerable. Exhaust.",
+            "notes": "One-shot setup; usually lower priority."
+          },
+          "score": 6.5,
+          "tier": "B",
+          "breakdown": {
+            "basePrior": 6,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 0.5
+          },
+          "reasons": [
+            "берут в 26%, винрейт +1%"
+          ],
+          "reasonCodes": [
+            "берут в 26%, винрейт +1%"
+          ],
+          "community": {
+            "slice": "a10:IRONCLAD",
+            "pickRate": 26,
+            "lift": 1.1,
+            "liftN": 88362,
+            "offered": 322565,
+            "base": 6,
+            "priorBase": 4
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.376,
+            "overallRate": 0.308,
+            "actDelta": 0.302,
+            "pairDelta": 0,
+            "scoreAdjust": 0.5,
+            "actScore": 0.5,
+            "plus": null,
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.BLOOD_WALL",
+            "key": "BLOOD_WALL",
+            "name": "Blood Wall",
+            "class": "Ironclad",
+            "mechanicTags": [
+              "block",
+              "hp-cost"
+            ],
+            "effectTags": [
+              "hp-cost",
+              "block"
+            ],
+            "textSignals": [
+              "hpLoss",
+              "block",
+              "losesHp",
+              "hpCost",
+              "roleBlock"
+            ],
+            "assemblyType": "BloodWall",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "block",
+              "hp-cost"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.49,
+            "priorSource": "auto",
+            "type": "Skill",
+            "baseScore": 5,
+            "tier": "C",
+            "roles": [
+              "block"
+            ],
+            "archetypes": [],
+            "confidence": 0.49,
+            "cost": 2,
+            "summary": "Lose HP. Gain Block.",
+            "notes": "Efficient block if HP is stable; not a damage solve."
+          },
+          "score": 5.3,
+          "tier": "C",
+          "breakdown": {
+            "basePrior": 5.1,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 0.2
+          },
+          "reasons": [
+            "берут в 19%, винрейт −2%"
+          ],
+          "reasonCodes": [
+            "берут в 19%, винрейт −2%"
+          ],
+          "community": {
+            "slice": "a10:IRONCLAD",
+            "pickRate": 19.1,
+            "lift": -1.7,
+            "liftN": 63986,
+            "offered": 314666,
+            "base": 5.1,
+            "priorBase": 5
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.237,
+            "overallRate": 0.22,
+            "actDelta": 0.096,
+            "pairDelta": 0,
+            "scoreAdjust": 0.2,
+            "actScore": 0.2,
+            "plus": null,
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.SETUP_STRIKE",
+            "key": "SETUP_STRIKE",
+            "name": "Setup Strike",
+            "class": "Ironclad",
+            "mechanicTags": [
+              "damage",
+              "strength"
+            ],
+            "effectTags": [
+              "damage",
+              "strength",
+              "scaling"
+            ],
+            "textSignals": [
+              "strength",
+              "power",
+              "gainStrength",
+              "roleDamage",
+              "roleScaling"
+            ],
+            "assemblyType": "SetupStrike",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "damage",
+              "strength",
+              "scaling",
+              "tempo"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.49,
+            "priorSource": "auto",
+            "type": "Attack",
+            "baseScore": 5,
+            "tier": "B",
+            "roles": [
+              "damage",
+              "scaling"
+            ],
+            "archetypes": [
+              "strength"
+            ],
+            "confidence": 0.49,
+            "cost": 1,
+            "summary": "Deal damage. Gain Strength this turn.",
+            "notes": "Fine early damage, but temporary Strength needs attack density."
+          },
+          "score": 4.8,
+          "tier": "C",
+          "breakdown": {
+            "basePrior": 3.5,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 1.1,
+            "deckNeeds": 0.2
+          },
+          "reasons": [
+            "берут в 9%, винрейт −4%",
+            "колоде не хватает быстрого урона: 1 из 10 карт"
+          ],
+          "reasonCodes": [
+            "берут в 9%, винрейт −4%",
+            "колоде не хватает быстрого урона: 1 из 10 карт"
+          ],
+          "deckNeeds": [
+            {
+              "rule": "frontDamage",
+              "band": "1",
+              "delta": 0.151
+            }
+          ],
+          "community": {
+            "slice": "a10:IRONCLAD",
+            "pickRate": 8.7,
+            "lift": -4.4,
+            "liftN": 26578,
+            "offered": 294929,
+            "base": 3.5,
+            "priorBase": 5
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.166,
+            "overallRate": 0.093,
+            "actDelta": 0.658,
+            "pairDelta": 0,
+            "scoreAdjust": 1.1,
+            "actScore": 1.1,
+            "plus": null,
+            "minus": null
+          }
+        }
+      ],
+      "skipReasons": [],
+      "skipThreshold": 1.8,
+      "skipModel": {
+        "source": "context",
+        "bar": 0.5,
+        "communitySkip": 0.221,
+        "contextSkip": 0.216,
+        "threshold": 1.8,
+        "pickRates": [
+          37.6,
+          23.7,
+          16.6
+        ]
+      },
+      "deckProfile": {
+        "size": 10,
+        "basic": 9,
+        "damage": 1,
+        "aoe": 0,
+        "block": 4,
+        "blockShare": 0.4,
+        "scaling": 0,
+        "draw": 0,
+        "upgraded": 0,
+        "upgradedShare": 0,
+        "cycleLength": 2
+      },
+      "confidence": 78
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.BLOOD_WALL",
+        "name": "Blood Wall",
+        "type": "Skill",
+        "class": "Ironclad",
+        "confidence": 88,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.TREMBLE",
+        "name": "Tremble",
+        "type": "Skill",
+        "class": "Ironclad",
+        "confidence": 86,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.SETUP_STRIKE",
+        "name": "Setup Strike",
+        "type": "Attack",
+        "class": "Ironclad",
+        "confidence": 86,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      & Gx/20 Ou owe\n      Skil\n      Lose 2 HP.\n      Gain 16 Block.\n      OOO\n      es Om ome LQ\n      = ‘©\n      6\n      e Samsila © UE rremble ~ Ssleoa\\walll\n      Gain 2 Strength this turn. Exhaust. Gain 16 Block.\n      = YW\n      & G68/80\n      ow eae\n      5Oe\n      NS\n      —\n      ——\n      Ar\n      Attack\n      ill\n      Gain 2 Strength this turn.\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 59,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      & Gx/20 Ou owe",
+        "conf": 59,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Skil",
+        "conf": 59,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Lose 2 HP.",
+        "conf": 59,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      Gain 16 Block.",
+        "conf": 59,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "      OOO",
+        "conf": 59,
+        "top": 120,
+        "left": 0
+      },
+      {
+        "text": "      es Om ome LQ",
+        "conf": 59,
+        "top": 144,
+        "left": 0
+      },
+      {
+        "text": "      = ‘©",
+        "conf": 59,
+        "top": 168,
+        "left": 0
+      },
+      {
+        "text": "      6",
+        "conf": 59,
+        "top": 192,
+        "left": 0
+      },
+      {
+        "text": "      e Samsila © UE rremble ~ Ssleoa\\walll",
+        "conf": 59,
+        "top": 216,
+        "left": 0
+      },
+      {
+        "text": "      Gain 2 Strength this turn. Exhaust. Gain 16 Block.",
+        "conf": 59,
+        "top": 240,
+        "left": 0
+      },
+      {
+        "text": "      = YW",
+        "conf": 59,
+        "top": 264,
+        "left": 0
+      },
+      {
+        "text": "      & G68/80",
+        "conf": 59,
+        "top": 288,
+        "left": 0
+      },
+      {
+        "text": "      ow eae",
+        "conf": 59,
+        "top": 312,
+        "left": 0
+      },
+      {
+        "text": "      5Oe",
+        "conf": 59,
+        "top": 336,
+        "left": 0
+      },
+      {
+        "text": "      NS",
+        "conf": 59,
+        "top": 360,
+        "left": 0
+      },
+      {
+        "text": "      —",
+        "conf": 59,
+        "top": 384,
+        "left": 0
+      },
+      {
+        "text": "      ——",
+        "conf": 59,
+        "top": 408,
+        "left": 0
+      },
+      {
+        "text": "      Ar",
+        "conf": 59,
+        "top": 432,
+        "left": 0
+      },
+      {
+        "text": "      Attack",
+        "conf": 59,
+        "top": 456,
+        "left": 0
+      },
+      {
+        "text": "      ill",
+        "conf": 59,
+        "top": 480,
+        "left": 0
+      },
+      {
+        "text": "      Gain 2 Strength this turn.",
+        "conf": 59,
+        "top": 504,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 59,
+        "top": 528,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

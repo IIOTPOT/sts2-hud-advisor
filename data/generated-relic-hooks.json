@@ -1,0 +1,4282 @@
+{
+ "source": "ilspycmd decompilation of sts2.dll (read-only)",
+ "generatedAt": "2026-12-20T21:34:20+00:00",
+ "relics": {
+  "RELIC.AKABEKO": {
+   "class": "Akabeko",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "VigorPower": 8
+   },
+   "powers": [
+    "VigorPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.ALCHEMICAL_COFFER": {
+   "class": "AlchemicalCoffer",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "PotionSlots": 4
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainMaxPotionCount",
+    "PotionCmd.TryToProcure"
+   ],
+   "random": true
+  },
+  "RELIC.AMETHYST_AUBERGINE": {
+   "class": "AmethystAubergine",
+   "hooks": [
+    "AfterModifyingRewards",
+    "TryModifyRewards"
+   ],
+   "vars": {
+    "Gold": 15
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.ANCHOR": {
+   "class": "Anchor",
+   "hooks": [
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Block": 10
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.ARCANE_SCROLL": {
+   "class": "ArcaneScroll",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.ARCHAIC_TOOTH": {
+   "class": "ArchaicTooth",
+   "hooks": [
+    "AfterCloned",
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Transform",
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.ART_OF_WAR": {
+   "class": "ArtOfWar",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterEnergyReset",
+    "AfterSideTurnEnd"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.ASTROLABE": {
+   "class": "Astrolabe",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Transform",
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromDeckForTransformation"
+   ],
+   "random": true
+  },
+  "RELIC.BAG_OF_MARBLES": {
+   "class": "BagOfMarbles",
+   "hooks": [
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "VulnerablePower": 1
+   },
+   "powers": [
+    "VulnerablePower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.BAG_OF_PREPARATION": {
+   "class": "BagOfPreparation",
+   "hooks": [
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.BEATING_REMNANT": {
+   "class": "BeatingRemnant",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterModifyingHpLostAfterOsty",
+    "BeforeSideTurnStart",
+    "ModifyHpLostAfterOsty"
+   ],
+   "vars": {
+    "MaxHpLoss": 20
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.BEAUTIFUL_BRACELET": {
+   "class": "BeautifulBracelet",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 4,
+    "Swift": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant"
+   ],
+   "random": true
+  },
+  "RELIC.BELLOWS": {
+   "class": "Bellows",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.BELT_BUCKLE": {
+   "class": "BeltBuckle",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterCombatVictory",
+    "AfterObtained",
+    "AfterPotionDiscarded",
+    "AfterPotionProcured",
+    "AfterPotionUsed",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "DexterityPower": 2
+   },
+   "powers": [
+    "DexterityPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.BIG_HAT": {
+   "class": "BigHat",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "random": true
+  },
+  "RELIC.BIG_MUSHROOM": {
+   "class": "BigMushroom",
+   "hooks": [
+    "AfterObtained",
+    "AfterRoomEntered",
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "MaxHp": 20,
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.BIIIG_HUG": {
+   "class": "BiiigHug",
+   "hooks": [
+    "AfterObtained",
+    "AfterShuffle"
+   ],
+   "vars": {
+    "Cards": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Preview",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardPileCmd.RemoveFromDeck",
+    "CardSelectCmd.FromDeckForRemoval"
+   ],
+   "random": false
+  },
+  "RELIC.BING_BONG": {
+   "class": "BingBong",
+   "hooks": [
+    "AfterCardChangedPiles"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.BLACK_BLOOD": {
+   "class": "BlackBlood",
+   "hooks": [
+    "AfterCombatVictory"
+   ],
+   "vars": {
+    "Heal": 12
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.BLACK_STAR": {
+   "class": "BlackStar",
+   "hooks": [
+    "TryModifyRewards"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.BLESSED_ANTLER": {
+   "class": "BlessedAntler",
+   "hooks": [
+    "BeforeHandDraw",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "Energy": 1,
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "random": false
+  },
+  "RELIC.BLOOD_SOAKED_ROSE": {
+   "class": "BloodSoakedRose",
+   "hooks": [
+    "AfterObtained",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddCurseToDeck"
+   ],
+   "random": false
+  },
+  "RELIC.BLOOD_VIAL": {
+   "class": "BloodVial",
+   "hooks": [
+    "AfterPlayerTurnStartLate"
+   ],
+   "vars": {
+    "Heal": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.BONE_FLUTE": {
+   "class": "BoneFlute",
+   "hooks": [
+    "AfterAttack"
+   ],
+   "vars": {
+    "Block": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.BONE_TEA": {
+   "class": "BoneTea",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.BOOK_OF_FIVE_RINGS": {
+   "class": "BookOfFiveRings",
+   "hooks": [
+    "AfterCardChangedPiles"
+   ],
+   "vars": {
+    "Cards": 5,
+    "Heal": 20
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.BOOK_REPAIR_KNIFE": {
+   "class": "BookRepairKnife",
+   "hooks": [
+    "AfterDiedToDoom"
+   ],
+   "vars": {
+    "Heal": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.BOOKMARK": {
+   "class": "Bookmark",
+   "hooks": [
+    "AfterFlush"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": true
+  },
+  "RELIC.BOOMING_CONCH": {
+   "class": "BoomingConch",
+   "hooks": [
+    "AfterSideTurnStart",
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 2,
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.BOUND_PHYLACTERY": {
+   "class": "BoundPhylactery",
+   "hooks": [
+    "AfterEnergyResetLate",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Summon": 1
+   },
+   "powers": [],
+   "cmds": [
+    "OstyCmd.Summon"
+   ],
+   "random": false
+  },
+  "RELIC.BOWLER_HAT": {
+   "class": "BowlerHat",
+   "hooks": [
+    "AfterModifyingGoldGained",
+    "ModifyGoldGained"
+   ],
+   "vars": {
+    "GoldIncrease": 1.25
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.BREAD": {
+   "class": "Bread",
+   "hooks": [
+    "AfterSideTurnStart",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "GainEnergy": 1,
+    "LoseEnergy": 2
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.LoseEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.BRILLIANT_SCARF": {
+   "class": "BrilliantScarf",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeSideTurnStart",
+    "TryModifyEnergyCostInCombatLate",
+    "TryModifyStarCost"
+   ],
+   "vars": {
+    "Cards": 5
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.BRIMSTONE": {
+   "class": "Brimstone",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "SelfStrength": 2,
+    "EnemyStrength": 1
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.BRONZE_SCALES": {
+   "class": "BronzeScales",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "ThornsPower": 3
+   },
+   "powers": [
+    "ThornsPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.BURNING_BLOOD": {
+   "class": "BurningBlood",
+   "hooks": [
+    "AfterCombatVictory"
+   ],
+   "vars": {
+    "Heal": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.BURNING_STICKS": {
+   "class": "BurningSticks",
+   "hooks": [
+    "AfterCardExhausted",
+    "AfterCombatEnd",
+    "AfterRoomEntered"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "random": false
+  },
+  "RELIC.BYRDPIP": {
+   "class": "Byrdpip",
+   "hooks": [
+    "AfterObtained",
+    "BeforeCombatStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.TransformTo",
+    "PlayerCmd.AddPet"
+   ],
+   "random": true
+  },
+  "RELIC.CALLING_BELL": {
+   "class": "CallingBell",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Relics": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddCurseToDeck",
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.CANDELABRA": {
+   "class": "Candelabra",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 2
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.CAPTAINS_WHEEL": {
+   "class": "CaptainsWheel",
+   "hooks": [
+    "AfterBlockCleared"
+   ],
+   "vars": {
+    "Block": 18
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.CAULDRON": {
+   "class": "Cauldron",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Potions": 5
+   },
+   "powers": [],
+   "cmds": [
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.CENTENNIAL_PUZZLE": {
+   "class": "CentennialPuzzle",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterDamageReceived"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Draw"
+   ],
+   "random": false
+  },
+  "RELIC.CHANDELIER": {
+   "class": "Chandelier",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 3
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.CHARONS_ASHES": {
+   "class": "CharonsAshes",
+   "hooks": [
+    "AfterCardExhausted"
+   ],
+   "vars": {
+    "Damage": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.CHEMICAL_X": {
+   "class": "ChemicalX",
+   "hooks": [
+    "BeforeCardPlayed",
+    "ModifyXValue"
+   ],
+   "vars": {
+    "Increase": 2
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.CHOICES_PARADOX": {
+   "class": "ChoicesParadox",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {
+    "Cards": 5
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.ApplyKeyword",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromSimpleGrid"
+   ],
+   "random": true
+  },
+  "RELIC.CHOSEN_CHEESE": {
+   "class": "ChosenCheese",
+   "hooks": [
+    "AfterCombatEnd"
+   ],
+   "vars": {
+    "MaxHp": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.CIRCLET": {
+   "class": "Circlet",
+   "hooks": [],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.CLAWS": {
+   "class": "Claws",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Transform",
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromDeckForTransformation"
+   ],
+   "random": false
+  },
+  "RELIC.CLOAK_CLASP": {
+   "class": "CloakClasp",
+   "hooks": [
+    "BeforeSideTurnEnd"
+   ],
+   "vars": {
+    "Block": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.CRACKED_CORE": {
+   "class": "CrackedCore",
+   "hooks": [
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Lightning": 1
+   },
+   "powers": [],
+   "cmds": [
+    "OrbCmd.Channel"
+   ],
+   "random": false
+  },
+  "RELIC.CROSSBOW": {
+   "class": "Crossbow",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "random": true
+  },
+  "RELIC.CURSED_PEARL": {
+   "class": "CursedPearl",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Gold": 333
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddCurseToDeck",
+    "PlayerCmd.GainGold"
+   ],
+   "random": false
+  },
+  "RELIC.DARKSTONE_PERIAPT": {
+   "class": "DarkstonePeriapt",
+   "hooks": [
+    "AfterCardChangedPiles"
+   ],
+   "vars": {
+    "MaxHp": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.DATA_DISK": {
+   "class": "DataDisk",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "FocusPower": 1
+   },
+   "powers": [
+    "FocusPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.DAUGHTER_OF_THE_WIND": {
+   "class": "DaughterOfTheWind",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Block": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.DELICATE_FROND": {
+   "class": "DelicateFrond",
+   "hooks": [
+    "BeforeCombatStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "PotionCmd.TryToProcure"
+   ],
+   "random": true
+  },
+  "RELIC.DEMON_TONGUE": {
+   "class": "DemonTongue",
+   "hooks": [
+    "AfterDamageReceived",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.DEPRECATED_RELIC": {
+   "class": "DeprecatedRelic",
+   "hooks": [],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.DIAMOND_DIADEM": {
+   "class": "DiamondDiadem",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Block": 20
+   },
+   "powers": [
+    "BlurPower"
+   ],
+   "cmds": [
+    "CreatureCmd.GainBlock",
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.DINGY_RUG": {
+   "class": "DingyRug",
+   "hooks": [
+    "ModifyCardRewardCreationOptions"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.DISTINGUISHED_CAPE": {
+   "class": "DistinguishedCape",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Curses": 2,
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": true
+  },
+  "RELIC.DIVINE_DESTINY": {
+   "class": "DivineDestiny",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Stars": 7
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainStars"
+   ],
+   "random": false
+  },
+  "RELIC.DIVINE_RIGHT": {
+   "class": "DivineRight",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Stars": 3
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainStars"
+   ],
+   "random": false
+  },
+  "RELIC.DOLLYS_MIRROR": {
+   "class": "DollysMirror",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromDeckGeneric"
+   ],
+   "random": false
+  },
+  "RELIC.DOWSING_ROD": {
+   "class": "DowsingRod",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.DRAGON_FRUIT": {
+   "class": "DragonFruit",
+   "hooks": [
+    "AfterGoldGained"
+   ],
+   "vars": {
+    "MaxHp": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.DREAM_CATCHER": {
+   "class": "DreamCatcher",
+   "hooks": [
+    "ModifyExtraRestSiteHealText",
+    "TryModifyRestSiteHealRewards"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.DRIFTWOOD": {
+   "class": "Driftwood",
+   "hooks": [
+    "TryModifyRewardsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.DUSTY_TOME": {
+   "class": "DustyTome",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardCmd.Upgrade",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.ECTOPLASM": {
+   "class": "Ectoplasm",
+   "hooks": [
+    "AfterModifyingGoldGained",
+    "ModifyGoldGained",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.ELECTRIC_SHRYMP": {
+   "class": "ElectricShrymp",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Preview",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": false
+  },
+  "RELIC.EMBER_TEA": {
+   "class": "EmberTea",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "StrengthPower": 2
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.EMOTION_CHIP": {
+   "class": "EmotionChip",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterDamageReceived",
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "OrbCmd.Passive"
+   ],
+   "random": false
+  },
+  "RELIC.EMPTY_CAGE": {
+   "class": "EmptyCage",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.RemoveFromDeck",
+    "CardSelectCmd.FromDeckForRemoval"
+   ],
+   "random": false
+  },
+  "RELIC.ETERNAL_FEATHER": {
+   "class": "EternalFeather",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Cards": 5,
+    "Heal": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_ANCHOR": {
+   "class": "FakeAnchor",
+   "hooks": [
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Block": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_BLOOD_VIAL": {
+   "class": "FakeBloodVial",
+   "hooks": [
+    "AfterPlayerTurnStartLate"
+   ],
+   "vars": {
+    "Heal": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_HAPPY_FLOWER": {
+   "class": "FakeHappyFlower",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 1,
+    "Turns": 5
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_LEES_WAFFLE": {
+   "class": "FakeLeesWaffle",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Heal": 10
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_MANGO": {
+   "class": "FakeMango",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_MERCHANTS_RUG": {
+   "class": "FakeMerchantsRug",
+   "hooks": [],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.FAKE_ORICHALCUM": {
+   "class": "FakeOrichalcum",
+   "hooks": [
+    "BeforeSideTurnEnd",
+    "BeforeSideTurnEndVeryEarly",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Block": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_SNECKO_EYE": {
+   "class": "FakeSneckoEye",
+   "hooks": [
+    "AfterObtained",
+    "BeforeCombatStart"
+   ],
+   "vars": {},
+   "powers": [
+    "ConfusedPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.FAKE_STRIKE_DUMMY": {
+   "class": "FakeStrikeDummy",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "vars": {
+    "ExtraDamage": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.FAKE_VENERABLE_TEA_SET": {
+   "class": "FakeVenerableTeaSet",
+   "hooks": [
+    "AfterEnergyReset",
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.FENCING_MANUAL": {
+   "class": "FencingManual",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Forge": 10
+   },
+   "powers": [],
+   "cmds": [
+    "ForgeCmd.Forge"
+   ],
+   "random": false
+  },
+  "RELIC.FESTIVE_POPPER": {
+   "class": "FestivePopper",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {
+    "Damage": 9
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage",
+    "VfxCmd.PlayOnCreatureCenters"
+   ],
+   "random": false
+  },
+  "RELIC.FIDDLE": {
+   "class": "Fiddle",
+   "hooks": [
+    "AfterPreventingDraw",
+    "ModifyHandDraw",
+    "ShouldDraw"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.FISHING_ROD": {
+   "class": "FishingRod",
+   "hooks": [
+    "AfterCombatEnd"
+   ],
+   "vars": {
+    "Combats": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": true
+  },
+  "RELIC.FORGOTTEN_SOUL": {
+   "class": "ForgottenSoul",
+   "hooks": [
+    "AfterCardExhausted"
+   ],
+   "vars": {
+    "Damage": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage",
+    "VfxCmd.PlayOnCreatureCenter"
+   ],
+   "random": true
+  },
+  "RELIC.FRAGRANT_MUSHROOM": {
+   "class": "FragrantMushroom",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "HpLoss": 15,
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade",
+    "CreatureCmd.Damage"
+   ],
+   "random": true
+  },
+  "RELIC.FRESNEL_LENS": {
+   "class": "FresnelLens",
+   "hooks": [
+    "ModifyMerchantCardCreationResults",
+    "TryModifyCardBeingAddedToDeck",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {
+    "NimbleAmount": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant"
+   ],
+   "random": false
+  },
+  "RELIC.FROZEN_EGG": {
+   "class": "FrozenEgg",
+   "hooks": [
+    "ModifyMerchantCardCreationResults",
+    "TryModifyCardBeingAddedToDeck",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.FUNERARY_MASK": {
+   "class": "FuneraryMask",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "random": false
+  },
+  "RELIC.FUR_COAT": {
+   "class": "FurCoat",
+   "hooks": [
+    "AfterCreatureAddedToCombat",
+    "AfterObtained",
+    "BeforeCombatStart",
+    "ModifyGeneratedMapLate"
+   ],
+   "vars": {
+    "Combats": 8
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.SetCurrentHp",
+    "VfxCmd.PlayOnCreatureCenter",
+    "VfxCmd.PlayOnCreatureCenters"
+   ],
+   "random": true
+  },
+  "RELIC.GALACTIC_DUST": {
+   "class": "GalacticDust",
+   "hooks": [
+    "AfterStarsSpent"
+   ],
+   "vars": {
+    "Stars": 10,
+    "Block": 10
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.GAMBLING_CHIP": {
+   "class": "GamblingChip",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.DiscardAndDraw",
+    "CardSelectCmd.FromHandForDiscard"
+   ],
+   "random": false
+  },
+  "RELIC.GAME_PIECE": {
+   "class": "GamePiece",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Draw"
+   ],
+   "random": false
+  },
+  "RELIC.GHOST_SEED": {
+   "class": "GhostSeed",
+   "hooks": [
+    "AfterCardEnteredCombat",
+    "AfterRoomEntered"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.ApplyKeyword"
+   ],
+   "random": false
+  },
+  "RELIC.GIRYA": {
+   "class": "Girya",
+   "hooks": [
+    "AfterRoomEntered",
+    "TryModifyRestSiteOptions"
+   ],
+   "vars": {},
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.GLASS_EYE": {
+   "class": "GlassEye",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.GLITTER": {
+   "class": "Glitter",
+   "hooks": [
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant"
+   ],
+   "random": false
+  },
+  "RELIC.GNARLED_HAMMER": {
+   "class": "GnarledHammer",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3,
+    "SharpAmount": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Preview",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": false
+  },
+  "RELIC.GOLD_PLATED_CABLES": {
+   "class": "GoldPlatedCables",
+   "hooks": [
+    "AfterModifyingOrbPassiveTriggerCount",
+    "ModifyOrbPassiveTriggerCounts"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.GOLDEN_COMPASS": {
+   "class": "GoldenCompass",
+   "hooks": [
+    "AfterObtained",
+    "ModifyGeneratedMap",
+    "ModifyUnknownMapPointRoomTypes"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.GOLDEN_PEARL": {
+   "class": "GoldenPearl",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Gold": 150
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainGold"
+   ],
+   "random": false
+  },
+  "RELIC.GORGET": {
+   "class": "Gorget",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "PlatingPower": 4
+   },
+   "powers": [
+    "PlatingPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.GREMLIN_HORN": {
+   "class": "GremlinHorn",
+   "hooks": [
+    "AfterDeath"
+   ],
+   "vars": {
+    "Energy": 1,
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Draw",
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.HAND_DRILL": {
+   "class": "HandDrill",
+   "hooks": [
+    "AfterBlockBroken"
+   ],
+   "vars": {
+    "VulnerablePower": 2
+   },
+   "powers": [
+    "VulnerablePower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.HAPPY_FLOWER": {
+   "class": "HappyFlower",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 1,
+    "Turns": 3
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.HEFTY_TABLET": {
+   "class": "HeftyTablet",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "random": false
+  },
+  "RELIC.HELICAL_DART": {
+   "class": "HelicalDart",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "DexterityPower": 1
+   },
+   "powers": [
+    "HelicalDartPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.HISTORY_COURSE": {
+   "class": "HistoryCourse",
+   "hooks": [
+    "AfterAutoPrePlayPhaseEntered"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.AutoPlay"
+   ],
+   "random": false
+  },
+  "RELIC.HORN_CLEAT": {
+   "class": "HornCleat",
+   "hooks": [
+    "AfterBlockCleared"
+   ],
+   "vars": {
+    "Block": 14
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.ICE_CREAM": {
+   "class": "IceCream",
+   "hooks": [
+    "ShouldPlayerResetEnergy"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.INFUSED_CORE": {
+   "class": "InfusedCore",
+   "hooks": [
+    "AfterSideTurnStart",
+    "ModifyOrbValue"
+   ],
+   "vars": {
+    "Lightning": 3,
+    "ExtraDamage": 1
+   },
+   "powers": [],
+   "cmds": [
+    "OrbCmd.Channel"
+   ],
+   "random": false
+  },
+  "RELIC.INTIMIDATING_HELMET": {
+   "class": "IntimidatingHelmet",
+   "hooks": [
+    "BeforeCardPlayed"
+   ],
+   "vars": {
+    "Block": 4,
+    "Energy": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.IRON_CLUB": {
+   "class": "IronClub",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Cards": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Draw"
+   ],
+   "random": false
+  },
+  "RELIC.IVORY_TILE": {
+   "class": "IvoryTile",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Energy": 1,
+    "EnergyThreshold": 3
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.JEWELED_MASK": {
+   "class": "JeweledMask",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Add"
+   ],
+   "random": true
+  },
+  "RELIC.JEWELRY_BOX": {
+   "class": "JewelryBox",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.JOSS_PAPER": {
+   "class": "JossPaper",
+   "hooks": [
+    "AfterCardExhausted",
+    "AfterCombatEnd",
+    "AfterSideTurnEnd"
+   ],
+   "vars": {
+    "ExhaustAmount": 5,
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Draw"
+   ],
+   "random": false
+  },
+  "RELIC.JUZU_BRACELET": {
+   "class": "JuzuBracelet",
+   "hooks": [
+    "ModifyUnknownMapPointRoomTypes"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.KALEIDOSCOPE": {
+   "class": "Kaleidoscope",
+   "hooks": [
+    "AfterObtained",
+    "IsAllowedAtNeow"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": true
+  },
+  "RELIC.KIFUDA": {
+   "class": "Kifuda",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Preview",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": false
+  },
+  "RELIC.KUNAI": {
+   "class": "Kunai",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Cards": 3,
+    "DexterityPower": 1
+   },
+   "powers": [
+    "DexterityPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.KUSARIGAMA": {
+   "class": "Kusarigama",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterSideTurnEnd",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Cards": 3,
+    "Damage": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": true
+  },
+  "RELIC.LANTERN": {
+   "class": "Lantern",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.LARGE_CAPSULE": {
+   "class": "LargeCapsule",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Relics": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "RelicCmd.Obtain"
+   ],
+   "random": false
+  },
+  "RELIC.LASTING_CANDY": {
+   "class": "LastingCandy",
+   "hooks": [
+    "BeforeCombatRewardOffered",
+    "TryModifyCardRewardOptions"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.LAVA_LAMP": {
+   "class": "LavaLamp",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterRoomEntered",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.LAVA_ROCK": {
+   "class": "LavaRock",
+   "hooks": [
+    "TryModifyRewards"
+   ],
+   "vars": {
+    "Relics": 2
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.LEAD_PAPERWEIGHT": {
+   "class": "LeadPaperweight",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "random": false
+  },
+  "RELIC.LEAFY_POULTICE": {
+   "class": "LeafyPoultice",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 12
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Transform",
+    "CreatureCmd.LoseMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.LEES_WAFFLE": {
+   "class": "LeesWaffle",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp",
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.LETTER_OPENER": {
+   "class": "LetterOpener",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterSideTurnStart",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Cards": 3,
+    "Damage": 5
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.LIZARD_TAIL": {
+   "class": "LizardTail",
+   "hooks": [
+    "AfterPreventingDeath",
+    "ShouldDieLate"
+   ],
+   "vars": {
+    "Heal": 50
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.LOOMING_FRUIT": {
+   "class": "LoomingFruit",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 31
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.LORDS_PARASOL": {
+   "class": "LordsParasol",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.LOST_COFFER": {
+   "class": "LostCoffer",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.LOST_WISP": {
+   "class": "LostWisp",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Damage": 8
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.LUCKY_FYSH": {
+   "class": "LuckyFysh",
+   "hooks": [
+    "AfterCardChangedPiles"
+   ],
+   "vars": {
+    "Gold": 15
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainGold"
+   ],
+   "random": false
+  },
+  "RELIC.LUNAR_PASTRY": {
+   "class": "LunarPastry",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "vars": {
+    "Stars": 1
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainStars"
+   ],
+   "random": false
+  },
+  "RELIC.MANGO": {
+   "class": "Mango",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 14
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.MASSIVE_SCROLL": {
+   "class": "MassiveScroll",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "random": false
+  },
+  "RELIC.MAW_BANK": {
+   "class": "MawBank",
+   "hooks": [
+    "AfterItemPurchased",
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Gold": 12
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainGold"
+   ],
+   "random": false
+  },
+  "RELIC.MEAL_TICKET": {
+   "class": "MealTicket",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Heal": 15
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.MEAT_CLEAVER": {
+   "class": "MeatCleaver",
+   "hooks": [
+    "TryModifyRestSiteOptions"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.MEAT_ON_THE_BONE": {
+   "class": "MeatOnTheBone",
+   "hooks": [
+    "AfterCombatVictoryEarly",
+    "AfterCurrentHpChanged",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "HpThreshold": 50,
+    "Heal": 12
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.MEMBERSHIP_CARD": {
+   "class": "MembershipCard",
+   "hooks": [
+    "ModifyMerchantPrice"
+   ],
+   "vars": {
+    "Discount": 50
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.MERCURY_HOURGLASS": {
+   "class": "MercuryHourglass",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {
+    "Damage": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.METRONOME": {
+   "class": "Metronome",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterOrbChanneled",
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Damage": 30,
+    "OrbCount": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.MINI_REGENT": {
+   "class": "MiniRegent",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterStarsSpent",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "StrengthPower": 1
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.MINIATURE_CANNON": {
+   "class": "MiniatureCannon",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "vars": {
+    "ExtraDamage": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.MINIATURE_TENT": {
+   "class": "MiniatureTent",
+   "hooks": [
+    "ShouldDisableRemainingRestSiteOptions"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.MOLTEN_EGG": {
+   "class": "MoltenEgg",
+   "hooks": [
+    "ModifyMerchantCardCreationResults",
+    "TryModifyCardBeingAddedToDeck",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.MR_STRUGGLES": {
+   "class": "MrStruggles",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.MUMMIFIED_HAND": {
+   "class": "MummifiedHand",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": true
+  },
+  "RELIC.MUSIC_BOX": {
+   "class": "MusicBox",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeCardPlayed",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.ApplyKeyword",
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "random": false
+  },
+  "RELIC.MYSTIC_LIGHTER": {
+   "class": "MysticLighter",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "vars": {
+    "Damage": 9
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.NEOWS_BONES": {
+   "class": "NeowsBones",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Relics": 2,
+    "Curses": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": true
+  },
+  "RELIC.NEOWS_SACRIFICE": {
+   "class": "NeowsSacrifice",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "PotionCmd.TryToProcure"
+   ],
+   "random": false
+  },
+  "RELIC.NEOWS_TALISMAN": {
+   "class": "NeowsTalisman",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.NEOWS_TORMENT": {
+   "class": "NeowsTorment",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.NEW_LEAF": {
+   "class": "NewLeaf",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.TransformToRandom",
+    "CardSelectCmd.FromDeckForTransformation"
+   ],
+   "random": true
+  },
+  "RELIC.NINJA_SCROLL": {
+   "class": "NinjaScroll",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "vars": {
+    "Shivs": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.NUNCHAKU": {
+   "class": "Nunchaku",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Cards": 10,
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.NUTRITIOUS_OYSTER": {
+   "class": "NutritiousOyster",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 11
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.NUTRITIOUS_SOUP": {
+   "class": "NutritiousSoup",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant"
+   ],
+   "random": false
+  },
+  "RELIC.ODDLY_SMOOTH_STONE": {
+   "class": "OddlySmoothStone",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "DexterityPower": 1
+   },
+   "powers": [
+    "DexterityPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.OLD_COIN": {
+   "class": "OldCoin",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Gold": 300
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainGold"
+   ],
+   "random": false
+  },
+  "RELIC.ORANGE_DOUGH": {
+   "class": "OrangeDough",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "random": true
+  },
+  "RELIC.ORICHALCUM": {
+   "class": "Orichalcum",
+   "hooks": [
+    "BeforeSideTurnEnd",
+    "BeforeSideTurnEndVeryEarly",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Block": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.ORNAMENTAL_FAN": {
+   "class": "OrnamentalFan",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Cards": 3,
+    "Block": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.ORRERY": {
+   "class": "Orrery",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 5
+   },
+   "powers": [],
+   "cmds": [
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_BLOOD": {
+   "class": "PaelsBlood",
+   "hooks": [
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PAELS_CLAW": {
+   "class": "PaelsClaw",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_EYE": {
+   "class": "PaelsEye",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterObtained",
+    "AfterSideTurnStart",
+    "AfterTakingExtraTurn",
+    "BeforeCardPlayed",
+    "BeforeSideTurnEndEarly",
+    "ShouldTakeExtraTurn"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Exhaust"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_FLESH": {
+   "class": "PaelsFlesh",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterSideTurnStart",
+    "BeforeCombatStart",
+    "BeforeSideTurnStart",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PAELS_GROWTH": {
+   "class": "PaelsGrowth",
+   "hooks": [
+    "AfterObtained",
+    "TryModifyRestSiteOptions"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Preview",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_HORN": {
+   "class": "PaelsHorn",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_LEGION": {
+   "class": "PaelsLegion",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterModifyingBlockAmount",
+    "AfterObtained",
+    "AfterSideTurnStart",
+    "BeforeCombatStart",
+    "ModifyBlockMultiplicative"
+   ],
+   "vars": {
+    "Turns": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.TriggerAnim",
+    "PlayerCmd.AddPet"
+   ],
+   "random": true
+  },
+  "RELIC.PAELS_TEARS": {
+   "class": "PaelsTears",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterSideTurnStart",
+    "BeforeSideTurnEnd"
+   ],
+   "vars": {
+    "Energy": 2
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_TOOTH": {
+   "class": "PaelsTooth",
+   "hooks": [
+    "AfterCloned",
+    "AfterCombatEnd",
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 5
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardCmd.Upgrade",
+    "CardPileCmd.Add",
+    "CardPileCmd.RemoveFromDeck",
+    "CardSelectCmd.FromDeckForRemoval"
+   ],
+   "random": false
+  },
+  "RELIC.PAELS_WING": {
+   "class": "PaelsWing",
+   "hooks": [
+    "TryModifyCardRewardAlternatives"
+   ],
+   "vars": {
+    "Sacrifices": 2
+   },
+   "powers": [],
+   "cmds": [
+    "RelicCmd.Obtain"
+   ],
+   "random": false
+  },
+  "RELIC.PANDORAS_BOX": {
+   "class": "PandorasBox",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Transform"
+   ],
+   "random": true
+  },
+  "RELIC.PANTOGRAPH": {
+   "class": "Pantograph",
+   "hooks": [
+    "AfterRoomEntered",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Heal": 25
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.PAPER_KRANE": {
+   "class": "PaperKrane",
+   "hooks": [],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PAPER_PHROG": {
+   "class": "PaperPhrog",
+   "hooks": [],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PARRYING_SHIELD": {
+   "class": "ParryingShield",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "vars": {
+    "Block": 10,
+    "Damage": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage",
+    "VfxCmd.PlayOnCreatureCenter"
+   ],
+   "random": true
+  },
+  "RELIC.PEAR": {
+   "class": "Pear",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 10
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.PEN_NIB": {
+   "class": "PenNib",
+   "hooks": [
+    "AfterCardPlayed",
+    "BeforeCardPlayed",
+    "ModifyDamageMultiplicative"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PENDULUM": {
+   "class": "Pendulum",
+   "hooks": [
+    "AfterCombatEnd",
+    "BeforeHandDraw",
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 1,
+    "Turns": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PERMAFROST": {
+   "class": "Permafrost",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Block": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.PETRIFIED_TOAD": {
+   "class": "PetrifiedToad",
+   "hooks": [
+    "BeforeCombatStartLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "PotionCmd.TryToProcure"
+   ],
+   "random": false
+  },
+  "RELIC.PHIAL_HOLSTER": {
+   "class": "PhialHolster",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "PotionSlots": 1,
+    "Potions": 2
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainMaxPotionCount",
+    "PotionCmd.TryToProcure"
+   ],
+   "random": true
+  },
+  "RELIC.PHILOSOPHERS_STONE": {
+   "class": "PhilosophersStone",
+   "hooks": [
+    "AfterCreatureAddedToCombat",
+    "AfterRoomEntered",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "StrengthPower": 1,
+    "Energy": 1
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.PHYLACTERY_UNBOUND": {
+   "class": "PhylacteryUnbound",
+   "hooks": [
+    "AfterSideTurnStart",
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "StartOfCombat": 5,
+    "StartOfTurn": 2
+   },
+   "powers": [],
+   "cmds": [
+    "OstyCmd.Summon"
+   ],
+   "random": false
+  },
+  "RELIC.PLANISPHERE": {
+   "class": "Planisphere",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Heal": 5
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Heal"
+   ],
+   "random": false
+  },
+  "RELIC.POCKETWATCH": {
+   "class": "Pocketwatch",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterModifyingHandDraw",
+    "AfterSideTurnStart",
+    "BeforeSideTurnStart",
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "CardThreshold": 3,
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.POLLINOUS_CORE": {
+   "class": "PollinousCore",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterModifyingHandDraw",
+    "BeforeHandDraw",
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 2,
+    "Turns": 4
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.POMANDER": {
+   "class": "Pomander",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromDeckForUpgrade"
+   ],
+   "random": false
+  },
+  "RELIC.POTION_BELT": {
+   "class": "PotionBelt",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "PotionSlots": 2
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainMaxPotionCount"
+   ],
+   "random": false
+  },
+  "RELIC.POWER_CELL": {
+   "class": "PowerCell",
+   "hooks": [
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Add"
+   ],
+   "random": true
+  },
+  "RELIC.PRAYER_WHEEL": {
+   "class": "PrayerWheel",
+   "hooks": [
+    "TryModifyRewards"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PRECARIOUS_SHEARS": {
+   "class": "PrecariousShears",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 2,
+    "Damage": 16
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.RemoveFromDeck",
+    "CardSelectCmd.FromDeckForRemoval",
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.PRECISE_SCISSORS": {
+   "class": "PreciseScissors",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.RemoveFromDeck",
+    "CardSelectCmd.FromDeckForRemoval"
+   ],
+   "random": false
+  },
+  "RELIC.PRESERVED_FOG": {
+   "class": "PreservedFog",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddCurseToDeck",
+    "CardPileCmd.RemoveFromDeck",
+    "CardSelectCmd.FromDeckForRemoval"
+   ],
+   "random": false
+  },
+  "RELIC.PRISMATIC_GEM": {
+   "class": "PrismaticGem",
+   "hooks": [
+    "ModifyCardRewardCreationOptions",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PUMPKIN_CANDLE": {
+   "class": "PumpkinCandle",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterObtained",
+    "ModifyMaxEnergy",
+    "TryModifyRestSiteOptions"
+   ],
+   "vars": {
+    "CombatCount": 5,
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.PUNCH_DAGGER": {
+   "class": "PunchDagger",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Momentum": 5
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardCmd.Preview",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": false
+  },
+  "RELIC.RADIANT_PEARL": {
+   "class": "RadiantPearl",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "random": false
+  },
+  "RELIC.RAINBOW_RING": {
+   "class": "RainbowRing",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "StrengthPower": 1,
+    "DexterityPower": 1
+   },
+   "powers": [
+    "DexterityPower",
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.RAZOR_TOOTH": {
+   "class": "RazorTooth",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.RED_MASK": {
+   "class": "RedMask",
+   "hooks": [
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "WeakPower": 1
+   },
+   "powers": [
+    "WeakPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.RED_SKULL": {
+   "class": "RedSkull",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterCurrentHpChanged",
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "HpThreshold": 50,
+    "StrengthPower": 3
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.REGAL_PILLOW": {
+   "class": "RegalPillow",
+   "hooks": [
+    "AfterRestSiteHeal",
+    "AfterRoomEntered",
+    "ModifyExtraRestSiteHealText",
+    "ModifyRestSiteHealAmount"
+   ],
+   "vars": {
+    "Heal": 15
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.REGALITE": {
+   "class": "Regalite",
+   "hooks": [
+    "AfterCardGeneratedForCombat",
+    "AfterCombatEnd",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Block": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.REPTILE_TRINKET": {
+   "class": "ReptileTrinket",
+   "hooks": [
+    "AfterPotionUsed"
+   ],
+   "vars": {
+    "StrengthPower": 3
+   },
+   "powers": [
+    "ReptileTrinketPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.RING_OF_THE_DRAKE": {
+   "class": "RingOfTheDrake",
+   "hooks": [
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 2,
+    "Turns": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.RING_OF_THE_SNAKE": {
+   "class": "RingOfTheSnake",
+   "hooks": [
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.RINGING_TRIANGLE": {
+   "class": "RingingTriangle",
+   "hooks": [
+    "ShouldFlush"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.RIPPLE_BASIN": {
+   "class": "RippleBasin",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeSideTurnEnd",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Block": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.ROYAL_POISON": {
+   "class": "RoyalPoison",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {
+    "Damage": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.ROYAL_STAMP": {
+   "class": "RoyalStamp",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": true
+  },
+  "RELIC.RUINED_HELMET": {
+   "class": "RuinedHelmet",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterModifyingPowerAmountReceived",
+    "TryModifyPowerAmountReceived"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.RUNIC_CAPACITOR": {
+   "class": "RunicCapacitor",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Repeat": 3
+   },
+   "powers": [],
+   "cmds": [
+    "OrbCmd.AddSlots"
+   ],
+   "random": false
+  },
+  "RELIC.RUNIC_PYRAMID": {
+   "class": "RunicPyramid",
+   "hooks": [
+    "ShouldFlush"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.SAI": {
+   "class": "Sai",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Block": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.SAND_CASTLE": {
+   "class": "SandCastle",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": true
+  },
+  "RELIC.SCREAMING_FLAGON": {
+   "class": "ScreamingFlagon",
+   "hooks": [
+    "BeforeSideTurnEnd"
+   ],
+   "vars": {
+    "Damage": 20
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.SCROLL_BOXES": {
+   "class": "ScrollBoxes",
+   "hooks": [
+    "AfterObtained",
+    "IsAllowedAtNeow"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromChooseABundleScreen"
+   ],
+   "random": true
+  },
+  "RELIC.SEA_GLASS": {
+   "class": "SeaGlass",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 15
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromSimpleGridForRewards"
+   ],
+   "random": false
+  },
+  "RELIC.SEAL_OF_GOLD": {
+   "class": "SealOfGold",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 1,
+    "Gold": 3
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy",
+    "PlayerCmd.LoseGold"
+   ],
+   "random": false
+  },
+  "RELIC.SELF_FORMING_CLAY": {
+   "class": "SelfFormingClay",
+   "hooks": [
+    "AfterDamageReceived"
+   ],
+   "vars": {
+    "BlockNextTurn": 3
+   },
+   "powers": [
+    "SelfFormingClayPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.SERE_TALON": {
+   "class": "SereTalon",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "HpLoss": 9,
+    "Wishes": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add",
+    "CreatureCmd.LoseMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.SHOVEL": {
+   "class": "Shovel",
+   "hooks": [
+    "TryModifyRestSiteOptions"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.SHURIKEN": {
+   "class": "Shuriken",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "Cards": 3,
+    "StrengthPower": 1
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.SIGNET_RING": {
+   "class": "SignetRing",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Gold": 888
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainGold"
+   ],
+   "random": false
+  },
+  "RELIC.SILKEN_TRESS": {
+   "class": "SilkenTress",
+   "hooks": [
+    "AfterModifyingCardRewardOptions",
+    "AfterObtained",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "PlayerCmd.LoseGold"
+   ],
+   "random": false
+  },
+  "RELIC.SILVER_CRUCIBLE": {
+   "class": "SilverCrucible",
+   "hooks": [
+    "AfterModifyingCardRewardOptions",
+    "AfterRoomEntered",
+    "ShouldGenerateTreasure",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.SLING_OF_COURAGE": {
+   "class": "SlingOfCourage",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "StrengthPower": 2
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.SMALL_CAPSULE": {
+   "class": "SmallCapsule",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.SNECKO_EYE": {
+   "class": "SneckoEye",
+   "hooks": [
+    "AfterObtained",
+    "BeforeCombatStart",
+    "ModifyHandDraw"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [
+    "ConfusedPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.SNECKO_SKULL": {
+   "class": "SneckoSkull",
+   "hooks": [
+    "AfterModifyingPowerAmountGiven",
+    "ModifyPowerAmountGivenAdditive"
+   ],
+   "vars": {
+    "PoisonPower": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.SOZU": {
+   "class": "Sozu",
+   "hooks": [
+    "ModifyMaxEnergy",
+    "ShouldProcurePotion"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.SPARKLING_ROUGE": {
+   "class": "SparklingRouge",
+   "hooks": [
+    "AfterBlockCleared"
+   ],
+   "vars": {
+    "StrengthPower": 1,
+    "DexterityPower": 1
+   },
+   "powers": [
+    "DexterityPower",
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.SPIKED_GAUNTLETS": {
+   "class": "SpikedGauntlets",
+   "hooks": [
+    "ModifyMaxEnergy",
+    "TryModifyEnergyCostInCombat"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.STONE_CALENDAR": {
+   "class": "StoneCalendar",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterRoomEntered",
+    "AfterSideTurnStart",
+    "BeforeSideTurnEnd"
+   ],
+   "vars": {
+    "Damage": 52,
+    "DamageTurn": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage"
+   ],
+   "random": false
+  },
+  "RELIC.STONE_CRACKER": {
+   "class": "StoneCracker",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Preview",
+    "CardCmd.Upgrade"
+   ],
+   "random": true
+  },
+  "RELIC.STONE_HUMIDIFIER": {
+   "class": "StoneHumidifier",
+   "hooks": [
+    "AfterRestSiteHeal",
+    "ModifyExtraRestSiteHealText"
+   ],
+   "vars": {
+    "MaxHp": 5
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.STORYBOOK": {
+   "class": "Storybook",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.STRAWBERRY": {
+   "class": "Strawberry",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "MaxHp": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainMaxHp"
+   ],
+   "random": false
+  },
+  "RELIC.STRIKE_DUMMY": {
+   "class": "StrikeDummy",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "vars": {
+    "ExtraDamage": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.STURDY_CLAMP": {
+   "class": "SturdyClamp",
+   "hooks": [
+    "AfterPreventingBlockClear",
+    "ShouldClearBlock"
+   ],
+   "vars": {
+    "Block": 10
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.LoseBlock"
+   ],
+   "random": false
+  },
+  "RELIC.SWORD_OF_JADE": {
+   "class": "SwordOfJade",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "StrengthPower": 3
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.SWORD_OF_STONE": {
+   "class": "SwordOfStone",
+   "hooks": [
+    "AfterCombatVictory"
+   ],
+   "vars": {
+    "Elites": 5
+   },
+   "powers": [],
+   "cmds": [
+    "RelicCmd.Replace"
+   ],
+   "random": false
+  },
+  "RELIC.SYMBIOTIC_VIRUS": {
+   "class": "SymbioticVirus",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Dark": 1
+   },
+   "powers": [],
+   "cmds": [
+    "OrbCmd.Channel"
+   ],
+   "random": false
+  },
+  "RELIC.TANXS_WHISTLE": {
+   "class": "TanxsWhistle",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.PreviewCardPileAdd",
+    "CardPileCmd.Add"
+   ],
+   "random": false
+  },
+  "RELIC.TEA_OF_DISCOURTESY": {
+   "class": "TeaOfDiscourtesy",
+   "hooks": [
+    "BeforeCombatStart"
+   ],
+   "vars": {
+    "Heal": 1,
+    "DazedCount": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddToCombatAndPreview"
+   ],
+   "random": false
+  },
+  "RELIC.THE_ABACUS": {
+   "class": "TheAbacus",
+   "hooks": [
+    "AfterShuffle"
+   ],
+   "vars": {
+    "Block": 6
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.THE_BOOT": {
+   "class": "TheBoot",
+   "hooks": [
+    "AfterModifyingHpLostAfterOsty",
+    "ModifyHpLostAfterOstyLate"
+   ],
+   "vars": {
+    "DamageMinimum": 5,
+    "DamageThreshold": 4
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.THE_COURIER": {
+   "class": "TheCourier",
+   "hooks": [
+    "ModifyMerchantPrice",
+    "ShouldRefillMerchantEntry"
+   ],
+   "vars": {
+    "Discount": 20
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.THROWING_AXE": {
+   "class": "ThrowingAxe",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterModifyingCardPlayCount",
+    "AfterRoomEntered",
+    "ModifyCardPlayCount"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.TINGSHA": {
+   "class": "Tingsha",
+   "hooks": [
+    "AfterCardDiscarded"
+   ],
+   "vars": {
+    "Damage": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.Damage",
+    "VfxCmd.PlayOnCreatureCenter"
+   ],
+   "random": true
+  },
+  "RELIC.TINY_MAILBOX": {
+   "class": "TinyMailbox",
+   "hooks": [
+    "ModifyExtraRestSiteHealText",
+    "TryModifyRestSiteHealRewards"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.TOASTY_MITTENS": {
+   "class": "ToastyMittens",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {
+    "StrengthPower": 1
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "CardCmd.Exhaust",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHand",
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.TOOLBOX": {
+   "class": "Toolbox",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "random": true
+  },
+  "RELIC.TOUCH_OF_OROBAS": {
+   "class": "TouchOfOrobas",
+   "hooks": [
+    "AfterCloned",
+    "AfterObtained"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "RelicCmd.Replace"
+   ],
+   "random": false
+  },
+  "RELIC.TOUGH_BANDAGES": {
+   "class": "ToughBandages",
+   "hooks": [
+    "AfterCardDiscarded"
+   ],
+   "vars": {
+    "Block": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.TOXIC_EGG": {
+   "class": "ToxicEgg",
+   "hooks": [
+    "ModifyMerchantCardCreationResults",
+    "TryModifyCardBeingAddedToDeck",
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": false
+  },
+  "RELIC.TOY_BOX": {
+   "class": "ToyBox",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterObtained"
+   ],
+   "vars": {
+    "Relics": 5,
+    "Combats": 3
+   },
+   "powers": [],
+   "cmds": [
+    "RelicCmd.Melt",
+    "RewardsCmd.OfferCustom"
+   ],
+   "random": false
+  },
+  "RELIC.TRI_BOOMERANG": {
+   "class": "TriBoomerang",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 3
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant",
+    "CardSelectCmd.FromDeckForEnchantment"
+   ],
+   "random": false
+  },
+  "RELIC.TUNGSTEN_ROD": {
+   "class": "TungstenRod",
+   "hooks": [
+    "AfterModifyingHpLostAfterOsty",
+    "ModifyHpLostAfterOsty"
+   ],
+   "vars": {
+    "HpLossReduction": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.TUNING_FORK": {
+   "class": "TuningFork",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "vars": {
+    "Cards": 10,
+    "Block": 7
+   },
+   "powers": [],
+   "cmds": [
+    "CreatureCmd.GainBlock"
+   ],
+   "random": false
+  },
+  "RELIC.TWISTED_FUNNEL": {
+   "class": "TwistedFunnel",
+   "hooks": [
+    "BeforeSideTurnStart"
+   ],
+   "vars": {
+    "PoisonPower": 4
+   },
+   "powers": [
+    "PoisonPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.UNCEASING_TOP": {
+   "class": "UnceasingTop",
+   "hooks": [
+    "AfterHandEmptied"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.Draw"
+   ],
+   "random": false
+  },
+  "RELIC.UNDYING_SIGIL": {
+   "class": "UndyingSigil",
+   "hooks": [
+    "ModifyDamageMultiplicative"
+   ],
+   "vars": {
+    "DamageDecrease": 0.5
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.UNSETTLING_LAMP": {
+   "class": "UnsettlingLamp",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "BeforeCombatStart",
+    "BeforePowerAmountChanged",
+    "ModifyPowerAmountGivenMultiplicative"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.VAJRA": {
+   "class": "Vajra",
+   "hooks": [
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "StrengthPower": 1
+   },
+   "powers": [
+    "StrengthPower"
+   ],
+   "cmds": [
+    "PowerCmd.Apply"
+   ],
+   "random": false
+  },
+  "RELIC.VAMBRACE": {
+   "class": "Vambrace",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterModifyingBlockAmount",
+    "BeforeCombatStart",
+    "ModifyBlockMultiplicative"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.VELVET_CHOKER": {
+   "class": "VelvetChoker",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterCombatEnd",
+    "AfterRoomEntered",
+    "BeforeSideTurnStart",
+    "ModifyMaxEnergy",
+    "ShouldPlay"
+   ],
+   "vars": {
+    "Cards": 6,
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.VENERABLE_TEA_SET": {
+   "class": "VenerableTeaSet",
+   "hooks": [
+    "AfterEnergyReset",
+    "AfterRoomEntered"
+   ],
+   "vars": {
+    "Energy": 2
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.VERY_HOT_COCOA": {
+   "class": "VeryHotCocoa",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "vars": {
+    "Energy": 4
+   },
+   "powers": [],
+   "cmds": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "random": false
+  },
+  "RELIC.VEXING_PUZZLEBOX": {
+   "class": "VexingPuzzlebox",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "random": true
+  },
+  "RELIC.VITRUVIAN_MINION": {
+   "class": "VitruvianMinion",
+   "hooks": [
+    "ModifyBlockMultiplicative",
+    "ModifyDamageMultiplicative"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.WAR_HAMMER": {
+   "class": "WarHammer",
+   "hooks": [
+    "AfterCombatVictory"
+   ],
+   "vars": {
+    "Cards": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": true
+  },
+  "RELIC.WAR_PAINT": {
+   "class": "WarPaint",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": true
+  },
+  "RELIC.WHETSTONE": {
+   "class": "Whetstone",
+   "hooks": [
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 2
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade"
+   ],
+   "random": true
+  },
+  "RELIC.WHISPERING_EARRING": {
+   "class": "WhisperingEarring",
+   "hooks": [
+    "AfterAutoPrePlayPhaseEnteredLate",
+    "ModifyMaxEnergy"
+   ],
+   "vars": {
+    "Energy": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.AutoPlay",
+    "CardSelectCmd.PushSelector",
+    "TalkCmd.Play"
+   ],
+   "random": true
+  },
+  "RELIC.WHITE_BEAST_STATUE": {
+   "class": "WhiteBeastStatue",
+   "hooks": [
+    "ShouldForcePotionReward"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.WHITE_STAR": {
+   "class": "WhiteStar",
+   "hooks": [
+    "TryModifyRewards"
+   ],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.WING_CHARM": {
+   "class": "WingCharm",
+   "hooks": [
+    "TryModifyCardRewardOptionsLate"
+   ],
+   "vars": {
+    "SwiftAmount": 1
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Enchant"
+   ],
+   "random": true
+  },
+  "RELIC.WINGED_BOOTS": {
+   "class": "WingedBoots",
+   "hooks": [
+    "AfterRoomEntered",
+    "ShouldAllowFreeTravel"
+   ],
+   "vars": {
+    "Rooms": 3
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.WONGO_CUSTOMER_APPRECIATION_BADGE": {
+   "class": "WongoCustomerAppreciationBadge",
+   "hooks": [],
+   "vars": {},
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.WONGOS_MYSTERY_TICKET": {
+   "class": "WongosMysteryTicket",
+   "hooks": [
+    "AfterCombatEnd",
+    "AfterModifyingRewards",
+    "TryModifyRewards"
+   ],
+   "vars": {
+    "Repeat": 3,
+    "RemainingCombats": 5
+   },
+   "powers": [],
+   "cmds": [],
+   "random": false
+  },
+  "RELIC.YUMMY_COOKIE": {
+   "class": "YummyCookie",
+   "hooks": [
+    "AfterCloned",
+    "AfterObtained"
+   ],
+   "vars": {
+    "Cards": 4
+   },
+   "powers": [],
+   "cmds": [
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromDeckForUpgrade"
+   ],
+   "random": true
+  }
+ }
+}

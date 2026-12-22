@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Crystal Sphere",
+    "aliases": ["Crystal Sphere", "Big Divination", "Small Divination", "Payment Plan", "Uncover Future"],
+    "screenType": "event",
+    "strategy": "Prefer paid gold if you have enough and no strong exhaust cleanup. Prefer Payment Plan when the deck has reliable exhaust or curse handling. In the minigame, use Big Divination to reveal broad non-overlapping 3x3 areas; use Small Divination only to finish a nearly revealed good item while avoiding Doubt.",
+    "options": {
+      "Uncover Future": "Safer option: pay gold for 3 divinations. Use if the deck cannot handle curses or gold loss.",
+      "Payment Plan": "Greedy option: take Debt for 6 divinations. Good when the deck has Exhaust, Dark Embrace, True Grit, or strong curse cleanup."
+    }
+  },
+  {
+    "title": "Colorful Philosophers",
+    "aliases": ["Colorful Philosophers", "Pink", "Red", "Blue", "Necrobinder", "Ironclad", "Defect"],
+    "screenType": "event",
+    "strategy": "Choose your own class if available. Otherwise choose the class whose cards work without narrow mechanics. For Regent decks, Red/Ironclad is usually safest because damage, block, exhaust, and vulnerable work standalone. Avoid Pink/Necrobinder unless the deck already supports minions. Blue/Defect is higher variance and often orb-dependent.",
+    "options": {
+      "Red": "Usually safest for Regent: standalone attacks, block, exhaust, and debuffs.",
+      "Blue": "Only prefer if you want energy/orb high-rolls and can accept more misses.",
+      "Pink": "Prefer only with Necrobinder/minion synergies."
+    }
+  }
+]

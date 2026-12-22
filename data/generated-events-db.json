@@ -1,0 +1,491 @@
+{
+  "generatedAt": "2026-12-22T09:12:18.828Z",
+  "source": {
+    "gameVersion": "v0.111.1",
+    "events": 67,
+    "extractedStringsAt": "2026-12-22T09:12:18.790Z",
+    "assemblyExtractedAt": "2026-12-19T13:11:32Z",
+    "release": {
+      "commit": "cc1f9462",
+      "version": "v0.111.1",
+      "date": "2026-11-13T12:26:17-08:00",
+      "branch": "v0.111.1",
+      "main_assembly_hash": 491555337
+    }
+  },
+  "events": [
+    {
+      "id": "EVENT.ABYSSAL_BATHS",
+      "key": "ABYSSAL_BATHS",
+      "name": "Abyssal Baths",
+      "tags": [],
+      "assemblyType": "AbyssalBaths"
+    },
+    {
+      "id": "EVENT.AMALGAMATOR",
+      "key": "AMALGAMATOR",
+      "name": "Amalgamator",
+      "tags": [],
+      "assemblyType": "Amalgamator"
+    },
+    {
+      "id": "EVENT.AROMA_OF_CHAOS",
+      "key": "AROMA_OF_CHAOS",
+      "name": "Aroma of Chaos",
+      "tags": [],
+      "assemblyType": "AromaOfChaos"
+    },
+    {
+      "id": "EVENT.BATTLEWORN_DUMMY",
+      "key": "BATTLEWORN_DUMMY",
+      "name": "Battleworn Dummy",
+      "tags": [],
+      "assemblyType": "BattlewornDummy"
+    },
+    {
+      "id": "EVENT.BRAIN_LEECH",
+      "key": "BRAIN_LEECH",
+      "name": "Brain Leech",
+      "tags": [],
+      "assemblyType": "BrainLeech"
+    },
+    {
+      "id": "EVENT.BUGSLAYER",
+      "key": "BUGSLAYER",
+      "name": "Bugslayer",
+      "tags": [],
+      "assemblyType": "Bugslayer"
+    },
+    {
+      "id": "EVENT.BYRDONIS_NEST",
+      "key": "BYRDONIS_NEST",
+      "name": "Byrdonis Nest",
+      "tags": [],
+      "assemblyType": "ByrdonisNest"
+    },
+    {
+      "id": "EVENT.COLORFUL_PHILOSOPHERS",
+      "key": "COLORFUL_PHILOSOPHERS",
+      "name": "Colorful Philosophers",
+      "tags": [],
+      "assemblyType": "ColorfulPhilosophers"
+    },
+    {
+      "id": "EVENT.COLOSSAL_FLOWER",
+      "key": "COLOSSAL_FLOWER",
+      "name": "Colossal Flower",
+      "tags": [],
+      "assemblyType": "ColossalFlower"
+    },
+    {
+      "id": "EVENT.CRYSTAL_SPHERE",
+      "key": "CRYSTAL_SPHERE",
+      "name": "Crystal Sphere",
+      "tags": [],
+      "assemblyType": "CrystalSphere"
+    },
+    {
+      "id": "EVENT.DARV",
+      "key": "DARV",
+      "name": "Darv",
+      "tags": [],
+      "assemblyType": "Darv"
+    },
+    {
+      "id": "EVENT.DENSE_VEGETATION",
+      "key": "DENSE_VEGETATION",
+      "name": "Dense Vegetation",
+      "tags": [],
+      "assemblyType": "DenseVegetation"
+    },
+    {
+      "id": "EVENT.DEPRECATED_EVENT",
+      "key": "DEPRECATED_EVENT",
+      "name": "Deprecated Event",
+      "tags": [],
+      "assemblyType": "DeprecatedEvent"
+    },
+    {
+      "id": "EVENT.DOLL_ROOM",
+      "key": "DOLL_ROOM",
+      "name": "Doll Room",
+      "tags": [],
+      "assemblyType": "DollRoom"
+    },
+    {
+      "id": "EVENT.DOORS_OF_LIGHT_AND_DARK",
+      "key": "DOORS_OF_LIGHT_AND_DARK",
+      "name": "Doors of Light and Dark",
+      "tags": [],
+      "assemblyType": "DoorsOfLightAndDark"
+    },
+    {
+      "id": "EVENT.DROWNING_BEACON",
+      "key": "DROWNING_BEACON",
+      "name": "Drowning Beacon",
+      "tags": [],
+      "assemblyType": "DrowningBeacon"
+    },
+    {
+      "id": "EVENT.ENDLESS_CONVEYOR",
+      "key": "ENDLESS_CONVEYOR",
+      "name": "Endless Conveyor",
+      "tags": [],
+      "assemblyType": "EndlessConveyor"
+    },
+    {
+      "id": "EVENT.FAKE_MERCHANT",
+      "key": "FAKE_MERCHANT",
+      "name": "The Merchant???",
+      "tags": [],
+      "assemblyType": "FakeMerchant"
+    },
+    {
+      "id": "EVENT.FIELD_OF_MAN_SIZED_HOLES",
+      "key": "FIELD_OF_MAN_SIZED_HOLES",
+      "name": "Field of Man-Sized Holes",
+      "tags": [],
+      "assemblyType": "FieldOfManSizedHoles"
+    },
+    {
+      "id": "EVENT.GRAVE_OF_THE_FORGOTTEN",
+      "key": "GRAVE_OF_THE_FORGOTTEN",
+      "name": "Grave of the Forgotten",
+      "tags": [],
+      "assemblyType": "GraveOfTheForgotten"
+    },
+    {
+      "id": "EVENT.HUNGRY_FOR_MUSHROOMS",
+      "key": "HUNGRY_FOR_MUSHROOMS",
+      "name": "Hungry for Mushrooms",
+      "tags": [],
+      "assemblyType": "HungryForMushrooms"
+    },
+    {
+      "id": "EVENT.INFESTED_AUTOMATON",
+      "key": "INFESTED_AUTOMATON",
+      "name": "Infested Automaton",
+      "tags": [],
+      "assemblyType": "InfestedAutomaton"
+    },
+    {
+      "id": "EVENT.JUNGLE_MAZE_ADVENTURE",
+      "key": "JUNGLE_MAZE_ADVENTURE",
+      "name": "Jungle Maze Adventure",
+      "tags": [],
+      "assemblyType": "JungleMazeAdventure"
+    },
+    {
+      "id": "EVENT.LOST_WISP",
+      "key": "LOST_WISP",
+      "name": "The Lost Wisp",
+      "tags": [],
+      "assemblyType": "LostWisp"
+    },
+    {
+      "id": "EVENT.LUMINOUS_CHOIR",
+      "key": "LUMINOUS_CHOIR",
+      "name": "Luminous Choir",
+      "tags": [],
+      "assemblyType": "LuminousChoir"
+    },
+    {
+      "id": "EVENT.MORPHIC_GROVE",
+      "key": "MORPHIC_GROVE",
+      "name": "Morphic Grove",
+      "tags": [],
+      "assemblyType": "MorphicGrove"
+    },
+    {
+      "id": "EVENT.NEOW",
+      "key": "NEOW",
+      "name": "Neow",
+      "tags": [],
+      "assemblyType": "Neow"
+    },
+    {
+      "id": "EVENT.NONUPEIPE",
+      "key": "NONUPEIPE",
+      "name": "Nonupeipe",
+      "tags": [],
+      "assemblyType": "Nonupeipe"
+    },
+    {
+      "id": "EVENT.OROBAS",
+      "key": "OROBAS",
+      "name": "Orobas",
+      "tags": [],
+      "assemblyType": "Orobas"
+    },
+    {
+      "id": "EVENT.PAEL",
+      "key": "PAEL",
+      "name": "Pael",
+      "tags": [],
+      "assemblyType": "Pael"
+    },
+    {
+      "id": "EVENT.POTION_COURIER",
+      "key": "POTION_COURIER",
+      "name": "Potion Courier",
+      "tags": [
+        "potion"
+      ],
+      "assemblyType": "PotionCourier"
+    },
+    {
+      "id": "EVENT.PUNCH_OFF",
+      "key": "PUNCH_OFF",
+      "name": "Punch Off",
+      "tags": [],
+      "assemblyType": "PunchOff"
+    },
+    {
+      "id": "EVENT.RANWID_THE_ELDER",
+      "key": "RANWID_THE_ELDER",
+      "name": "Ranwid the Elder",
+      "tags": [],
+      "assemblyType": "RanwidTheElder"
+    },
+    {
+      "id": "EVENT.REFLECTIONS",
+      "key": "REFLECTIONS",
+      "name": "Reflections snoitcelfeR",
+      "tags": [],
+      "assemblyType": "Reflections"
+    },
+    {
+      "id": "EVENT.RELIC_TRADER",
+      "key": "RELIC_TRADER",
+      "name": "Relic Trader",
+      "tags": [
+        "relic"
+      ],
+      "assemblyType": "RelicTrader"
+    },
+    {
+      "id": "EVENT.ROOM_FULL_OF_CHEESE",
+      "key": "ROOM_FULL_OF_CHEESE",
+      "name": "Room Full of Cheese",
+      "tags": [],
+      "assemblyType": "RoomFullOfCheese"
+    },
+    {
+      "id": "EVENT.ROUND_TEA_PARTY",
+      "key": "ROUND_TEA_PARTY",
+      "name": "The Round Tea Party",
+      "tags": [],
+      "assemblyType": "RoundTeaParty"
+    },
+    {
+      "id": "EVENT.SAPPHIRE_SEED",
+      "key": "SAPPHIRE_SEED",
+      "name": "Sapphire Seed",
+      "tags": [],
+      "assemblyType": "SapphireSeed"
+    },
+    {
+      "id": "EVENT.SELF_HELP_BOOK",
+      "key": "SELF_HELP_BOOK",
+      "name": "Self-Help Book",
+      "tags": [],
+      "assemblyType": "SelfHelpBook"
+    },
+    {
+      "id": "EVENT.SLIPPERY_BRIDGE",
+      "key": "SLIPPERY_BRIDGE",
+      "name": "Slippery Bridge",
+      "tags": [],
+      "assemblyType": "SlipperyBridge"
+    },
+    {
+      "id": "EVENT.SPIRALING_WHIRLPOOL",
+      "key": "SPIRALING_WHIRLPOOL",
+      "name": "Spiraling Whirlpool",
+      "tags": [],
+      "assemblyType": "SpiralingWhirlpool"
+    },
+    {
+      "id": "EVENT.SPIRIT_GRAFTER",
+      "key": "SPIRIT_GRAFTER",
+      "name": "Spirit Grafter",
+      "tags": [],
+      "assemblyType": "SpiritGrafter"
+    },
+    {
+      "id": "EVENT.STONE_OF_ALL_TIME",
+      "key": "STONE_OF_ALL_TIME",
+      "name": "Stone of All Time",
+      "tags": [],
+      "assemblyType": "StoneOfAllTime"
+    },
+    {
+      "id": "EVENT.SUNKEN_STATUE",
+      "key": "SUNKEN_STATUE",
+      "name": "The Sunken Statue",
+      "tags": [],
+      "assemblyType": "SunkenStatue"
+    },
+    {
+      "id": "EVENT.SUNKEN_TREASURY",
+      "key": "SUNKEN_TREASURY",
+      "name": "Sunken Treasury",
+      "tags": [],
+      "assemblyType": "SunkenTreasury"
+    },
+    {
+      "id": "EVENT.SYMBIOTE",
+      "key": "SYMBIOTE",
+      "name": "Symbiote",
+      "tags": [],
+      "assemblyType": "Symbiote"
+    },
+    {
+      "id": "EVENT.TABLET_OF_TRUTH",
+      "key": "TABLET_OF_TRUTH",
+      "name": "Tablet of Truth",
+      "tags": [],
+      "assemblyType": "TabletOfTruth"
+    },
+    {
+      "id": "EVENT.TANX",
+      "key": "TANX",
+      "name": "Tanx",
+      "tags": [],
+      "assemblyType": "Tanx"
+    },
+    {
+      "id": "EVENT.TEA_MASTER",
+      "key": "TEA_MASTER",
+      "name": "Tea Master",
+      "tags": [],
+      "assemblyType": "TeaMaster"
+    },
+    {
+      "id": "EVENT.TEZCATARA",
+      "key": "TEZCATARA",
+      "name": "Tezcatara",
+      "tags": [],
+      "assemblyType": "Tezcatara"
+    },
+    {
+      "id": "EVENT.THE_ARCHITECT",
+      "key": "THE_ARCHITECT",
+      "name": "The Architect",
+      "tags": [],
+      "assemblyType": "TheArchitect"
+    },
+    {
+      "id": "EVENT.THE_FUTURE_OF_POTIONS",
+      "key": "THE_FUTURE_OF_POTIONS",
+      "name": "The Future of Potions?",
+      "tags": [],
+      "assemblyType": "TheFutureOfPotions"
+    },
+    {
+      "id": "EVENT.THE_LANTERN_KEY",
+      "key": "THE_LANTERN_KEY",
+      "name": "The Lantern Key",
+      "tags": [],
+      "assemblyType": "TheLanternKey"
+    },
+    {
+      "id": "EVENT.THE_LEGENDS_WERE_TRUE",
+      "key": "THE_LEGENDS_WERE_TRUE",
+      "name": "The Legends Were True",
+      "tags": [],
+      "assemblyType": "TheLegendsWereTrue"
+    },
+    {
+      "id": "EVENT.THIS_OR_THAT",
+      "key": "THIS_OR_THAT",
+      "name": "This or That?",
+      "tags": [],
+      "assemblyType": "ThisOrThat"
+    },
+    {
+      "id": "EVENT.TINKER_TIME",
+      "key": "TINKER_TIME",
+      "name": "Tinker Time",
+      "tags": [],
+      "assemblyType": "TinkerTime"
+    },
+    {
+      "id": "EVENT.TRASH_HEAP",
+      "key": "TRASH_HEAP",
+      "name": "Trash Heap",
+      "tags": [],
+      "assemblyType": "TrashHeap"
+    },
+    {
+      "id": "EVENT.TRIAL",
+      "key": "TRIAL",
+      "name": "The Trial",
+      "tags": [],
+      "assemblyType": "Trial"
+    },
+    {
+      "id": "EVENT.UNREST_SITE",
+      "key": "UNREST_SITE",
+      "name": "Unrest Site",
+      "tags": [],
+      "assemblyType": "UnrestSite"
+    },
+    {
+      "id": "EVENT.VAKUU",
+      "key": "VAKUU",
+      "name": "Vakuu",
+      "tags": [],
+      "assemblyType": "Vakuu"
+    },
+    {
+      "id": "EVENT.WAR_HISTORIAN_REPY",
+      "key": "WAR_HISTORIAN_REPY",
+      "name": "War Historian, Repy",
+      "tags": [],
+      "assemblyType": "WarHistorianRepy"
+    },
+    {
+      "id": "EVENT.WATERLOGGED_SCRIPTORIUM",
+      "key": "WATERLOGGED_SCRIPTORIUM",
+      "name": "Waterlogged Scriptorium",
+      "tags": [],
+      "assemblyType": "WaterloggedScriptorium"
+    },
+    {
+      "id": "EVENT.WELCOME_TO_WONGOS",
+      "key": "WELCOME_TO_WONGOS",
+      "name": "Welcome to Wongo's",
+      "tags": [],
+      "assemblyType": "WelcomeToWongos"
+    },
+    {
+      "id": "EVENT.WELLSPRING",
+      "key": "WELLSPRING",
+      "name": "Wellspring",
+      "tags": [],
+      "assemblyType": "Wellspring"
+    },
+    {
+      "id": "EVENT.WHISPERING_HOLLOW",
+      "key": "WHISPERING_HOLLOW",
+      "name": "Whispering Hollow",
+      "tags": [],
+      "assemblyType": "WhisperingHollow"
+    },
+    {
+      "id": "EVENT.WOOD_CARVINGS",
+      "key": "WOOD_CARVINGS",
+      "name": "Wood Carvings",
+      "tags": [],
+      "assemblyType": "WoodCarvings"
+    },
+    {
+      "id": "EVENT.ZEN_WEAVER",
+      "key": "ZEN_WEAVER",
+      "name": "Zen Weaver",
+      "tags": [],
+      "assemblyType": "ZenWeaver"
+    }
+  ]
+}

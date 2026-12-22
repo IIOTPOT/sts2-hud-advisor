@@ -1,0 +1,50 @@
+# Dependencies and builds
+node_modules/
+dist/
+release/
+*.dmg
+*.zip
+__pycache__/
+*.pyc
+tools/
+mod/.godot/
+mod/bin/
+mod/obj/
+mod/pack/
+mod/StsHudBridge.json
+mod/local.props
+
+# Personal data: screenshots, runs, saves, settings, logs. Never commit these.
+captures/
+raw-captures/
+.debug-captures/
+save-backups/
+calibration/
+data/telemetry/
+run-state.json
+settings.json
+sts-hud-state.json
+*.save
+*.run
+*.log
+
+# Texts and translations of the game: built on your Mac by "npm run data:local"
+data/local/
+
+# Large or intermediate data (see docs/development.md for the scripts that build it)
+data/cache/
+data/extracted-game-strings.json
+data/assembly-card-types.json
+data/assembly-game-types.json
+data/generated-cards-db.json
+data/generated-powers-db.json
+data/generated-intents-db.json
+
+# Local working notes
+.planning/
+.claude/
+CLAUDE.md
+docs/PROJECT-HANDOFF.md
+docs/superpowers/
+
+.DS_Store

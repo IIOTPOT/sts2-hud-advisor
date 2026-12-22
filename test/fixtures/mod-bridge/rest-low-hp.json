@@ -1,0 +1,192 @@
+{
+  "schema": "sts-hud-bridge/0.3.3",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.3.3"
+  },
+  "affects_gameplay": false,
+  "ts": 1797700000000,
+  "seq": 1,
+  "inRun": true,
+  "screen": "NRestSiteRoom",
+  "screenType": "rest",
+  "rest": {
+    "options": [
+      {
+        "id": "HEAL",
+        "title": "loc:Heal",
+        "description": "loc: +24 HP",
+        "enabled": true
+      },
+      {
+        "id": "SMITH",
+        "title": "loc:Smith",
+        "description": "loc: upgrade",
+        "enabled": true
+      }
+    ],
+    "healAmount": 24,
+    "upgradable": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ahead": {
+      "row": 13,
+      "bossIn": 2,
+      "eliteIn": null,
+      "restIn": null,
+      "shopIn": null,
+      "eliteAvoidable": true,
+      "next": [
+        "Monster"
+      ]
+    }
+  },
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": "loc:Ironclad",
+    "act": 1,
+    "floor": 13,
+    "totalFloor": 13,
+    "ascension": 0,
+    "room": "RestSite",
+    "hp": 24,
+    "maxHp": 80,
+    "gold": 99,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "Bash",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.UPPERCUT",
+        "name": "Uppercut",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BODY_SLAM",
+        "name": "Body_Slam",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD",
+        "name": "loc:Burning Blood"
+      }
+    ],
+    "potions": [
+      {
+        "id": "POTION.FIRE_POTION",
+        "name": "loc:Fire Potion"
+      }
+    ],
+    "potionSlots": 3
+  },
+  "debug": []
+}

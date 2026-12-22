@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CARD.UPPERCUT",
+    "name": "Uppercut",
+    "class": "Ironclad",
+    "baseScore": 6.5,
+    "tier": "B",
+    "roles": ["damage", "debuff"],
+    "archetypes": ["vulnerable"],
+    "notes": "Solid early damage and debuffs, especially before the deck has premium attacks.",
+    "sourceRefs": ["curated-v1"],
+    "confidence": 0.65
+  },
+  {
+    "id": "CARD.NOT_YET",
+    "name": "Not Yet",
+    "class": "Ironclad",
+    "baseScore": 4,
+    "tier": "C",
+    "roles": ["heal"],
+    "archetypes": ["exhaust"],
+    "notes": "Temporary sustain. Usually worse than adding damage or scaling early.",
+    "sourceRefs": ["curated-v1"],
+    "confidence": 0.55
+  },
+  {
+    "id": "CARD.RAGE",
+    "name": "Rage",
+    "class": "Ironclad",
+    "baseScore": 4,
+    "tier": "C",
+    "roles": ["block"],
+    "archetypes": ["attack-synergy"],
+    "notes": "Needs a dense attack turn to perform.",
+    "sourceRefs": ["curated-v1"],
+    "confidence": 0.55
+  },
+  {
+    "id": "CARD.BRIGHTEST_FLAME",
+    "name": "Brightest Flame",
+    "class": "Regent",
+    "baseScore": 8,
+    "tier": "A",
+    "roles": ["draw", "stars"],
+    "archetypes": ["stars"],
+    "notes": "Strong burst, but HP cost matters when current HP is low.",
+    "sourceRefs": ["curated-v1"],
+    "confidence": 0.65
+  },
+  {
+    "id": "CARD.PHOTON_CUT",
+    "name": "Photon Cut",
+    "class": "Regent",
+    "baseScore": 9,
+    "tier": "A",
+    "roles": ["damage", "draw"],
+    "archetypes": ["deck-control"],
+    "notes": "Premium tempo and card selection.",
+    "sourceRefs": ["curated-v1"],
+    "confidence": 0.7
+  },
+  {
+    "id": "CARD.CLOAK_OF_STARS",
+    "name": "Cloak of Stars",
+    "class": "Regent",
+    "baseScore": 7,
+    "tier": "B",
+    "roles": ["block"],
+    "archetypes": ["tempo"],
+    "notes": "Efficient block.",
+    "sourceRefs": ["curated-v1"],
+    "confidence": 0.6
+  }
+]

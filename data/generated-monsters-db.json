@@ -1,0 +1,2701 @@
+{
+  "source": {
+    "from": "sts2.dll decompiled (ilspycmd)",
+    "note": "non-ascension base values"
+  },
+  "monsters": [
+    {
+      "name": "Aeonglass",
+      "className": "Aeonglass",
+      "minHp": 512,
+      "maxHp": 512,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 22
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 11,
+          "hits": 2,
+          "totalDamage": 22
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Architect",
+      "className": "Architect",
+      "minHp": 9999,
+      "maxHp": 9999,
+      "fixedHp": true,
+      "special": true,
+      "intents": [
+        {
+          "type": "Hidden"
+        }
+      ]
+    },
+    {
+      "name": "Assassin Ruby Raider",
+      "className": "AssassinRubyRaider",
+      "minHp": 18,
+      "maxHp": 23,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 10
+        }
+      ]
+    },
+    {
+      "name": "Axe Ruby Raider",
+      "className": "AxeRubyRaider",
+      "minHp": 20,
+      "maxHp": 22,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 5
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 5
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "name": "Axebot",
+      "className": "Axebot",
+      "minHp": 70,
+      "maxHp": 78,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 10,
+          "hits": 2,
+          "totalDamage": 20
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Battle Friend V1",
+      "className": "BattleFriendV1",
+      "minHp": 75,
+      "maxHp": 75,
+      "fixedHp": true,
+      "special": false,
+      "intents": []
+    },
+    {
+      "name": "Battle Friend V2",
+      "className": "BattleFriendV2",
+      "minHp": 150,
+      "maxHp": 150,
+      "fixedHp": true,
+      "special": false,
+      "intents": []
+    },
+    {
+      "name": "Battle Friend V3",
+      "className": "BattleFriendV3",
+      "minHp": 300,
+      "maxHp": 300,
+      "fixedHp": true,
+      "special": false,
+      "intents": []
+    },
+    {
+      "name": "Big Dummy",
+      "className": "BigDummy",
+      "minHp": 9999,
+      "maxHp": 9999,
+      "fixedHp": true,
+      "special": true,
+      "intents": [
+        {
+          "type": "Hidden"
+        }
+      ]
+    },
+    {
+      "name": "Bowlbug Egg",
+      "className": "BowlbugEgg",
+      "minHp": 21,
+      "maxHp": 22,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Bowlbug Nectar",
+      "className": "BowlbugNectar",
+      "minHp": 35,
+      "maxHp": 38,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 3
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 3
+        }
+      ]
+    },
+    {
+      "name": "Bowlbug Rock",
+      "className": "BowlbugRock",
+      "minHp": 45,
+      "maxHp": 48,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "Stun"
+        }
+      ]
+    },
+    {
+      "name": "Bowlbug Silk",
+      "className": "BowlbugSilk",
+      "minHp": 40,
+      "maxHp": 43,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 2,
+          "totalDamage": 8
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Brute Ruby Raider",
+      "className": "BruteRubyRaider",
+      "minHp": 30,
+      "maxHp": 33,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Bygone Effigy",
+      "className": "BygoneEffigy",
+      "minHp": 127,
+      "maxHp": 127,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Sleep"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Sleep"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        }
+      ]
+    },
+    {
+      "name": "Byrdonis",
+      "className": "Byrdonis",
+      "minHp": 81,
+      "maxHp": 84,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 3,
+          "totalDamage": 9
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 17
+        }
+      ]
+    },
+    {
+      "name": "Byrdpip",
+      "className": "Byrdpip",
+      "minHp": 9999,
+      "maxHp": 9999,
+      "fixedHp": true,
+      "special": true,
+      "intents": []
+    },
+    {
+      "name": "Calcified Cultist",
+      "className": "CalcifiedCultist",
+      "minHp": 38,
+      "maxHp": 41,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 9
+        }
+      ]
+    },
+    {
+      "name": "Ceremonial Beast",
+      "className": "CeremonialBeast",
+      "minHp": 252,
+      "maxHp": 252,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Stun"
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 17
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Chomper",
+      "className": "Chomper",
+      "minHp": 60,
+      "maxHp": 64,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 8,
+          "hits": 2,
+          "totalDamage": 16
+        },
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Corpse Slug",
+      "className": "CorpseSlug",
+      "minHp": 25,
+      "maxHp": 27,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 2,
+          "totalDamage": 6
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Crossbow Ruby Raider",
+      "className": "CrossbowRubyRaider",
+      "minHp": 18,
+      "maxHp": 21,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Crusher",
+      "className": "Crusher",
+      "minHp": 209,
+      "maxHp": 209,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 4
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 6,
+          "hits": 2,
+          "totalDamage": 12
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        },
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Cubex Construct",
+      "className": "CubexConstruct",
+      "minHp": 65,
+      "maxHp": 65,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 5,
+          "hits": 2,
+          "totalDamage": 10
+        }
+      ]
+    },
+    {
+      "name": "Damp Cultist",
+      "className": "DampCultist",
+      "minHp": 51,
+      "maxHp": 53,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 1
+        }
+      ]
+    },
+    {
+      "name": "Decimillipede Segment",
+      "className": "DecimillipedeSegment",
+      "minHp": 40,
+      "maxHp": 46,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 5,
+          "hits": 2,
+          "totalDamage": 10
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Heal"
+        }
+      ]
+    },
+    {
+      "name": "Deprecated Monster",
+      "className": "DeprecatedMonster",
+      "minHp": 0,
+      "maxHp": 0,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Hidden"
+        }
+      ]
+    },
+    {
+      "name": "Devoted Sculptor",
+      "className": "DevotedSculptor",
+      "minHp": 162,
+      "maxHp": 162,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "name": "Entomancer",
+      "className": "Entomancer",
+      "minHp": 145,
+      "maxHp": 145,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 7,
+          "totalDamage": 21
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        }
+      ]
+    },
+    {
+      "name": "Exoskeleton",
+      "className": "Exoskeleton",
+      "minHp": 24,
+      "maxHp": 28,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 1,
+          "hits": 3,
+          "totalDamage": 3
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Eye With Teeth",
+      "className": "EyeWithTeeth",
+      "minHp": 6,
+      "maxHp": 6,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Fabricator",
+      "className": "Fabricator",
+      "minHp": 150,
+      "maxHp": 150,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        },
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "name": "Fake Merchant Monster",
+      "className": "FakeMerchantMonster",
+      "minHp": 165,
+      "maxHp": 165,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 2,
+          "hits": 8,
+          "totalDamage": 16
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 9
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Fat Gremlin",
+      "className": "FatGremlin",
+      "minHp": 13,
+      "maxHp": 17,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Stun"
+        },
+        {
+          "type": "Escape"
+        }
+      ]
+    },
+    {
+      "name": "Flail Knight",
+      "className": "FlailKnight",
+      "minHp": 101,
+      "maxHp": 101,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 9,
+          "hits": 2,
+          "totalDamage": 18
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        }
+      ]
+    },
+    {
+      "name": "Flyconid",
+      "className": "Flyconid",
+      "minHp": 47,
+      "maxHp": 49,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        }
+      ]
+    },
+    {
+      "name": "Fogmog",
+      "className": "Fogmog",
+      "minHp": 74,
+      "maxHp": 74,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        }
+      ]
+    },
+    {
+      "name": "Fossil Stalker",
+      "className": "FossilStalker",
+      "minHp": 51,
+      "maxHp": 53,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 9
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 2,
+          "totalDamage": 6
+        }
+      ]
+    },
+    {
+      "name": "Frog Knight",
+      "className": "FrogKnight",
+      "minHp": 191,
+      "maxHp": 191,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 21
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "name": "Fuzzy Wurm Crawler",
+      "className": "FuzzyWurmCrawler",
+      "minHp": 55,
+      "maxHp": 57,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 4
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Gas Bomb",
+      "className": "GasBomb",
+      "minHp": 7,
+      "maxHp": 7,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "DeathBlow"
+        }
+      ]
+    },
+    {
+      "name": "Globe Head",
+      "className": "GlobeHead",
+      "minHp": 148,
+      "maxHp": 148,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 6,
+          "hits": 3,
+          "totalDamage": 18
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Gremlin Merc",
+      "className": "GremlinMerc",
+      "minHp": 47,
+      "maxHp": 49,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 7,
+          "hits": 2,
+          "totalDamage": 14
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 6,
+          "hits": 2,
+          "totalDamage": 12
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Guardbot",
+      "className": "Guardbot",
+      "minHp": 16,
+      "maxHp": 20,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Haunted Ship",
+      "className": "HauntedShip",
+      "minHp": 63,
+      "maxHp": 63,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 3,
+          "totalDamage": 12
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Hunter Killer",
+      "className": "HunterKiller",
+      "minHp": 121,
+      "maxHp": 121,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 17
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 7,
+          "hits": 3,
+          "totalDamage": 21
+        }
+      ]
+    },
+    {
+      "name": "Infested Prism",
+      "className": "InfestedPrism",
+      "minHp": 161,
+      "maxHp": 161,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 5,
+          "hits": 3,
+          "totalDamage": 15
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Inklet",
+      "className": "Inklet",
+      "minHp": 11,
+      "maxHp": 17,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 3
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 2,
+          "hits": 3,
+          "totalDamage": 6
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 10
+        }
+      ]
+    },
+    {
+      "name": "Kin Follower",
+      "className": "KinFollower",
+      "minHp": 58,
+      "maxHp": 59,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 5
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 2,
+          "hits": 2,
+          "totalDamage": 4
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Kin Priest",
+      "className": "KinPriest",
+      "minHp": 190,
+      "maxHp": 190,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 3,
+          "totalDamage": 9
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Knowledge Demon",
+      "className": "KnowledgeDemon",
+      "minHp": 379,
+      "maxHp": 379,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 17
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 8,
+          "hits": 3,
+          "totalDamage": 24
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        },
+        {
+          "type": "Heal"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Lagavulin Matriarch",
+      "className": "LagavulinMatriarch",
+      "minHp": 222,
+      "maxHp": 222,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Sleep"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 19
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 9,
+          "hits": 2,
+          "totalDamage": 18
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Leaf Slime M",
+      "className": "LeafSlimeM",
+      "minHp": 32,
+      "maxHp": 35,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Leaf Slime S",
+      "className": "LeafSlimeS",
+      "minHp": 11,
+      "maxHp": 15,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 3
+        },
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Living Fog",
+      "className": "LivingFog",
+      "minHp": 80,
+      "maxHp": 80,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "CardDebuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 5
+        },
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        }
+      ]
+    },
+    {
+      "name": "Living Shield",
+      "className": "LivingShield",
+      "minHp": 55,
+      "maxHp": 55,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Louse Progenitor",
+      "className": "LouseProgenitor",
+      "minHp": 134,
+      "maxHp": 136,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 9
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Magi Knight",
+      "className": "MagiKnight",
+      "minHp": 82,
+      "maxHp": 82,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 35
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 10
+        }
+      ]
+    },
+    {
+      "name": "Mawler",
+      "className": "Mawler",
+      "minHp": 72,
+      "maxHp": 72,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 2,
+          "totalDamage": 8
+        }
+      ]
+    },
+    {
+      "name": "Mecha Knight",
+      "className": "MechaKnight",
+      "minHp": 300,
+      "maxHp": 300,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 25
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 35
+        }
+      ]
+    },
+    {
+      "name": "Multi Attack Move Monster",
+      "className": "MultiAttackMoveMonster",
+      "minHp": 999,
+      "maxHp": 999,
+      "fixedHp": true,
+      "special": true,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 1,
+          "hits": 5,
+          "totalDamage": 5
+        }
+      ]
+    },
+    {
+      "name": "Myte",
+      "className": "Myte",
+      "minHp": 61,
+      "maxHp": 67,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Status"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 4
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Nibbit",
+      "className": "Nibbit",
+      "minHp": 42,
+      "maxHp": 46,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Noisebot",
+      "className": "Noisebot",
+      "minHp": 18,
+      "maxHp": 23,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "One Hp Monster",
+      "className": "OneHpMonster",
+      "minHp": 1,
+      "maxHp": 1,
+      "fixedHp": true,
+      "special": true,
+      "intents": [
+        {
+          "type": "Hidden"
+        }
+      ]
+    },
+    {
+      "name": "Osty",
+      "className": "Osty",
+      "minHp": 1,
+      "maxHp": 1,
+      "fixedHp": true,
+      "special": true,
+      "intents": []
+    },
+    {
+      "name": "Ovicopter",
+      "className": "Ovicopter",
+      "minHp": 124,
+      "maxHp": 130,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Owl Magistrate",
+      "className": "OwlMagistrate",
+      "minHp": 231,
+      "maxHp": 231,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 6,
+          "totalDamage": 24
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 33
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Paels Legion",
+      "className": "PaelsLegion",
+      "minHp": 9999,
+      "maxHp": 9999,
+      "fixedHp": true,
+      "special": true,
+      "intents": []
+    },
+    {
+      "name": "Parafright",
+      "className": "Parafright",
+      "minHp": 21,
+      "maxHp": 21,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        }
+      ]
+    },
+    {
+      "name": "Phantasmal Gardener",
+      "className": "PhantasmalGardener",
+      "minHp": 26,
+      "maxHp": 31,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 5
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 1,
+          "hits": 3,
+          "totalDamage": 3
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Phrog Parasite",
+      "className": "PhrogParasite",
+      "minHp": 61,
+      "maxHp": 64,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Status"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 4,
+          "totalDamage": 16
+        }
+      ]
+    },
+    {
+      "name": "Punch Construct",
+      "className": "PunchConstruct",
+      "minHp": 55,
+      "maxHp": 55,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 5,
+          "hits": 2,
+          "totalDamage": 10
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Queen",
+      "className": "Queen",
+      "minHp": 400,
+      "maxHp": 400,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "CardDebuff"
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 5,
+          "totalDamage": 15
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Rocket",
+      "className": "Rocket",
+      "minHp": 199,
+      "maxHp": 199,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 3
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 31
+        },
+        {
+          "type": "Sleep"
+        }
+      ]
+    },
+    {
+      "name": "Scroll Of Biting",
+      "className": "ScrollOfBiting",
+      "minHp": 30,
+      "maxHp": 37,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 5,
+          "hits": 2,
+          "totalDamage": 10
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Seapunk",
+      "className": "Seapunk",
+      "minHp": 44,
+      "maxHp": 46,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 2,
+          "hits": 4,
+          "totalDamage": 8
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Sewer Clam",
+      "className": "SewerClam",
+      "minHp": 56,
+      "maxHp": 56,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 10
+        }
+      ]
+    },
+    {
+      "name": "Shrinker Beetle",
+      "className": "ShrinkerBeetle",
+      "minHp": 38,
+      "maxHp": 40,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        }
+      ]
+    },
+    {
+      "name": "Single Attack Move Monster",
+      "className": "SingleAttackMoveMonster",
+      "minHp": 999,
+      "maxHp": 999,
+      "fixedHp": true,
+      "special": true,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 1
+        }
+      ]
+    },
+    {
+      "name": "Skulking Colony",
+      "className": "SkulkingColony",
+      "minHp": 75,
+      "maxHp": 75,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 9
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 7,
+          "hits": 2,
+          "totalDamage": 14
+        }
+      ]
+    },
+    {
+      "name": "Slimed Berserker",
+      "className": "SlimedBerserker",
+      "minHp": 261,
+      "maxHp": 261,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 30
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 4,
+          "totalDamage": 16
+        }
+      ]
+    },
+    {
+      "name": "Slithering Strangler",
+      "className": "SlitheringStrangler",
+      "minHp": 53,
+      "maxHp": 55,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        }
+      ]
+    },
+    {
+      "name": "Sludge Spinner",
+      "className": "SludgeSpinner",
+      "minHp": 37,
+      "maxHp": 39,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Slumbering Beetle",
+      "className": "SlumberingBeetle",
+      "minHp": 86,
+      "maxHp": 86,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Sleep"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Snapping Jaxfruit",
+      "className": "SnappingJaxfruit",
+      "minHp": 31,
+      "maxHp": 33,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 3
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Sneaky Gremlin",
+      "className": "SneakyGremlin",
+      "minHp": 10,
+      "maxHp": 14,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Stun"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 9
+        }
+      ]
+    },
+    {
+      "name": "Soul Fysh",
+      "className": "SoulFysh",
+      "minHp": 211,
+      "maxHp": 211,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Status"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Soul Nexus",
+      "className": "SoulNexus",
+      "minHp": 234,
+      "maxHp": 234,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 29
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 6,
+          "hits": 4,
+          "totalDamage": 24
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Spectral Knight",
+      "className": "SpectralKnight",
+      "minHp": 93,
+      "maxHp": 93,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 3,
+          "totalDamage": 9
+        }
+      ]
+    },
+    {
+      "name": "Spiny Toad",
+      "className": "SpinyToad",
+      "minHp": 116,
+      "maxHp": 119,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 23
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 17
+        }
+      ]
+    },
+    {
+      "name": "Stabbot",
+      "className": "Stabbot",
+      "minHp": 18,
+      "maxHp": 23,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Ten Hp Monster",
+      "className": "TenHpMonster",
+      "minHp": 10,
+      "maxHp": 10,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Hidden"
+        }
+      ]
+    },
+    {
+      "name": "Terror Eel",
+      "className": "TerrorEel",
+      "minHp": 140,
+      "maxHp": 140,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 3,
+          "totalDamage": 9
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Stun"
+        },
+        {
+          "type": "Debuff"
+        }
+      ]
+    },
+    {
+      "name": "Test Subject",
+      "className": "TestSubject",
+      "minHp": 100,
+      "maxHp": 100,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Heal"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 20
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 10
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 10,
+          "hits": 3,
+          "totalDamage": 30
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 45
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "The Adversary Mk One",
+      "className": "TheAdversaryMkOne",
+      "minHp": 100,
+      "maxHp": 100,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 12
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 8,
+          "hits": 2,
+          "totalDamage": 16
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "The Adversary Mk Three",
+      "className": "TheAdversaryMkThree",
+      "minHp": 300,
+      "maxHp": 300,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 10,
+          "hits": 2,
+          "totalDamage": 20
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "The Adversary Mk Two",
+      "className": "TheAdversaryMkTwo",
+      "minHp": 200,
+      "maxHp": 200,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 9,
+          "hits": 2,
+          "totalDamage": 18
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "The Forgotten",
+      "className": "TheForgotten",
+      "minHp": 106,
+      "maxHp": 106,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack"
+        }
+      ]
+    },
+    {
+      "name": "The Insatiable",
+      "className": "TheInsatiable",
+      "minHp": 321,
+      "maxHp": 321,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 8,
+          "hits": 2,
+          "totalDamage": 16
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 28
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "The Lost",
+      "className": "TheLost",
+      "minHp": 93,
+      "maxHp": 93,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 4,
+          "hits": 2,
+          "totalDamage": 8
+        }
+      ]
+    },
+    {
+      "name": "The Obscura",
+      "className": "TheObscura",
+      "minHp": 123,
+      "maxHp": 123,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 10
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Defend"
+        }
+      ]
+    },
+    {
+      "name": "Thieving Hopper",
+      "className": "ThievingHopper",
+      "minHp": 79,
+      "maxHp": 79,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 17
+        },
+        {
+          "type": "CardDebuff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 21
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Escape"
+        }
+      ]
+    },
+    {
+      "name": "Toadpole",
+      "className": "Toadpole",
+      "minHp": 21,
+      "maxHp": 25,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 3,
+          "totalDamage": 9
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Torch Head Amalgam",
+      "className": "TorchHeadAmalgam",
+      "minHp": 199,
+      "maxHp": 199,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 26
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 18
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 8,
+          "hits": 3,
+          "totalDamage": 24
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        }
+      ]
+    },
+    {
+      "name": "Tough Egg",
+      "className": "ToughEgg",
+      "minHp": 14,
+      "maxHp": 18,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Summon"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 4
+        }
+      ]
+    },
+    {
+      "name": "Tracker Ruby Raider",
+      "className": "TrackerRubyRaider",
+      "minHp": 21,
+      "maxHp": 25,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 1,
+          "hits": 8,
+          "totalDamage": 8
+        }
+      ]
+    },
+    {
+      "name": "Tunneler",
+      "className": "Tunneler",
+      "minHp": 87,
+      "maxHp": 87,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Defend"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 23
+        },
+        {
+          "type": "Stun"
+        }
+      ]
+    },
+    {
+      "name": "Turret Operator",
+      "className": "TurretOperator",
+      "minHp": 41,
+      "maxHp": 41,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "MultiAttack",
+          "damage": 3,
+          "hits": 5,
+          "totalDamage": 15
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Twig Slime M",
+      "className": "TwigSlimeM",
+      "minHp": 26,
+      "maxHp": 28,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 11
+        },
+        {
+          "type": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Twig Slime S",
+      "className": "TwigSlimeS",
+      "minHp": 7,
+      "maxHp": 11,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 4
+        }
+      ]
+    },
+    {
+      "name": "Two Tailed Rat",
+      "className": "TwoTailedRat",
+      "minHp": 17,
+      "maxHp": 21,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Summon"
+        }
+      ]
+    },
+    {
+      "name": "Vantom",
+      "className": "Vantom",
+      "minHp": 173,
+      "maxHp": 173,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 7
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 6,
+          "hits": 2,
+          "totalDamage": 12
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 26
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Buff"
+        }
+      ]
+    },
+    {
+      "name": "Vine Shambler",
+      "className": "VineShambler",
+      "minHp": 61,
+      "maxHp": 61,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 8
+        },
+        {
+          "type": "CardDebuff"
+        },
+        {
+          "type": "MultiAttack",
+          "damage": 6,
+          "hits": 2,
+          "totalDamage": 12
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 16
+        }
+      ]
+    },
+    {
+      "name": "Waterfall Giant",
+      "className": "WaterfallGiant",
+      "minHp": 240,
+      "maxHp": 240,
+      "fixedHp": true,
+      "special": false,
+      "intents": [
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 15
+        },
+        {
+          "type": "Debuff"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 10
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Heal"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack"
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "SingleAttack",
+          "damage": 13
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Stun"
+        },
+        {
+          "type": "DeathBlow"
+        }
+      ]
+    },
+    {
+      "name": "Wriggler",
+      "className": "Wriggler",
+      "minHp": 17,
+      "maxHp": 21,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 6
+        },
+        {
+          "type": "Buff"
+        },
+        {
+          "type": "Status"
+        },
+        {
+          "type": "Stun"
+        }
+      ]
+    },
+    {
+      "name": "Zapbot",
+      "className": "Zapbot",
+      "minHp": 18,
+      "maxHp": 23,
+      "fixedHp": false,
+      "special": false,
+      "intents": [
+        {
+          "type": "SingleAttack",
+          "damage": 14
+        }
+      ]
+    }
+  ]
+}

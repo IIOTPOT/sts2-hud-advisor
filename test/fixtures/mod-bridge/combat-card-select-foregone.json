@@ -1,0 +1,606 @@
+{
+ "schema": "sts-hud-bridge/0.3.14",
+ "mod": {
+  "id": "StsHudBridge",
+  "version": "0.3.14"
+ },
+ "affects_gameplay": false,
+ "inRun": true,
+ "screen": "NCombatPileCardSelectScreen",
+ "screenType": "combat_card_select",
+ "run": {
+  "characterId": "CHARACTER.SILENT",
+  "character": "loc:Silent",
+  "act": 3,
+  "floor": 10,
+  "totalFloor": 44,
+  "ascension": 0,
+  "room": "Monster",
+  "hp": 57,
+  "maxHp": 94,
+  "gold": 210,
+  "maxEnergy": 3,
+  "deck": [],
+  "relics": [],
+  "potions": [],
+  "potionSlots": 3
+ },
+ "combat": {
+  "turn": 3,
+  "round": 3,
+  "side": "Player",
+  "phase": "Start",
+  "energy": 3,
+  "maxEnergy": 3,
+  "stars": 0,
+  "player": {
+   "hp": 57,
+   "maxHp": 94,
+   "block": 0,
+   "powers": [
+    {
+     "id": "POWER.FOREGONE_CONCLUSION_POWER",
+     "name": "loc:Foregone Conclusion",
+     "amount": 2,
+     "displayAmount": 2
+    }
+   ]
+  },
+  "drawPile": 11,
+  "discardPile": 0,
+  "exhaustPile": 0,
+  "handLimit": 10,
+  "drawPileCards": [
+   {
+    "id": "CARD.PARSE",
+    "name": "loc:Parse",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [
+     "Ethereal"
+    ],
+    "vars": {
+     "Cards": {
+      "base": 4,
+      "value": 4
+     }
+    }
+   },
+   {
+    "id": "CARD.INFLAME",
+    "name": "loc:Inflame",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "StrengthPower": {
+      "base": 2,
+      "value": 2
+     }
+    }
+   },
+   {
+    "id": "CARD.DELAY",
+    "name": "loc:Delay",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 2,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Block": {
+      "base": 11,
+      "value": 11
+     },
+     "Energy": {
+      "base": 1,
+      "value": 1
+     }
+    }
+   },
+   {
+    "id": "CARD.DELAY",
+    "name": "loc:Delay",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 2,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Block": {
+      "base": 11,
+      "value": 11
+     },
+     "Energy": {
+      "base": 1,
+      "value": 1
+     }
+    }
+   },
+   {
+    "id": "CARD.ACCURACY",
+    "name": "loc:Accuracy",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "AccuracyPower": {
+      "base": 6,
+      "value": 6
+     }
+    }
+   },
+   {
+    "id": "CARD.MONOLOGUE",
+    "name": "loc:Monologue",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [
+     "Retain"
+    ],
+    "vars": {
+     "Power": {
+      "base": 2,
+      "value": 2
+     }
+    }
+   },
+   {
+    "id": "CARD.FAN_OF_KNIVES",
+    "name": "loc:Fan of Knives",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 2,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Shivs": {
+      "base": 4,
+      "value": 4
+     }
+    }
+   },
+   {
+    "id": "CARD.THE_HUNT",
+    "name": "loc:The Hunt",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "target": "AnyEnemy",
+    "keywords": [
+     "Exhaust"
+    ],
+    "vars": {
+     "Damage": {
+      "base": 10,
+      "value": 10
+     }
+    }
+   },
+   {
+    "id": "CARD.NEUROSURGE",
+    "name": "loc:Neurosurge",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Energy": {
+      "base": 3,
+      "value": 3
+     },
+     "Cards": {
+      "base": 2,
+      "value": 2
+     },
+     "NeurosurgePower": {
+      "base": 3,
+      "value": 3
+     }
+    }
+   },
+   {
+    "id": "CARD.ASCENDERS_BANE",
+    "name": "loc:Ascender's Bane",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Curse",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": -1,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [
+     "Unplayable",
+     "Ethereal",
+     "Eternal"
+    ],
+    "vars": {}
+   },
+   {
+    "id": "CARD.SOUL",
+    "name": "loc:Soul",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "target": "Self",
+    "keywords": [
+     "Exhaust"
+    ],
+    "vars": {
+     "Cards": {
+      "base": 2,
+      "value": 2
+     }
+    }
+   }
+  ],
+  "discardPileCards": [],
+  "exhaustPileCards": [],
+  "turnState": "dealing",
+  "actions": {
+   "running": true,
+   "queueEmpty": false,
+   "playerActionsDisabled": true,
+   "enemyTurnStarted": false,
+   "endingTurn": false,
+   "effectResolving": false
+  },
+  "orbSlots": 0,
+  "orbs": [],
+  "osty": null,
+  "potions": [],
+  "relics": [],
+  "playedThisTurn": {
+   "cards": 0,
+   "attacks": 0,
+   "skills": 0,
+   "powers": 0,
+   "bound": 0
+  },
+  "hand": [],
+  "enemies": [
+   {
+    "index": 0,
+    "combatId": 1,
+    "id": "MONSTER.TEST_ACT3_BRUTE",
+    "name": "loc:Test Act3 Brute",
+    "hp": 96,
+    "maxHp": 120,
+    "block": 0,
+    "hittable": true,
+    "move": "SMASH",
+    "powers": [],
+    "intents": [
+     {
+      "type": "Attack",
+      "kind": "SingleAttackIntent",
+      "damage": 22,
+      "hits": 1,
+      "total": 22
+     }
+    ]
+   }
+  ]
+ },
+ "combatSelect": {
+  "kind": "pile",
+  "pile": "Draw",
+  "promptTable": "powers",
+  "purpose": "FOREGONE_CONCLUSION_POWER.selectionScreenPrompt",
+  "prompt": "loc: choose 2 cards",
+  "minSelect": 2,
+  "maxSelect": 2,
+  "cancelable": false,
+  "resolving": [],
+  "cards": [
+   {
+    "id": "CARD.PARSE",
+    "name": "loc:Parse",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [
+     "Ethereal"
+    ],
+    "vars": {
+     "Cards": {
+      "base": 4,
+      "value": 4
+     }
+    }
+   },
+   {
+    "id": "CARD.INFLAME",
+    "name": "loc:Inflame",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "StrengthPower": {
+      "base": 2,
+      "value": 2
+     }
+    }
+   },
+   {
+    "id": "CARD.DELAY",
+    "name": "loc:Delay",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 2,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Block": {
+      "base": 11,
+      "value": 11
+     },
+     "Energy": {
+      "base": 1,
+      "value": 1
+     }
+    }
+   },
+   {
+    "id": "CARD.DELAY",
+    "name": "loc:Delay",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 2,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Block": {
+      "base": 11,
+      "value": 11
+     },
+     "Energy": {
+      "base": 1,
+      "value": 1
+     }
+    }
+   },
+   {
+    "id": "CARD.ACCURACY",
+    "name": "loc:Accuracy",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "AccuracyPower": {
+      "base": 6,
+      "value": 6
+     }
+    }
+   },
+   {
+    "id": "CARD.MONOLOGUE",
+    "name": "loc:Monologue",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [
+     "Retain"
+    ],
+    "vars": {
+     "Power": {
+      "base": 2,
+      "value": 2
+     }
+    }
+   },
+   {
+    "id": "CARD.FAN_OF_KNIVES",
+    "name": "loc:Fan of Knives",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 2,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Shivs": {
+      "base": 4,
+      "value": 4
+     }
+    }
+   },
+   {
+    "id": "CARD.THE_HUNT",
+    "name": "loc:The Hunt",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "AnyEnemy",
+    "keywords": [
+     "Exhaust"
+    ],
+    "vars": {
+     "Damage": {
+      "base": 10,
+      "value": 10,
+      "vs": [
+       10
+      ]
+     }
+    }
+   },
+   {
+    "id": "CARD.NEUROSURGE",
+    "name": "loc:Neurosurge",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [],
+    "vars": {
+     "Energy": {
+      "base": 3,
+      "value": 3
+     },
+     "Cards": {
+      "base": 2,
+      "value": 2
+     },
+     "NeurosurgePower": {
+      "base": 3,
+      "value": 3
+     }
+    }
+   },
+   {
+    "id": "CARD.ASCENDERS_BANE",
+    "name": "loc:Ascender's Bane",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Curse",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": -1,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [
+     "Unplayable",
+     "Ethereal",
+     "Eternal"
+    ],
+    "vars": {}
+   },
+   {
+    "id": "CARD.SOUL",
+    "name": "loc:Soul",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "starCost": null,
+    "canPlay": false,
+    "target": "Self",
+    "keywords": [
+     "Exhaust"
+    ],
+    "vars": {
+     "Cards": {
+      "base": 2,
+      "value": 2
+     }
+    }
+   }
+  ]
+ },
+ "debug": []
+}

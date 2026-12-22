@@ -1,0 +1,595 @@
+{
+  "notes": "card_reward через reward-crop OCR slots побеждает full-screen noise — test/ocr-smoke.test.js Codex-база (a10:REGENT): все три карты ниже средней доли взятия (13–14%, Devastate 9%), в 3-м акте при большой колоде → «Пропусти награду». Пропуск на данных (2026-12-19): решение «Пропусти награду» не изменилось; 3-й акт, сообщество пропускает такой набор ~64%, с контекстом (разбавление большой колоды) ~76% ≥ 50%; причина теперь «все три берут редко (9–14%), колода уже собрана»; skipThreshold 5.8→10.4 (лучшей карте нужен score 10.4); добавлено поле skipModel. Контекст Codex (2026-12-19, a10:REGENT): решение «Пропусти награду» не изменилось. Ручные правила 3-го акта заменены данными (акт 3, колода 25+): Collision Course в такой клетке берут в 6% против 21% в среднем. Пропуск по клеткам «акт × размер колоды» (source context): пропускают ~78%, причина «все три берут редко (4–13%), колода уже собрана»; skipThreshold 10.4→8.4. Причины по-русски (2026-12-20): ranked[].reasons теперь переведены в оценщике, исходные английские коды — в новом поле reasonCodes; оценки и порядок не изменились. Решающая причина: у Collision Course база выше, чем у первой Resonance, поэтому у неё первой идёт «−1.6: в акте 3 при колоде 25+ карт берут в 6% (в среднем 21%)», а у Resonance — «выше Collision Course: у той −1.6 — …»; detail начинается с этой причины. «Чего не хватает колоде» (2026-12-20, data/deck-role-effects.json): в advice добавлен deckProfile (профиль колоды по ролям). Акт 3, все карты не улучшены: поправка корзины «обычная» −0.31 логита → −0.5 у каждой (Resonance 4.8→4.3, Collision Course 3.4→2.9, Devastate 2.2→1.7); решение «Пропусти» не изменилось, пропуск с контекстом ~83%, skipThreshold 8.4→8.7.",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Choose a Card\n      Debris\n      Star\n      Skill\n      Attack\n      Puts one Debris among the held cards.\n      Deal 40 damage.\n      Skip\n    ",
+      "confidence": 38,
+      "lines": [
+        {
+          "text": "",
+          "conf": 38,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Choose a Card",
+          "conf": 38,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Debris",
+          "conf": 38,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Star",
+          "conf": 38,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      Skill",
+          "conf": 38,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "      Attack",
+          "conf": 38,
+          "top": 120,
+          "left": 0
+        },
+        {
+          "text": "      Puts one Debris among the held cards.",
+          "conf": 38,
+          "top": 144,
+          "left": 0
+        },
+        {
+          "text": "      Deal 40 damage.",
+          "conf": 38,
+          "top": 168,
+          "left": 0
+        },
+        {
+          "text": "      Skip",
+          "conf": 38,
+          "top": 192,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 38,
+          "top": 216,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "rewardOcr": {
+      "source": "reward-crops",
+      "slots": [
+        {
+          "slotIndex": 0,
+          "titleText": "Collision Course",
+          "bodyText": "Deal 11 damage. Puts one Debris among the held cards.",
+          "confidence": 92
+        },
+        {
+          "slotIndex": 1,
+          "titleText": "Resonancet",
+          "bodyText": "Gain 2 Strength. Every enemy has 1 Strength less.",
+          "confidence": 89
+        },
+        {
+          "slotIndex": 2,
+          "titleText": "Devastatet",
+          "bodyText": "Deal 40 damage.",
+          "confidence": 89
+        }
+      ]
+    },
+    "state": {
+      "character": "Regent",
+      "act": 3,
+      "floor": 35,
+      "hp": 64,
+      "maxHp": 75,
+      "deck": [
+        "Run Card 1",
+        "Run Card 2",
+        "Run Card 3",
+        "Run Card 4",
+        "Run Card 5",
+        "Run Card 6",
+        "Run Card 7",
+        "Run Card 8",
+        "Run Card 9",
+        "Run Card 10",
+        "Run Card 11",
+        "Run Card 12",
+        "Run Card 13",
+        "Run Card 14",
+        "Run Card 15",
+        "Run Card 16",
+        "Run Card 17",
+        "Run Card 18",
+        "Run Card 19",
+        "Run Card 20",
+        "Run Card 21",
+        "Run Card 22",
+        "Run Card 23",
+        "Run Card 24",
+        "Run Card 25",
+        "Run Card 26"
+      ],
+      "relics": [
+        "Divine Right"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "card_reward",
+    "confidence": 75,
+    "advice": {
+      "recommendation": "Пропусти награду",
+      "detail": "Resonance: тир C. выше Collision Course: у той −1.6 — в акте 3 при колоде 25+ карт берут в 6% (в среднем 21%); берут в 14%, винрейт −1%.",
+      "pick": null,
+      "alternative": "Collision Course (2.9, D)",
+      "ranked": [
+        {
+          "card": {
+            "id": "CARD.RESONANCE",
+            "key": "RESONANCE",
+            "name": "Resonance",
+            "class": "Regent",
+            "mechanicTags": [
+              "strength",
+              "aoe"
+            ],
+            "effectTags": [
+              "strength",
+              "scaling"
+            ],
+            "textSignals": [
+              "strength",
+              "power",
+              "gainStrength",
+              "roleAll",
+              "roleScaling"
+            ],
+            "assemblyType": "Resonance",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "strength",
+              "aoe",
+              "scaling",
+              "debuff"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.43,
+            "priorSource": "auto",
+            "type": "Skill",
+            "baseScore": 7,
+            "tier": "B",
+            "roles": [
+              "scaling"
+            ],
+            "archetypes": [
+              "strength"
+            ],
+            "confidence": 0.43,
+            "cost": 1,
+            "summary": "Gain Strength. All enemies lose Strength.",
+            "notes": "Хороший разгон силы и одновременное ослабление врагов."
+          },
+          "score": 4.3,
+          "tier": "C",
+          "breakdown": {
+            "basePrior": 4.8,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 0,
+            "deckNeeds": -0.5
+          },
+          "reasons": [
+            "выше Collision Course: у той −1.6 — в акте 3 при колоде 25+ карт берут в 6% (в среднем 21%)",
+            "берут в 14%, винрейт −1%"
+          ],
+          "reasonCodes": [
+            "берут в 14%, винрейт −1%"
+          ],
+          "deckNeeds": [
+            {
+              "rule": "upgraded",
+              "band": "base",
+              "delta": -0.313
+            }
+          ],
+          "community": {
+            "slice": "a10:REGENT",
+            "pickRate": 13.6,
+            "lift": -1.3,
+            "liftN": 11409,
+            "offered": 73484,
+            "base": 4.8,
+            "priorBase": 7
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.127,
+            "overallRate": 0.129,
+            "actDelta": -0.017,
+            "pairDelta": 0,
+            "scoreAdjust": 0,
+            "actScore": 0,
+            "plus": null,
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.COLLISION_COURSE",
+            "key": "COLLISION_COURSE",
+            "name": "Collision Course",
+            "class": "Regent",
+            "mechanicTags": [
+              "damage"
+            ],
+            "effectTags": [
+              "damage"
+            ],
+            "textSignals": [
+              "roleDamage"
+            ],
+            "assemblyType": "CollisionCourse",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "damage",
+              "debris",
+              "generate",
+              "status",
+              "tempo"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.49,
+            "priorSource": "auto",
+            "type": "Attack",
+            "baseScore": 8,
+            "tier": "C",
+            "roles": [
+              "damage"
+            ],
+            "archetypes": [
+              "debris"
+            ],
+            "confidence": 0.49,
+            "cost": 0,
+            "summary": "Deal damage. Add Debris into your hand.",
+            "notes": "Сильный темповый урон; Debris требует места в руке и чистки колоды."
+          },
+          "score": 2.9,
+          "tier": "D",
+          "breakdown": {
+            "basePrior": 5,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": -1.6,
+            "deckNeeds": -0.5
+          },
+          "reasons": [
+            "−1.6: в акте 3 при колоде 25+ карт берут в 6% (в среднем 21%)",
+            "берут в 13%, винрейт +2%"
+          ],
+          "reasonCodes": [
+            "берут в 13%, винрейт +2%",
+            "в акте 3 при колоде 25+ карт берут в 6% (в среднем 21%)"
+          ],
+          "deckNeeds": [
+            {
+              "rule": "upgraded",
+              "band": "base",
+              "delta": -0.313
+            }
+          ],
+          "community": {
+            "slice": "a10:REGENT",
+            "pickRate": 13.4,
+            "lift": 2.4,
+            "liftN": 30598,
+            "offered": 219466,
+            "base": 5,
+            "priorBase": 8
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.057,
+            "overallRate": 0.211,
+            "actDelta": -1,
+            "pairDelta": 0,
+            "scoreAdjust": -1.6,
+            "actScore": -1.6,
+            "plus": null,
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.DEVASTATE",
+            "key": "DEVASTATE",
+            "name": "Devastate",
+            "class": "Regent",
+            "mechanicTags": [
+              "damage"
+            ],
+            "effectTags": [
+              "damage"
+            ],
+            "textSignals": [
+              "roleDamage"
+            ],
+            "assemblyType": "Devastate",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "damage",
+              "frontload",
+              "big-hit"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.41,
+            "priorSource": "auto",
+            "type": "Attack",
+            "baseScore": 7.5,
+            "tier": "B",
+            "roles": [
+              "damage"
+            ],
+            "archetypes": [],
+            "confidence": 0.41,
+            "cost": 1,
+            "summary": "Deal heavy damage.",
+            "notes": "Эффективный разовый урон, но без дополнительной полезности."
+          },
+          "score": 1.7,
+          "tier": "D",
+          "breakdown": {
+            "basePrior": 3.7,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": -1.5,
+            "deckNeeds": -0.5
+          },
+          "reasons": [
+            "берут в 9%, винрейт −6%"
+          ],
+          "reasonCodes": [
+            "берут в 9%, винрейт −6%"
+          ],
+          "deckNeeds": [
+            {
+              "rule": "upgraded",
+              "band": "base",
+              "delta": -0.313
+            }
+          ],
+          "community": {
+            "slice": "a10:REGENT",
+            "pickRate": 8.8,
+            "lift": -5.7,
+            "liftN": 8673,
+            "offered": 81006,
+            "base": 3.7,
+            "priorBase": 7.5
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.04,
+            "overallRate": 0.097,
+            "actDelta": -0.949,
+            "pairDelta": 0,
+            "scoreAdjust": -1.5,
+            "actScore": -1.5,
+            "plus": null,
+            "minus": null
+          }
+        }
+      ],
+      "skipReasons": [
+        "все три берут редко (4–13%), колода уже собрана"
+      ],
+      "skipThreshold": 8.7,
+      "skipModel": {
+        "source": "context",
+        "bar": 0.5,
+        "communitySkip": 0.776,
+        "contextSkip": 0.826,
+        "threshold": 8.7,
+        "pickRates": [
+          12.7,
+          5.7,
+          4
+        ]
+      },
+      "deckProfile": {
+        "size": 26,
+        "basic": 0,
+        "damage": 0,
+        "aoe": 0,
+        "block": 0,
+        "blockShare": 0,
+        "scaling": 0,
+        "draw": 0,
+        "upgraded": 0,
+        "upgradedShare": 0,
+        "cycleLength": 5.2
+      },
+      "confidence": 78
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.COLLISION_COURSE",
+        "name": "Collision Course",
+        "type": "Attack",
+        "class": "Regent",
+        "confidence": 99,
+        "source": "title_crop",
+        "slotIndex": 0,
+        "matchedText": "Collision Course"
+      },
+      {
+        "id": "CARD.RESONANCE",
+        "name": "Resonance",
+        "type": "Skill",
+        "class": "Regent",
+        "confidence": 96,
+        "source": "title_crop",
+        "slotIndex": 1,
+        "matchedText": "Resonancet"
+      },
+      {
+        "id": "CARD.DEVASTATE",
+        "name": "Devastate",
+        "type": "Attack",
+        "class": "Regent",
+        "confidence": 90,
+        "source": "title_crop",
+        "slotIndex": 2,
+        "matchedText": "Devastatet"
+      }
+    ],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Choose a Card\n      Debris\n      Star\n      Skill\n      Attack\n      Puts one Debris among the held cards.\n      Deal 40 damage.\n      Skip\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 38,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Choose a Card",
+        "conf": 38,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Debris",
+        "conf": 38,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Star",
+        "conf": 38,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      Skill",
+        "conf": 38,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "      Attack",
+        "conf": 38,
+        "top": 120,
+        "left": 0
+      },
+      {
+        "text": "      Puts one Debris among the held cards.",
+        "conf": 38,
+        "top": 144,
+        "left": 0
+      },
+      {
+        "text": "      Deal 40 damage.",
+        "conf": 38,
+        "top": 168,
+        "left": 0
+      },
+      {
+        "text": "      Skip",
+        "conf": 38,
+        "top": 192,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 38,
+        "top": 216,
+        "left": 0
+      }
+    ],
+    "rewardOcr": {
+      "source": "reward-crops",
+      "slots": [
+        {
+          "slotIndex": 0,
+          "titleText": "Collision Course",
+          "bodyText": "Deal 11 damage. Puts one Debris among the held cards.",
+          "confidence": 92
+        },
+        {
+          "slotIndex": 1,
+          "titleText": "Resonancet",
+          "bodyText": "Gain 2 Strength. Every enemy has 1 Strength less.",
+          "confidence": 89
+        },
+        {
+          "slotIndex": 2,
+          "titleText": "Devastatet",
+          "bodyText": "Deal 40 damage.",
+          "confidence": 89
+        }
+      ]
+    }
+  }
+}

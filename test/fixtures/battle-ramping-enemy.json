@@ -1,0 +1,196 @@
+{
+  "notes": "P1b: kill-priority now fires on a real ramping roster (Axebot: Buff+attack structured intents). 6x3 intent + HP 70/80 at conf 90 passes the two-factor intent gate; state.enemies=['Axebot'] is fed straight into adviseBattle (analyzer does NOT derive enemies from OCR).",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Falling Star\n      Venerate\n      Manifest Authority\n      Enemy intent 6x3\n      70/80\n      End Turn\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Falling Star",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Venerate",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Manifest Authority",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      Enemy intent 6x3",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "      70/80",
+          "conf": 90,
+          "top": 120,
+          "left": 0
+        },
+        {
+          "text": "      End Turn",
+          "conf": 90,
+          "top": 144,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 168,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Regent",
+      "floor": 3,
+      "hp": 70,
+      "maxHp": 80,
+      "gold": 122,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Falling Star",
+        "Venerate",
+        "Manifest Authority"
+      ],
+      "relics": [],
+      "enemies": [
+        "Axebot"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "battle",
+    "confidence": 72,
+    "advice": {
+      "recommendation": "Сыграй Falling Star рано по главной угрозе: Weak + Vulnerable ускорят добивание.",
+      "detail": "Используй Venerate, если после этого хватает блока; он заряжает payoff-карты на Stars. Manifest Authority хорош, когда нужен блок или гибкая сгенерированная карта. Ищи летал, но урона в колоде мало — переводи бой в безопасность и набор сил. Сначала добей Axebot: он опасен и с каждым ходом бьёт сильнее. Входящий урон в этот ход ~18: планируй блок и дебаффы под него, а не наугад. Урона в колоде мало, а урон врага растёт — затяжной бой опасен: ищи снятие угроз/дебаффы, не уповай на бесконечный блок. Хватит ~18 блока, чтобы выжить в этот ход — не переблокировывай сверх входящего — это минимум на выживание, остаток энергии в урон/дебаффы.",
+      "pick": null
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.FALLING_STAR",
+        "name": "Falling Star",
+        "type": "Attack",
+        "class": "Regent",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.MANIFEST_AUTHORITY",
+        "name": "Manifest Authority",
+        "type": "Skill",
+        "class": "Regent",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.VENERATE",
+        "name": "Venerate",
+        "type": "Skill",
+        "class": "Regent",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": null,
+    "observed": {
+      "hp": 70,
+      "maxHp": 80,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Falling Star\n      Venerate\n      Manifest Authority\n      Enemy intent 6x3\n      70/80\n      End Turn\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Falling Star",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Venerate",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Manifest Authority",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      Enemy intent 6x3",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "      70/80",
+        "conf": 90,
+        "top": 120,
+        "left": 0
+      },
+      {
+        "text": "      End Turn",
+        "conf": 90,
+        "top": 144,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 168,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

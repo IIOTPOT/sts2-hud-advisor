@@ -1,0 +1,112 @@
+{
+  "notes": "MAP-01/MAP-03: экран карты (>=2 якоря Map/Act/Proceed) при низком HP → adviseMap отдаёт HP-safety (Rest-priority) стратегический совет, pick:null",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Map\n      Act 1\n      Proceed\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Map",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Act 1",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Proceed",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Ironclad",
+      "act": 1,
+      "floor": 14,
+      "hp": 18,
+      "maxHp": 75,
+      "gold": 80,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Bash"
+      ],
+      "relics": [
+        "Burning Blood"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "map",
+    "confidence": 50,
+    "advice": {
+      "recommendation": "HP низкий: сначала иди в Rest, чтобы подлечиться, и избегай Elite до восстановления.",
+      "detail": "Балансируй жадность и безопасность: Treasure и Shop почти всегда полезны, Elite — только когда дека и HP позволяют.",
+      "pick": null
+    },
+    "detectedCards": [],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Map\n      Act 1\n      Proceed\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Map",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Act 1",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Proceed",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

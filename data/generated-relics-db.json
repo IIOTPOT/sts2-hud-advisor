@@ -1,0 +1,2543 @@
+{
+  "generatedAt": "2026-12-22T09:12:18.827Z",
+  "source": {
+    "gameVersion": "v0.111.1",
+    "relics": 299,
+    "extractedStringsAt": "2026-12-22T09:12:18.790Z",
+    "assemblyExtractedAt": "2026-12-19T13:11:32Z",
+    "release": {
+      "commit": "cc1f9462",
+      "version": "v0.111.1",
+      "date": "2026-11-13T12:26:17-08:00",
+      "branch": "v0.111.1",
+      "main_assembly_hash": 491555337
+    }
+  },
+  "relics": [
+    {
+      "id": "RELIC.AKABEKO",
+      "key": "AKABEKO",
+      "name": "Akabeko",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "Akabeko"
+    },
+    {
+      "id": "RELIC.ALCHEMICAL_COFFER",
+      "key": "ALCHEMICAL_COFFER",
+      "name": "Alchemical Coffer",
+      "tags": [
+        "potion"
+      ],
+      "assemblyType": "AlchemicalCoffer"
+    },
+    {
+      "id": "RELIC.AMETHYST_AUBERGINE",
+      "key": "AMETHYST_AUBERGINE",
+      "name": "Amethyst Aubergine",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "AmethystAubergine"
+    },
+    {
+      "id": "RELIC.ANCHOR",
+      "key": "ANCHOR",
+      "name": "Anchor",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "Anchor"
+    },
+    {
+      "id": "RELIC.ARCANE_SCROLL",
+      "key": "ARCANE_SCROLL",
+      "name": "Arcane Scroll",
+      "tags": [],
+      "assemblyType": "ArcaneScroll"
+    },
+    {
+      "id": "RELIC.ARCHAIC_TOOTH",
+      "key": "ARCHAIC_TOOTH",
+      "name": "Archaic Tooth",
+      "tags": [],
+      "assemblyType": "ArchaicTooth"
+    },
+    {
+      "id": "RELIC.ART_OF_WAR",
+      "key": "ART_OF_WAR",
+      "name": "Art of War",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "ArtOfWar"
+    },
+    {
+      "id": "RELIC.ASTROLABE",
+      "key": "ASTROLABE",
+      "name": "Astrolabe",
+      "tags": [],
+      "assemblyType": "Astrolabe"
+    },
+    {
+      "id": "RELIC.BAG_OF_MARBLES",
+      "key": "BAG_OF_MARBLES",
+      "name": "Bag of Marbles",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "BagOfMarbles"
+    },
+    {
+      "id": "RELIC.BAG_OF_PREPARATION",
+      "key": "BAG_OF_PREPARATION",
+      "name": "Bag of Preparation",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "BagOfPreparation"
+    },
+    {
+      "id": "RELIC.BEATING_REMNANT",
+      "key": "BEATING_REMNANT",
+      "name": "Beating Remnant",
+      "tags": [
+        "hp-cost"
+      ],
+      "assemblyType": "BeatingRemnant"
+    },
+    {
+      "id": "RELIC.BEAUTIFUL_BRACELET",
+      "key": "BEAUTIFUL_BRACELET",
+      "name": "Beautiful Bracelet",
+      "tags": [],
+      "assemblyType": "BeautifulBracelet"
+    },
+    {
+      "id": "RELIC.BELLOWS",
+      "key": "BELLOWS",
+      "name": "Bellows",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "Bellows"
+    },
+    {
+      "id": "RELIC.BELT_BUCKLE",
+      "key": "BELT_BUCKLE",
+      "name": "Belt Buckle",
+      "tags": [
+        "dexterity"
+      ],
+      "assemblyType": "BeltBuckle"
+    },
+    {
+      "id": "RELIC.BIG_HAT",
+      "key": "BIG_HAT",
+      "name": "Big Hat",
+      "tags": [
+        "combat-start",
+        "ethereal"
+      ],
+      "assemblyType": "BigHat"
+    },
+    {
+      "id": "RELIC.BIG_MUSHROOM",
+      "key": "BIG_MUSHROOM",
+      "name": "Big Mushroom",
+      "tags": [
+        "draw",
+        "max-hp",
+        "combat-start"
+      ],
+      "assemblyType": "BigMushroom"
+    },
+    {
+      "id": "RELIC.BIIIG_HUG",
+      "key": "BIIIG_HUG",
+      "name": "Biiig Hug",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "BiiigHug"
+    },
+    {
+      "id": "RELIC.BING_BONG",
+      "key": "BING_BONG",
+      "name": "Bing Bong",
+      "tags": [],
+      "assemblyType": "BingBong"
+    },
+    {
+      "id": "RELIC.BLACK_BLOOD",
+      "key": "BLACK_BLOOD",
+      "name": "Black Blood",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "BlackBlood"
+    },
+    {
+      "id": "RELIC.BLACK_STAR",
+      "key": "BLACK_STAR",
+      "name": "Black Star",
+      "tags": [],
+      "assemblyType": "BlackStar"
+    },
+    {
+      "id": "RELIC.BLESSED_ANTLER",
+      "key": "BLESSED_ANTLER",
+      "name": "Blessed Antler",
+      "tags": [
+        "draw",
+        "energy",
+        "combat-start"
+      ],
+      "assemblyType": "BlessedAntler"
+    },
+    {
+      "id": "RELIC.BLOOD_SOAKED_ROSE",
+      "key": "BLOOD_SOAKED_ROSE",
+      "name": "Blood-Soaked Rose",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "BloodSoakedRose"
+    },
+    {
+      "id": "RELIC.BLOOD_VIAL",
+      "key": "BLOOD_VIAL",
+      "name": "Blood Vial",
+      "tags": [
+        "heal",
+        "combat-start"
+      ],
+      "assemblyType": "BloodVial"
+    },
+    {
+      "id": "RELIC.BONE_FLUTE",
+      "key": "BONE_FLUTE",
+      "name": "Bone Flute",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "BoneFlute"
+    },
+    {
+      "id": "RELIC.BONE_TEA",
+      "key": "BONE_TEA",
+      "name": "Bone Tea",
+      "tags": [],
+      "assemblyType": "BoneTea"
+    },
+    {
+      "id": "RELIC.BOOK_OF_FIVE_RINGS",
+      "key": "BOOK_OF_FIVE_RINGS",
+      "name": "Book of Five Rings",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "BookOfFiveRings"
+    },
+    {
+      "id": "RELIC.BOOK_REPAIR_KNIFE",
+      "key": "BOOK_REPAIR_KNIFE",
+      "name": "Book Repair Knife",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "BookRepairKnife"
+    },
+    {
+      "id": "RELIC.BOOKMARK",
+      "key": "BOOKMARK",
+      "name": "Bookmark",
+      "tags": [],
+      "assemblyType": "Bookmark"
+    },
+    {
+      "id": "RELIC.BOOMING_CONCH",
+      "key": "BOOMING_CONCH",
+      "name": "Booming Conch",
+      "tags": [
+        "draw",
+        "energy"
+      ],
+      "assemblyType": "BoomingConch"
+    },
+    {
+      "id": "RELIC.BOUND_PHYLACTERY",
+      "key": "BOUND_PHYLACTERY",
+      "name": "Bound Phylactery",
+      "tags": [],
+      "assemblyType": "BoundPhylactery"
+    },
+    {
+      "id": "RELIC.BOWLER_HAT",
+      "key": "BOWLER_HAT",
+      "name": "Bowler Hat",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "BowlerHat"
+    },
+    {
+      "id": "RELIC.BREAD",
+      "key": "BREAD",
+      "name": "Bread",
+      "tags": [],
+      "assemblyType": "Bread"
+    },
+    {
+      "id": "RELIC.BRILLIANT_SCARF",
+      "key": "BRILLIANT_SCARF",
+      "name": "Brilliant Scarf",
+      "tags": [],
+      "assemblyType": "BrilliantScarf"
+    },
+    {
+      "id": "RELIC.BRIMSTONE",
+      "key": "BRIMSTONE",
+      "name": "Brimstone",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "Brimstone"
+    },
+    {
+      "id": "RELIC.BRONZE_SCALES",
+      "key": "BRONZE_SCALES",
+      "name": "Bronze Scales",
+      "tags": [
+        "thorns"
+      ],
+      "assemblyType": "BronzeScales"
+    },
+    {
+      "id": "RELIC.BURNING_BLOOD",
+      "key": "BURNING_BLOOD",
+      "name": "Burning Blood",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "BurningBlood"
+    },
+    {
+      "id": "RELIC.BURNING_STICKS",
+      "key": "BURNING_STICKS",
+      "name": "Burning Sticks",
+      "tags": [
+        "exhaust"
+      ],
+      "assemblyType": "BurningSticks"
+    },
+    {
+      "id": "RELIC.BYRDPIP",
+      "key": "BYRDPIP",
+      "name": "Byrdpip",
+      "tags": [],
+      "assemblyType": "Byrdpip"
+    },
+    {
+      "id": "RELIC.CALLING_BELL",
+      "key": "CALLING_BELL",
+      "name": "Calling Bell",
+      "tags": [],
+      "assemblyType": "CallingBell"
+    },
+    {
+      "id": "RELIC.CANDELABRA",
+      "key": "CANDELABRA",
+      "name": "Candelabra",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "Candelabra"
+    },
+    {
+      "id": "RELIC.CAPTAINS_WHEEL",
+      "key": "CAPTAINS_WHEEL",
+      "name": "Captain's Wheel",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "CaptainsWheel"
+    },
+    {
+      "id": "RELIC.CAULDRON",
+      "key": "CAULDRON",
+      "name": "Cauldron",
+      "tags": [
+        "potion"
+      ],
+      "assemblyType": "Cauldron"
+    },
+    {
+      "id": "RELIC.CENTENNIAL_PUZZLE",
+      "key": "CENTENNIAL_PUZZLE",
+      "name": "Centennial Puzzle",
+      "tags": [
+        "draw",
+        "hp-cost"
+      ],
+      "assemblyType": "CentennialPuzzle"
+    },
+    {
+      "id": "RELIC.CHANDELIER",
+      "key": "CHANDELIER",
+      "name": "Chandelier",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "Chandelier"
+    },
+    {
+      "id": "RELIC.CHARONS_ASHES",
+      "key": "CHARONS_ASHES",
+      "name": "Charon's Ashes",
+      "tags": [
+        "damage",
+        "exhaust"
+      ],
+      "assemblyType": "CharonsAshes"
+    },
+    {
+      "id": "RELIC.CHEMICAL_X",
+      "key": "CHEMICAL_X",
+      "name": "Chemical X",
+      "tags": [],
+      "assemblyType": "ChemicalX"
+    },
+    {
+      "id": "RELIC.CHOICES_PARADOX",
+      "key": "CHOICES_PARADOX",
+      "name": "Choices Paradox",
+      "tags": [
+        "combat-start",
+        "retain"
+      ],
+      "assemblyType": "ChoicesParadox"
+    },
+    {
+      "id": "RELIC.CHOSEN_CHEESE",
+      "key": "CHOSEN_CHEESE",
+      "name": "The Chosen Cheese",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "ChosenCheese"
+    },
+    {
+      "id": "RELIC.CIRCLET",
+      "key": "CIRCLET",
+      "name": "Circlet",
+      "tags": [],
+      "assemblyType": "Circlet"
+    },
+    {
+      "id": "RELIC.CLAWS",
+      "key": "CLAWS",
+      "name": "Claws",
+      "tags": [],
+      "assemblyType": "Claws"
+    },
+    {
+      "id": "RELIC.CLOAK_CLASP",
+      "key": "CLOAK_CLASP",
+      "name": "Cloak Clasp",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "CloakClasp"
+    },
+    {
+      "id": "RELIC.CRACKED_CORE",
+      "key": "CRACKED_CORE",
+      "name": "Cracked Core",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "CrackedCore"
+    },
+    {
+      "id": "RELIC.CROSSBOW",
+      "key": "CROSSBOW",
+      "name": "Crossbow",
+      "tags": [],
+      "assemblyType": "Crossbow"
+    },
+    {
+      "id": "RELIC.CURSED_PEARL",
+      "key": "CURSED_PEARL",
+      "name": "Cursed Pearl",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "CursedPearl"
+    },
+    {
+      "id": "RELIC.DARKSTONE_PERIAPT",
+      "key": "DARKSTONE_PERIAPT",
+      "name": "Darkstone Periapt",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "DarkstonePeriapt"
+    },
+    {
+      "id": "RELIC.DATA_DISK",
+      "key": "DATA_DISK",
+      "name": "Data Disk",
+      "tags": [],
+      "assemblyType": "DataDisk"
+    },
+    {
+      "id": "RELIC.DAUGHTER_OF_THE_WIND",
+      "key": "DAUGHTER_OF_THE_WIND",
+      "name": "Daughter of the Wind",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "DaughterOfTheWind"
+    },
+    {
+      "id": "RELIC.DELICATE_FROND",
+      "key": "DELICATE_FROND",
+      "name": "Delicate Frond",
+      "tags": [
+        "potion",
+        "combat-start"
+      ],
+      "assemblyType": "DelicateFrond"
+    },
+    {
+      "id": "RELIC.DEMON_TONGUE",
+      "key": "DEMON_TONGUE",
+      "name": "Demon Tongue",
+      "tags": [
+        "heal",
+        "hp-cost"
+      ],
+      "assemblyType": "DemonTongue"
+    },
+    {
+      "id": "RELIC.DEPRECATED_RELIC",
+      "key": "DEPRECATED_RELIC",
+      "name": "Deprecated Relic",
+      "tags": [],
+      "assemblyType": "DeprecatedRelic"
+    },
+    {
+      "id": "RELIC.DIAMOND_DIADEM",
+      "key": "DIAMOND_DIADEM",
+      "name": "Diamond Diadem",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "DiamondDiadem"
+    },
+    {
+      "id": "RELIC.DINGY_RUG",
+      "key": "DINGY_RUG",
+      "name": "Dingy Rug",
+      "tags": [],
+      "assemblyType": "DingyRug"
+    },
+    {
+      "id": "RELIC.DISTINGUISHED_CAPE",
+      "key": "DISTINGUISHED_CAPE",
+      "name": "Distinguished Cape",
+      "tags": [],
+      "assemblyType": "DistinguishedCape"
+    },
+    {
+      "id": "RELIC.DIVINE_DESTINY",
+      "key": "DIVINE_DESTINY",
+      "name": "Divine Destiny",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "DivineDestiny"
+    },
+    {
+      "id": "RELIC.DIVINE_RIGHT",
+      "key": "DIVINE_RIGHT",
+      "name": "Divine Right",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "DivineRight"
+    },
+    {
+      "id": "RELIC.DOLLYS_MIRROR",
+      "key": "DOLLYS_MIRROR",
+      "name": "Dolly's Mirror",
+      "tags": [],
+      "assemblyType": "DollysMirror"
+    },
+    {
+      "id": "RELIC.DOWSING_ROD",
+      "key": "DOWSING_ROD",
+      "name": "Dowsing Rod",
+      "tags": [],
+      "assemblyType": "DowsingRod"
+    },
+    {
+      "id": "RELIC.DRAGON_FRUIT",
+      "key": "DRAGON_FRUIT",
+      "name": "Dragon Fruit",
+      "tags": [
+        "max-hp",
+        "gold"
+      ],
+      "assemblyType": "DragonFruit"
+    },
+    {
+      "id": "RELIC.DREAM_CATCHER",
+      "key": "DREAM_CATCHER",
+      "name": "Dream Catcher",
+      "tags": [],
+      "assemblyType": "DreamCatcher"
+    },
+    {
+      "id": "RELIC.DRIFTWOOD",
+      "key": "DRIFTWOOD",
+      "name": "Driftwood",
+      "tags": [],
+      "assemblyType": "Driftwood"
+    },
+    {
+      "id": "RELIC.DUSTY_TOME",
+      "key": "DUSTY_TOME",
+      "name": "Dusty Tome",
+      "tags": [],
+      "assemblyType": "DustyTome"
+    },
+    {
+      "id": "RELIC.ECTOPLASM",
+      "key": "ECTOPLASM",
+      "name": "Ectoplasm",
+      "tags": [
+        "energy",
+        "gold"
+      ],
+      "assemblyType": "Ectoplasm"
+    },
+    {
+      "id": "RELIC.ELECTRIC_SHRYMP",
+      "key": "ELECTRIC_SHRYMP",
+      "name": "Electric Shrymp",
+      "tags": [],
+      "assemblyType": "ElectricShrymp"
+    },
+    {
+      "id": "RELIC.EMBER_TEA",
+      "key": "EMBER_TEA",
+      "name": "Ember Tea",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "EmberTea"
+    },
+    {
+      "id": "RELIC.EMOTION_CHIP",
+      "key": "EMOTION_CHIP",
+      "name": "Emotion Chip",
+      "tags": [],
+      "assemblyType": "EmotionChip"
+    },
+    {
+      "id": "RELIC.EMPTY_CAGE",
+      "key": "EMPTY_CAGE",
+      "name": "Empty Cage",
+      "tags": [],
+      "assemblyType": "EmptyCage"
+    },
+    {
+      "id": "RELIC.ETERNAL_FEATHER",
+      "key": "ETERNAL_FEATHER",
+      "name": "Eternal Feather",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "EternalFeather"
+    },
+    {
+      "id": "RELIC.FAKE_ANCHOR",
+      "key": "FAKE_ANCHOR",
+      "name": "Anchor???",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "FakeAnchor"
+    },
+    {
+      "id": "RELIC.FAKE_BLOOD_VIAL",
+      "key": "FAKE_BLOOD_VIAL",
+      "name": "Blood Vial???",
+      "tags": [
+        "heal",
+        "combat-start"
+      ],
+      "assemblyType": "FakeBloodVial"
+    },
+    {
+      "id": "RELIC.FAKE_HAPPY_FLOWER",
+      "key": "FAKE_HAPPY_FLOWER",
+      "name": "Happy Flower???",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "FakeHappyFlower"
+    },
+    {
+      "id": "RELIC.FAKE_LEES_WAFFLE",
+      "key": "FAKE_LEES_WAFFLE",
+      "name": "Lee's Waffle???",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "FakeLeesWaffle"
+    },
+    {
+      "id": "RELIC.FAKE_MANGO",
+      "key": "FAKE_MANGO",
+      "name": "Mango???",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "FakeMango"
+    },
+    {
+      "id": "RELIC.FAKE_MERCHANTS_RUG",
+      "key": "FAKE_MERCHANTS_RUG",
+      "name": "The Merchant's Rug???",
+      "tags": [],
+      "assemblyType": "FakeMerchantsRug"
+    },
+    {
+      "id": "RELIC.FAKE_ORICHALCUM",
+      "key": "FAKE_ORICHALCUM",
+      "name": "Orichalcum???",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "FakeOrichalcum"
+    },
+    {
+      "id": "RELIC.FAKE_SNECKO_EYE",
+      "key": "FAKE_SNECKO_EYE",
+      "name": "Snecko Eye???",
+      "tags": [],
+      "assemblyType": "FakeSneckoEye"
+    },
+    {
+      "id": "RELIC.FAKE_STRIKE_DUMMY",
+      "key": "FAKE_STRIKE_DUMMY",
+      "name": "Strike Dummy???",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "FakeStrikeDummy"
+    },
+    {
+      "id": "RELIC.FAKE_VENERABLE_TEA_SET",
+      "key": "FAKE_VENERABLE_TEA_SET",
+      "name": "Venerable Tea Set???",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "FakeVenerableTeaSet"
+    },
+    {
+      "id": "RELIC.FENCING_MANUAL",
+      "key": "FENCING_MANUAL",
+      "name": "Fencing Manual",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "FencingManual"
+    },
+    {
+      "id": "RELIC.FESTIVE_POPPER",
+      "key": "FESTIVE_POPPER",
+      "name": "Festive Popper",
+      "tags": [
+        "damage",
+        "combat-start"
+      ],
+      "assemblyType": "FestivePopper"
+    },
+    {
+      "id": "RELIC.FIDDLE",
+      "key": "FIDDLE",
+      "name": "Fiddle",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "Fiddle"
+    },
+    {
+      "id": "RELIC.FISHING_ROD",
+      "key": "FISHING_ROD",
+      "name": "Fishing Rod",
+      "tags": [],
+      "assemblyType": "FishingRod"
+    },
+    {
+      "id": "RELIC.FORGOTTEN_SOUL",
+      "key": "FORGOTTEN_SOUL",
+      "name": "Forgotten Soul",
+      "tags": [
+        "damage",
+        "exhaust"
+      ],
+      "assemblyType": "ForgottenSoul"
+    },
+    {
+      "id": "RELIC.FRAGRANT_MUSHROOM",
+      "key": "FRAGRANT_MUSHROOM",
+      "name": "Fragrant Mushroom",
+      "tags": [
+        "hp-cost"
+      ],
+      "assemblyType": "FragrantMushroom"
+    },
+    {
+      "id": "RELIC.FRESNEL_LENS",
+      "key": "FRESNEL_LENS",
+      "name": "Fresnel Lens",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "FresnelLens"
+    },
+    {
+      "id": "RELIC.FROZEN_EGG",
+      "key": "FROZEN_EGG",
+      "name": "Frozen Egg",
+      "tags": [],
+      "assemblyType": "FrozenEgg"
+    },
+    {
+      "id": "RELIC.FUNERARY_MASK",
+      "key": "FUNERARY_MASK",
+      "name": "Funerary Mask",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "FuneraryMask"
+    },
+    {
+      "id": "RELIC.FUR_COAT",
+      "key": "FUR_COAT",
+      "name": "Fur Coat",
+      "tags": [],
+      "assemblyType": "FurCoat"
+    },
+    {
+      "id": "RELIC.GALACTIC_DUST",
+      "key": "GALACTIC_DUST",
+      "name": "Galactic Dust",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "GalacticDust"
+    },
+    {
+      "id": "RELIC.GAMBLING_CHIP",
+      "key": "GAMBLING_CHIP",
+      "name": "Gambling Chip",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "GamblingChip"
+    },
+    {
+      "id": "RELIC.GAME_PIECE",
+      "key": "GAME_PIECE",
+      "name": "Game Piece",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "GamePiece"
+    },
+    {
+      "id": "RELIC.GHOST_SEED",
+      "key": "GHOST_SEED",
+      "name": "Ghost Seed",
+      "tags": [
+        "ethereal"
+      ],
+      "assemblyType": "GhostSeed"
+    },
+    {
+      "id": "RELIC.GIRYA",
+      "key": "GIRYA",
+      "name": "Girya",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "Girya"
+    },
+    {
+      "id": "RELIC.GLASS_EYE",
+      "key": "GLASS_EYE",
+      "name": "Glass Eye",
+      "tags": [],
+      "assemblyType": "GlassEye"
+    },
+    {
+      "id": "RELIC.GLITTER",
+      "key": "GLITTER",
+      "name": "Glitter",
+      "tags": [],
+      "assemblyType": "Glitter"
+    },
+    {
+      "id": "RELIC.GNARLED_HAMMER",
+      "key": "GNARLED_HAMMER",
+      "name": "Gnarled Hammer",
+      "tags": [],
+      "assemblyType": "GnarledHammer"
+    },
+    {
+      "id": "RELIC.GOLD_PLATED_CABLES",
+      "key": "GOLD_PLATED_CABLES",
+      "name": "Gold-Plated Cables",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "GoldPlatedCables"
+    },
+    {
+      "id": "RELIC.GOLDEN_COMPASS",
+      "key": "GOLDEN_COMPASS",
+      "name": "Golden Compass",
+      "tags": [],
+      "assemblyType": "GoldenCompass"
+    },
+    {
+      "id": "RELIC.GOLDEN_PEARL",
+      "key": "GOLDEN_PEARL",
+      "name": "Golden Pearl",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "GoldenPearl"
+    },
+    {
+      "id": "RELIC.GORGET",
+      "key": "GORGET",
+      "name": "Gorget",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "Gorget"
+    },
+    {
+      "id": "RELIC.GREMLIN_HORN",
+      "key": "GREMLIN_HORN",
+      "name": "Gremlin Horn",
+      "tags": [
+        "draw",
+        "energy"
+      ],
+      "assemblyType": "GremlinHorn"
+    },
+    {
+      "id": "RELIC.HAND_DRILL",
+      "key": "HAND_DRILL",
+      "name": "Hand Drill",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "HandDrill"
+    },
+    {
+      "id": "RELIC.HAPPY_FLOWER",
+      "key": "HAPPY_FLOWER",
+      "name": "Happy Flower",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "HappyFlower"
+    },
+    {
+      "id": "RELIC.HEFTY_TABLET",
+      "key": "HEFTY_TABLET",
+      "name": "Hefty Tablet",
+      "tags": [],
+      "assemblyType": "HeftyTablet"
+    },
+    {
+      "id": "RELIC.HELICAL_DART",
+      "key": "HELICAL_DART",
+      "name": "Helical Dart",
+      "tags": [
+        "dexterity"
+      ],
+      "assemblyType": "HelicalDart"
+    },
+    {
+      "id": "RELIC.HISTORY_COURSE",
+      "key": "HISTORY_COURSE",
+      "name": "History Course",
+      "tags": [],
+      "assemblyType": "HistoryCourse"
+    },
+    {
+      "id": "RELIC.HORN_CLEAT",
+      "key": "HORN_CLEAT",
+      "name": "Horn Cleat",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "HornCleat"
+    },
+    {
+      "id": "RELIC.ICE_CREAM",
+      "key": "ICE_CREAM",
+      "name": "Ice Cream",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "IceCream"
+    },
+    {
+      "id": "RELIC.INFUSED_CORE",
+      "key": "INFUSED_CORE",
+      "name": "Infused Core",
+      "tags": [
+        "damage",
+        "combat-start"
+      ],
+      "assemblyType": "InfusedCore"
+    },
+    {
+      "id": "RELIC.INTIMIDATING_HELMET",
+      "key": "INTIMIDATING_HELMET",
+      "name": "Intimidating Helmet",
+      "tags": [
+        "block",
+        "energy"
+      ],
+      "assemblyType": "IntimidatingHelmet"
+    },
+    {
+      "id": "RELIC.IRON_CLUB",
+      "key": "IRON_CLUB",
+      "name": "Iron Club",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "IronClub"
+    },
+    {
+      "id": "RELIC.IVORY_TILE",
+      "key": "IVORY_TILE",
+      "name": "Ivory Tile",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "IvoryTile"
+    },
+    {
+      "id": "RELIC.JEWELED_MASK",
+      "key": "JEWELED_MASK",
+      "name": "Jeweled Mask",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "JeweledMask"
+    },
+    {
+      "id": "RELIC.JEWELRY_BOX",
+      "key": "JEWELRY_BOX",
+      "name": "Jewelry Box",
+      "tags": [],
+      "assemblyType": "JewelryBox"
+    },
+    {
+      "id": "RELIC.JOSS_PAPER",
+      "key": "JOSS_PAPER",
+      "name": "Joss Paper",
+      "tags": [
+        "draw",
+        "exhaust"
+      ],
+      "assemblyType": "JossPaper"
+    },
+    {
+      "id": "RELIC.JUZU_BRACELET",
+      "key": "JUZU_BRACELET",
+      "name": "Juzu Bracelet",
+      "tags": [],
+      "assemblyType": "JuzuBracelet"
+    },
+    {
+      "id": "RELIC.KALEIDOSCOPE",
+      "key": "KALEIDOSCOPE",
+      "name": "Kaleidoscope",
+      "tags": [],
+      "assemblyType": "Kaleidoscope"
+    },
+    {
+      "id": "RELIC.KIFUDA",
+      "key": "KIFUDA",
+      "name": "Kifuda",
+      "tags": [],
+      "assemblyType": "Kifuda"
+    },
+    {
+      "id": "RELIC.KUNAI",
+      "key": "KUNAI",
+      "name": "Kunai",
+      "tags": [
+        "dexterity"
+      ],
+      "assemblyType": "Kunai"
+    },
+    {
+      "id": "RELIC.KUSARIGAMA",
+      "key": "KUSARIGAMA",
+      "name": "Kusarigama",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "Kusarigama"
+    },
+    {
+      "id": "RELIC.LANTERN",
+      "key": "LANTERN",
+      "name": "Lantern",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "Lantern"
+    },
+    {
+      "id": "RELIC.LARGE_CAPSULE",
+      "key": "LARGE_CAPSULE",
+      "name": "Large Capsule",
+      "tags": [],
+      "assemblyType": "LargeCapsule"
+    },
+    {
+      "id": "RELIC.LASTING_CANDY",
+      "key": "LASTING_CANDY",
+      "name": "Lasting Candy",
+      "tags": [],
+      "assemblyType": "LastingCandy"
+    },
+    {
+      "id": "RELIC.LAVA_LAMP",
+      "key": "LAVA_LAMP",
+      "name": "Lava Lamp",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "LavaLamp"
+    },
+    {
+      "id": "RELIC.LAVA_ROCK",
+      "key": "LAVA_ROCK",
+      "name": "Lava Rock",
+      "tags": [],
+      "assemblyType": "LavaRock"
+    },
+    {
+      "id": "RELIC.LEAD_PAPERWEIGHT",
+      "key": "LEAD_PAPERWEIGHT",
+      "name": "Lead Paperweight",
+      "tags": [],
+      "assemblyType": "LeadPaperweight"
+    },
+    {
+      "id": "RELIC.LEAFY_POULTICE",
+      "key": "LEAFY_POULTICE",
+      "name": "Leafy Poultice",
+      "tags": [
+        "max-hp",
+        "hp-cost"
+      ],
+      "assemblyType": "LeafyPoultice"
+    },
+    {
+      "id": "RELIC.LEES_WAFFLE",
+      "key": "LEES_WAFFLE",
+      "name": "Lee's Waffle",
+      "tags": [
+        "heal",
+        "max-hp"
+      ],
+      "assemblyType": "LeesWaffle"
+    },
+    {
+      "id": "RELIC.LETTER_OPENER",
+      "key": "LETTER_OPENER",
+      "name": "Letter Opener",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "LetterOpener"
+    },
+    {
+      "id": "RELIC.LIZARD_TAIL",
+      "key": "LIZARD_TAIL",
+      "name": "Lizard Tail",
+      "tags": [
+        "heal",
+        "max-hp"
+      ],
+      "assemblyType": "LizardTail"
+    },
+    {
+      "id": "RELIC.LOOMING_FRUIT",
+      "key": "LOOMING_FRUIT",
+      "name": "Looming Fruit",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "LoomingFruit"
+    },
+    {
+      "id": "RELIC.LORDS_PARASOL",
+      "key": "LORDS_PARASOL",
+      "name": "Lord's Parasol",
+      "tags": [],
+      "assemblyType": "LordsParasol"
+    },
+    {
+      "id": "RELIC.LOST_COFFER",
+      "key": "LOST_COFFER",
+      "name": "Lost Coffer",
+      "tags": [
+        "potion"
+      ],
+      "assemblyType": "LostCoffer"
+    },
+    {
+      "id": "RELIC.LOST_WISP",
+      "key": "LOST_WISP",
+      "name": "Lost Wisp",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "LostWisp"
+    },
+    {
+      "id": "RELIC.LUCKY_FYSH",
+      "key": "LUCKY_FYSH",
+      "name": "Lucky Fysh",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "LuckyFysh"
+    },
+    {
+      "id": "RELIC.LUNAR_PASTRY",
+      "key": "LUNAR_PASTRY",
+      "name": "Lunar Pastry",
+      "tags": [],
+      "assemblyType": "LunarPastry"
+    },
+    {
+      "id": "RELIC.MANGO",
+      "key": "MANGO",
+      "name": "Mango",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "Mango"
+    },
+    {
+      "id": "RELIC.MASSIVE_SCROLL",
+      "key": "MASSIVE_SCROLL",
+      "name": "Massive Scroll",
+      "tags": [],
+      "assemblyType": "MassiveScroll"
+    },
+    {
+      "id": "RELIC.MAW_BANK",
+      "key": "MAW_BANK",
+      "name": "Maw Bank",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "MawBank"
+    },
+    {
+      "id": "RELIC.MEAL_TICKET",
+      "key": "MEAL_TICKET",
+      "name": "Meal Ticket",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "MealTicket"
+    },
+    {
+      "id": "RELIC.MEAT_CLEAVER",
+      "key": "MEAT_CLEAVER",
+      "name": "Meat Cleaver",
+      "tags": [],
+      "assemblyType": "MeatCleaver"
+    },
+    {
+      "id": "RELIC.MEAT_ON_THE_BONE",
+      "key": "MEAT_ON_THE_BONE",
+      "name": "Meat on the Bone",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "MeatOnTheBone"
+    },
+    {
+      "id": "RELIC.MEMBERSHIP_CARD",
+      "key": "MEMBERSHIP_CARD",
+      "name": "Membership Card",
+      "tags": [],
+      "assemblyType": "MembershipCard"
+    },
+    {
+      "id": "RELIC.MERCURY_HOURGLASS",
+      "key": "MERCURY_HOURGLASS",
+      "name": "Mercury Hourglass",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "MercuryHourglass"
+    },
+    {
+      "id": "RELIC.METRONOME",
+      "key": "METRONOME",
+      "name": "Metronome",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "Metronome"
+    },
+    {
+      "id": "RELIC.MINI_REGENT",
+      "key": "MINI_REGENT",
+      "name": "Mini Regent",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "MiniRegent"
+    },
+    {
+      "id": "RELIC.MINIATURE_CANNON",
+      "key": "MINIATURE_CANNON",
+      "name": "Miniature Cannon",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "MiniatureCannon"
+    },
+    {
+      "id": "RELIC.MINIATURE_TENT",
+      "key": "MINIATURE_TENT",
+      "name": "Miniature Tent",
+      "tags": [],
+      "assemblyType": "MiniatureTent"
+    },
+    {
+      "id": "RELIC.MOLTEN_EGG",
+      "key": "MOLTEN_EGG",
+      "name": "Molten Egg",
+      "tags": [],
+      "assemblyType": "MoltenEgg"
+    },
+    {
+      "id": "RELIC.MR_STRUGGLES",
+      "key": "MR_STRUGGLES",
+      "name": "Mr. Struggles",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "MrStruggles"
+    },
+    {
+      "id": "RELIC.MUMMIFIED_HAND",
+      "key": "MUMMIFIED_HAND",
+      "name": "Mummified Hand",
+      "tags": [],
+      "assemblyType": "MummifiedHand"
+    },
+    {
+      "id": "RELIC.MUSIC_BOX",
+      "key": "MUSIC_BOX",
+      "name": "Music Box",
+      "tags": [
+        "ethereal"
+      ],
+      "assemblyType": "MusicBox"
+    },
+    {
+      "id": "RELIC.MYSTIC_LIGHTER",
+      "key": "MYSTIC_LIGHTER",
+      "name": "Mystic Lighter",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "MysticLighter"
+    },
+    {
+      "id": "RELIC.NEOWS_BONES",
+      "key": "NEOWS_BONES",
+      "name": "Neow's Bones",
+      "tags": [],
+      "assemblyType": "NeowsBones"
+    },
+    {
+      "id": "RELIC.NEOWS_SACRIFICE",
+      "key": "NEOWS_SACRIFICE",
+      "name": "Neow's Sacrifice",
+      "tags": [],
+      "assemblyType": "NeowsSacrifice"
+    },
+    {
+      "id": "RELIC.NEOWS_TALISMAN",
+      "key": "NEOWS_TALISMAN",
+      "name": "Neow's Talisman",
+      "tags": [],
+      "assemblyType": "NeowsTalisman"
+    },
+    {
+      "id": "RELIC.NEOWS_TORMENT",
+      "key": "NEOWS_TORMENT",
+      "name": "Neow's Torment",
+      "tags": [],
+      "assemblyType": "NeowsTorment"
+    },
+    {
+      "id": "RELIC.NEW_LEAF",
+      "key": "NEW_LEAF",
+      "name": "New Leaf",
+      "tags": [],
+      "assemblyType": "NewLeaf"
+    },
+    {
+      "id": "RELIC.NINJA_SCROLL",
+      "key": "NINJA_SCROLL",
+      "name": "Ninja Scroll",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "NinjaScroll"
+    },
+    {
+      "id": "RELIC.NUNCHAKU",
+      "key": "NUNCHAKU",
+      "name": "Nunchaku",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "Nunchaku"
+    },
+    {
+      "id": "RELIC.NUTRITIOUS_OYSTER",
+      "key": "NUTRITIOUS_OYSTER",
+      "name": "Nutritious Oyster",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "NutritiousOyster"
+    },
+    {
+      "id": "RELIC.NUTRITIOUS_SOUP",
+      "key": "NUTRITIOUS_SOUP",
+      "name": "Nutritious Soup",
+      "tags": [],
+      "assemblyType": "NutritiousSoup"
+    },
+    {
+      "id": "RELIC.ODDLY_SMOOTH_STONE",
+      "key": "ODDLY_SMOOTH_STONE",
+      "name": "Oddly Smooth Stone",
+      "tags": [
+        "dexterity"
+      ],
+      "assemblyType": "OddlySmoothStone"
+    },
+    {
+      "id": "RELIC.OLD_COIN",
+      "key": "OLD_COIN",
+      "name": "Old Coin",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "OldCoin"
+    },
+    {
+      "id": "RELIC.ORANGE_DOUGH",
+      "key": "ORANGE_DOUGH",
+      "name": "Orange Dough",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "OrangeDough"
+    },
+    {
+      "id": "RELIC.ORICHALCUM",
+      "key": "ORICHALCUM",
+      "name": "Orichalcum",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "Orichalcum"
+    },
+    {
+      "id": "RELIC.ORNAMENTAL_FAN",
+      "key": "ORNAMENTAL_FAN",
+      "name": "Ornamental Fan",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "OrnamentalFan"
+    },
+    {
+      "id": "RELIC.ORRERY",
+      "key": "ORRERY",
+      "name": "Orrery",
+      "tags": [],
+      "assemblyType": "Orrery"
+    },
+    {
+      "id": "RELIC.PAELS_BLOOD",
+      "key": "PAELS_BLOOD",
+      "name": "Pael's Blood",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "PaelsBlood"
+    },
+    {
+      "id": "RELIC.PAELS_CLAW",
+      "key": "PAELS_CLAW",
+      "name": "Pael's Claw",
+      "tags": [],
+      "assemblyType": "PaelsClaw"
+    },
+    {
+      "id": "RELIC.PAELS_EYE",
+      "key": "PAELS_EYE",
+      "name": "Pael's Eye",
+      "tags": [
+        "exhaust"
+      ],
+      "assemblyType": "PaelsEye"
+    },
+    {
+      "id": "RELIC.PAELS_FLESH",
+      "key": "PAELS_FLESH",
+      "name": "Pael's Flesh",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "PaelsFlesh"
+    },
+    {
+      "id": "RELIC.PAELS_GROWTH",
+      "key": "PAELS_GROWTH",
+      "name": "Pael's Growth",
+      "tags": [],
+      "assemblyType": "PaelsGrowth"
+    },
+    {
+      "id": "RELIC.PAELS_HORN",
+      "key": "PAELS_HORN",
+      "name": "Pael's Horn",
+      "tags": [],
+      "assemblyType": "PaelsHorn"
+    },
+    {
+      "id": "RELIC.PAELS_LEGION",
+      "key": "PAELS_LEGION",
+      "name": "Pael's Legion",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "PaelsLegion"
+    },
+    {
+      "id": "RELIC.PAELS_TEARS",
+      "key": "PAELS_TEARS",
+      "name": "Pael's Tears",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "PaelsTears"
+    },
+    {
+      "id": "RELIC.PAELS_TOOTH",
+      "key": "PAELS_TOOTH",
+      "name": "Pael's Tooth",
+      "tags": [],
+      "assemblyType": "PaelsTooth"
+    },
+    {
+      "id": "RELIC.PAELS_WING",
+      "key": "PAELS_WING",
+      "name": "Pael's Wing",
+      "tags": [],
+      "assemblyType": "PaelsWing"
+    },
+    {
+      "id": "RELIC.PANDORAS_BOX",
+      "key": "PANDORAS_BOX",
+      "name": "Pandora's Box",
+      "tags": [],
+      "assemblyType": "PandorasBox"
+    },
+    {
+      "id": "RELIC.PANTOGRAPH",
+      "key": "PANTOGRAPH",
+      "name": "Pantograph",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "Pantograph"
+    },
+    {
+      "id": "RELIC.PAPER_KRANE",
+      "key": "PAPER_KRANE",
+      "name": "Paper Krane",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "PaperKrane"
+    },
+    {
+      "id": "RELIC.PAPER_PHROG",
+      "key": "PAPER_PHROG",
+      "name": "Paper Phrog",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "PaperPhrog"
+    },
+    {
+      "id": "RELIC.PARRYING_SHIELD",
+      "key": "PARRYING_SHIELD",
+      "name": "Parrying Shield",
+      "tags": [
+        "block",
+        "damage"
+      ],
+      "assemblyType": "ParryingShield"
+    },
+    {
+      "id": "RELIC.PEAR",
+      "key": "PEAR",
+      "name": "Pear",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "Pear"
+    },
+    {
+      "id": "RELIC.PEN_NIB",
+      "key": "PEN_NIB",
+      "name": "Pen Nib",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "PenNib"
+    },
+    {
+      "id": "RELIC.PENDULUM",
+      "key": "PENDULUM",
+      "name": "Pendulum",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "Pendulum"
+    },
+    {
+      "id": "RELIC.PERMAFROST",
+      "key": "PERMAFROST",
+      "name": "Permafrost",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "Permafrost"
+    },
+    {
+      "id": "RELIC.PETRIFIED_TOAD",
+      "key": "PETRIFIED_TOAD",
+      "name": "Petrified Toad",
+      "tags": [
+        "potion",
+        "combat-start"
+      ],
+      "assemblyType": "PetrifiedToad"
+    },
+    {
+      "id": "RELIC.PHIAL_HOLSTER",
+      "key": "PHIAL_HOLSTER",
+      "name": "Phial Holster",
+      "tags": [
+        "potion"
+      ],
+      "assemblyType": "PhialHolster"
+    },
+    {
+      "id": "RELIC.PHILOSOPHERS_STONE",
+      "key": "PHILOSOPHERS_STONE",
+      "name": "Philosopher's Stone",
+      "tags": [
+        "strength",
+        "energy"
+      ],
+      "assemblyType": "PhilosophersStone"
+    },
+    {
+      "id": "RELIC.PHYLACTERY_UNBOUND",
+      "key": "PHYLACTERY_UNBOUND",
+      "name": "Phylactery Unbound",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "PhylacteryUnbound"
+    },
+    {
+      "id": "RELIC.PLANISPHERE",
+      "key": "PLANISPHERE",
+      "name": "Planisphere",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "Planisphere"
+    },
+    {
+      "id": "RELIC.POCKETWATCH",
+      "key": "POCKETWATCH",
+      "name": "Pocketwatch",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "Pocketwatch"
+    },
+    {
+      "id": "RELIC.POLLINOUS_CORE",
+      "key": "POLLINOUS_CORE",
+      "name": "Pollinous Core",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "PollinousCore"
+    },
+    {
+      "id": "RELIC.POMANDER",
+      "key": "POMANDER",
+      "name": "Pomander",
+      "tags": [],
+      "assemblyType": "Pomander"
+    },
+    {
+      "id": "RELIC.POTION_BELT",
+      "key": "POTION_BELT",
+      "name": "Potion Belt",
+      "tags": [
+        "potion"
+      ],
+      "assemblyType": "PotionBelt"
+    },
+    {
+      "id": "RELIC.POWER_CELL",
+      "key": "POWER_CELL",
+      "name": "Power Cell",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "PowerCell"
+    },
+    {
+      "id": "RELIC.PRAYER_WHEEL",
+      "key": "PRAYER_WHEEL",
+      "name": "Prayer Wheel",
+      "tags": [],
+      "assemblyType": "PrayerWheel"
+    },
+    {
+      "id": "RELIC.PRECARIOUS_SHEARS",
+      "key": "PRECARIOUS_SHEARS",
+      "name": "Precarious Shears",
+      "tags": [
+        "hp-cost",
+        "damage"
+      ],
+      "assemblyType": "PrecariousShears"
+    },
+    {
+      "id": "RELIC.PRECISE_SCISSORS",
+      "key": "PRECISE_SCISSORS",
+      "name": "Precise Scissors",
+      "tags": [],
+      "assemblyType": "PreciseScissors"
+    },
+    {
+      "id": "RELIC.PRESERVED_FOG",
+      "key": "PRESERVED_FOG",
+      "name": "Preserved Fog",
+      "tags": [],
+      "assemblyType": "PreservedFog"
+    },
+    {
+      "id": "RELIC.PRISMATIC_GEM",
+      "key": "PRISMATIC_GEM",
+      "name": "Prismatic Gem",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "PrismaticGem"
+    },
+    {
+      "id": "RELIC.PUMPKIN_CANDLE",
+      "key": "PUMPKIN_CANDLE",
+      "name": "Pumpkin Candle",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "PumpkinCandle"
+    },
+    {
+      "id": "RELIC.PUNCH_DAGGER",
+      "key": "PUNCH_DAGGER",
+      "name": "Punch Dagger",
+      "tags": [],
+      "assemblyType": "PunchDagger"
+    },
+    {
+      "id": "RELIC.RADIANT_PEARL",
+      "key": "RADIANT_PEARL",
+      "name": "Radiant Pearl",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "RadiantPearl"
+    },
+    {
+      "id": "RELIC.RAINBOW_RING",
+      "key": "RAINBOW_RING",
+      "name": "Rainbow Ring",
+      "tags": [
+        "strength",
+        "dexterity"
+      ],
+      "assemblyType": "RainbowRing"
+    },
+    {
+      "id": "RELIC.RAZOR_TOOTH",
+      "key": "RAZOR_TOOTH",
+      "name": "Razor Tooth",
+      "tags": [],
+      "assemblyType": "RazorTooth"
+    },
+    {
+      "id": "RELIC.RED_MASK",
+      "key": "RED_MASK",
+      "name": "Red Mask",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "RedMask"
+    },
+    {
+      "id": "RELIC.RED_SKULL",
+      "key": "RED_SKULL",
+      "name": "Red Skull",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "RedSkull"
+    },
+    {
+      "id": "RELIC.REGAL_PILLOW",
+      "key": "REGAL_PILLOW",
+      "name": "Regal Pillow",
+      "tags": [
+        "heal"
+      ],
+      "assemblyType": "RegalPillow"
+    },
+    {
+      "id": "RELIC.REGALITE",
+      "key": "REGALITE",
+      "name": "Regalite",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "Regalite"
+    },
+    {
+      "id": "RELIC.REPTILE_TRINKET",
+      "key": "REPTILE_TRINKET",
+      "name": "Reptile Trinket",
+      "tags": [
+        "strength",
+        "potion"
+      ],
+      "assemblyType": "ReptileTrinket"
+    },
+    {
+      "id": "RELIC.RING_OF_THE_DRAKE",
+      "key": "RING_OF_THE_DRAKE",
+      "name": "Ring of the Drake",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "RingOfTheDrake"
+    },
+    {
+      "id": "RELIC.RING_OF_THE_SNAKE",
+      "key": "RING_OF_THE_SNAKE",
+      "name": "Ring of the Snake",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "RingOfTheSnake"
+    },
+    {
+      "id": "RELIC.RINGING_TRIANGLE",
+      "key": "RINGING_TRIANGLE",
+      "name": "Ringing Triangle",
+      "tags": [
+        "retain"
+      ],
+      "assemblyType": "RingingTriangle"
+    },
+    {
+      "id": "RELIC.RIPPLE_BASIN",
+      "key": "RIPPLE_BASIN",
+      "name": "Ripple Basin",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "RippleBasin"
+    },
+    {
+      "id": "RELIC.ROYAL_POISON",
+      "key": "ROYAL_POISON",
+      "name": "Royal Poison",
+      "tags": [
+        "hp-cost",
+        "damage",
+        "combat-start"
+      ],
+      "assemblyType": "RoyalPoison"
+    },
+    {
+      "id": "RELIC.ROYAL_STAMP",
+      "key": "ROYAL_STAMP",
+      "name": "Royal Stamp",
+      "tags": [],
+      "assemblyType": "RoyalStamp"
+    },
+    {
+      "id": "RELIC.RUINED_HELMET",
+      "key": "RUINED_HELMET",
+      "name": "Ruined Helmet",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "RuinedHelmet"
+    },
+    {
+      "id": "RELIC.RUNIC_CAPACITOR",
+      "key": "RUNIC_CAPACITOR",
+      "name": "Runic Capacitor",
+      "tags": [],
+      "assemblyType": "RunicCapacitor"
+    },
+    {
+      "id": "RELIC.RUNIC_PYRAMID",
+      "key": "RUNIC_PYRAMID",
+      "name": "Runic Pyramid",
+      "tags": [],
+      "assemblyType": "RunicPyramid"
+    },
+    {
+      "id": "RELIC.SAI",
+      "key": "SAI",
+      "name": "Sai",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "Sai"
+    },
+    {
+      "id": "RELIC.SAND_CASTLE",
+      "key": "SAND_CASTLE",
+      "name": "Sand Castle",
+      "tags": [],
+      "assemblyType": "SandCastle"
+    },
+    {
+      "id": "RELIC.SCREAMING_FLAGON",
+      "key": "SCREAMING_FLAGON",
+      "name": "Screaming Flagon",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "ScreamingFlagon"
+    },
+    {
+      "id": "RELIC.SCROLL_BOXES",
+      "key": "SCROLL_BOXES",
+      "name": "Scroll Boxes",
+      "tags": [],
+      "assemblyType": "ScrollBoxes"
+    },
+    {
+      "id": "RELIC.SEA_GLASS",
+      "key": "SEA_GLASS",
+      "name": "Sea Glass",
+      "tags": [],
+      "assemblyType": "SeaGlass"
+    },
+    {
+      "id": "RELIC.SEAL_OF_GOLD",
+      "key": "SEAL_OF_GOLD",
+      "name": "Seal of Gold",
+      "tags": [
+        "energy",
+        "gold"
+      ],
+      "assemblyType": "SealOfGold"
+    },
+    {
+      "id": "RELIC.SELF_FORMING_CLAY",
+      "key": "SELF_FORMING_CLAY",
+      "name": "Self-Forming Clay",
+      "tags": [
+        "block",
+        "hp-cost"
+      ],
+      "assemblyType": "SelfFormingClay"
+    },
+    {
+      "id": "RELIC.SERE_TALON",
+      "key": "SERE_TALON",
+      "name": "Sere Talon",
+      "tags": [
+        "max-hp",
+        "hp-cost"
+      ],
+      "assemblyType": "SereTalon"
+    },
+    {
+      "id": "RELIC.SHOVEL",
+      "key": "SHOVEL",
+      "name": "Shovel",
+      "tags": [],
+      "assemblyType": "Shovel"
+    },
+    {
+      "id": "RELIC.SHURIKEN",
+      "key": "SHURIKEN",
+      "name": "Shuriken",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "Shuriken"
+    },
+    {
+      "id": "RELIC.SIGNET_RING",
+      "key": "SIGNET_RING",
+      "name": "Signet Ring",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "SignetRing"
+    },
+    {
+      "id": "RELIC.SILKEN_TRESS",
+      "key": "SILKEN_TRESS",
+      "name": "Silken Tress",
+      "tags": [
+        "gold"
+      ],
+      "assemblyType": "SilkenTress"
+    },
+    {
+      "id": "RELIC.SILVER_CRUCIBLE",
+      "key": "SILVER_CRUCIBLE",
+      "name": "Silver Crucible",
+      "tags": [],
+      "assemblyType": "SilverCrucible"
+    },
+    {
+      "id": "RELIC.SLING_OF_COURAGE",
+      "key": "SLING_OF_COURAGE",
+      "name": "Sling of Courage",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "SlingOfCourage"
+    },
+    {
+      "id": "RELIC.SMALL_CAPSULE",
+      "key": "SMALL_CAPSULE",
+      "name": "Small Capsule",
+      "tags": [],
+      "assemblyType": "SmallCapsule"
+    },
+    {
+      "id": "RELIC.SNECKO_EYE",
+      "key": "SNECKO_EYE",
+      "name": "Snecko Eye",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "SneckoEye"
+    },
+    {
+      "id": "RELIC.SNECKO_SKULL",
+      "key": "SNECKO_SKULL",
+      "name": "Snecko Skull",
+      "tags": [],
+      "assemblyType": "SneckoSkull"
+    },
+    {
+      "id": "RELIC.SOZU",
+      "key": "SOZU",
+      "name": "Sozu",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "Sozu"
+    },
+    {
+      "id": "RELIC.SPARKLING_ROUGE",
+      "key": "SPARKLING_ROUGE",
+      "name": "Sparkling Rouge",
+      "tags": [
+        "strength",
+        "dexterity"
+      ],
+      "assemblyType": "SparklingRouge"
+    },
+    {
+      "id": "RELIC.SPIKED_GAUNTLETS",
+      "key": "SPIKED_GAUNTLETS",
+      "name": "Spiked Gauntlets",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "SpikedGauntlets"
+    },
+    {
+      "id": "RELIC.STONE_CALENDAR",
+      "key": "STONE_CALENDAR",
+      "name": "Stone Calendar",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "StoneCalendar"
+    },
+    {
+      "id": "RELIC.STONE_CRACKER",
+      "key": "STONE_CRACKER",
+      "name": "Stone Cracker",
+      "tags": [
+        "draw",
+        "combat-start"
+      ],
+      "assemblyType": "StoneCracker"
+    },
+    {
+      "id": "RELIC.STONE_HUMIDIFIER",
+      "key": "STONE_HUMIDIFIER",
+      "name": "Stone Humidifier",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "StoneHumidifier"
+    },
+    {
+      "id": "RELIC.STORYBOOK",
+      "key": "STORYBOOK",
+      "name": "Storybook",
+      "tags": [],
+      "assemblyType": "Storybook"
+    },
+    {
+      "id": "RELIC.STRAWBERRY",
+      "key": "STRAWBERRY",
+      "name": "Strawberry",
+      "tags": [
+        "max-hp"
+      ],
+      "assemblyType": "Strawberry"
+    },
+    {
+      "id": "RELIC.STRIKE_DUMMY",
+      "key": "STRIKE_DUMMY",
+      "name": "Strike Dummy",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "StrikeDummy"
+    },
+    {
+      "id": "RELIC.STURDY_CLAMP",
+      "key": "STURDY_CLAMP",
+      "name": "Sturdy Clamp",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "SturdyClamp"
+    },
+    {
+      "id": "RELIC.SWORD_OF_JADE",
+      "key": "SWORD_OF_JADE",
+      "name": "Sword of Jade",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "SwordOfJade"
+    },
+    {
+      "id": "RELIC.SWORD_OF_STONE",
+      "key": "SWORD_OF_STONE",
+      "name": "Sword of Stone",
+      "tags": [],
+      "assemblyType": "SwordOfStone"
+    },
+    {
+      "id": "RELIC.SYMBIOTIC_VIRUS",
+      "key": "SYMBIOTIC_VIRUS",
+      "name": "Symbiotic Virus",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "SymbioticVirus"
+    },
+    {
+      "id": "RELIC.TANXS_WHISTLE",
+      "key": "TANXS_WHISTLE",
+      "name": "Tanx's Whistle",
+      "tags": [],
+      "assemblyType": "TanxsWhistle"
+    },
+    {
+      "id": "RELIC.TEA_OF_DISCOURTESY",
+      "key": "TEA_OF_DISCOURTESY",
+      "name": "Tea of Discourtesy",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "TeaOfDiscourtesy"
+    },
+    {
+      "id": "RELIC.THE_ABACUS",
+      "key": "THE_ABACUS",
+      "name": "The Abacus",
+      "tags": [
+        "block",
+        "draw"
+      ],
+      "assemblyType": "TheAbacus"
+    },
+    {
+      "id": "RELIC.THE_BOOT",
+      "key": "THE_BOOT",
+      "name": "The Boot",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "TheBoot"
+    },
+    {
+      "id": "RELIC.THE_COURIER",
+      "key": "THE_COURIER",
+      "name": "The Courier",
+      "tags": [],
+      "assemblyType": "TheCourier"
+    },
+    {
+      "id": "RELIC.THROWING_AXE",
+      "key": "THROWING_AXE",
+      "name": "Throwing Axe",
+      "tags": [],
+      "assemblyType": "ThrowingAxe"
+    },
+    {
+      "id": "RELIC.TINGSHA",
+      "key": "TINGSHA",
+      "name": "Tingsha",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "Tingsha"
+    },
+    {
+      "id": "RELIC.TINY_MAILBOX",
+      "key": "TINY_MAILBOX",
+      "name": "Tiny Mailbox",
+      "tags": [],
+      "assemblyType": "TinyMailbox"
+    },
+    {
+      "id": "RELIC.TOASTY_MITTENS",
+      "key": "TOASTY_MITTENS",
+      "name": "Toasty Mittens",
+      "tags": [
+        "strength",
+        "exhaust"
+      ],
+      "assemblyType": "ToastyMittens"
+    },
+    {
+      "id": "RELIC.TOOLBOX",
+      "key": "TOOLBOX",
+      "name": "Toolbox",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "Toolbox"
+    },
+    {
+      "id": "RELIC.TOUCH_OF_OROBAS",
+      "key": "TOUCH_OF_OROBAS",
+      "name": "Touch of Orobas",
+      "tags": [],
+      "assemblyType": "TouchOfOrobas"
+    },
+    {
+      "id": "RELIC.TOUGH_BANDAGES",
+      "key": "TOUGH_BANDAGES",
+      "name": "Tough Bandages",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "ToughBandages"
+    },
+    {
+      "id": "RELIC.TOXIC_EGG",
+      "key": "TOXIC_EGG",
+      "name": "Toxic Egg",
+      "tags": [],
+      "assemblyType": "ToxicEgg"
+    },
+    {
+      "id": "RELIC.TOY_BOX",
+      "key": "TOY_BOX",
+      "name": "Toy Box",
+      "tags": [],
+      "assemblyType": "ToyBox"
+    },
+    {
+      "id": "RELIC.TRI_BOOMERANG",
+      "key": "TRI_BOOMERANG",
+      "name": "Tri-Boomerang",
+      "tags": [],
+      "assemblyType": "TriBoomerang"
+    },
+    {
+      "id": "RELIC.TUNGSTEN_ROD",
+      "key": "TUNGSTEN_ROD",
+      "name": "Tungsten Rod",
+      "tags": [
+        "hp-cost"
+      ],
+      "assemblyType": "TungstenRod"
+    },
+    {
+      "id": "RELIC.TUNING_FORK",
+      "key": "TUNING_FORK",
+      "name": "Tuning Fork",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "TuningFork"
+    },
+    {
+      "id": "RELIC.TWISTED_FUNNEL",
+      "key": "TWISTED_FUNNEL",
+      "name": "Twisted Funnel",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "TwistedFunnel"
+    },
+    {
+      "id": "RELIC.UNCEASING_TOP",
+      "key": "UNCEASING_TOP",
+      "name": "Unceasing Top",
+      "tags": [
+        "draw"
+      ],
+      "assemblyType": "UnceasingTop"
+    },
+    {
+      "id": "RELIC.UNDYING_SIGIL",
+      "key": "UNDYING_SIGIL",
+      "name": "Undying Sigil",
+      "tags": [
+        "damage"
+      ],
+      "assemblyType": "UndyingSigil"
+    },
+    {
+      "id": "RELIC.UNSETTLING_LAMP",
+      "key": "UNSETTLING_LAMP",
+      "name": "Unsettling Lamp",
+      "tags": [],
+      "assemblyType": "UnsettlingLamp"
+    },
+    {
+      "id": "RELIC.VAJRA",
+      "key": "VAJRA",
+      "name": "Vajra",
+      "tags": [
+        "strength"
+      ],
+      "assemblyType": "Vajra"
+    },
+    {
+      "id": "RELIC.VAMBRACE",
+      "key": "VAMBRACE",
+      "name": "Vambrace",
+      "tags": [
+        "block"
+      ],
+      "assemblyType": "Vambrace"
+    },
+    {
+      "id": "RELIC.VELVET_CHOKER",
+      "key": "VELVET_CHOKER",
+      "name": "Velvet Choker",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "VelvetChoker"
+    },
+    {
+      "id": "RELIC.VENERABLE_TEA_SET",
+      "key": "VENERABLE_TEA_SET",
+      "name": "Venerable Tea Set",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "VenerableTeaSet"
+    },
+    {
+      "id": "RELIC.VERY_HOT_COCOA",
+      "key": "VERY_HOT_COCOA",
+      "name": "Very Hot Cocoa",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "VeryHotCocoa"
+    },
+    {
+      "id": "RELIC.VEXING_PUZZLEBOX",
+      "key": "VEXING_PUZZLEBOX",
+      "name": "Vexing Puzzlebox",
+      "tags": [
+        "combat-start"
+      ],
+      "assemblyType": "VexingPuzzlebox"
+    },
+    {
+      "id": "RELIC.VITRUVIAN_MINION",
+      "key": "VITRUVIAN_MINION",
+      "name": "Vitruvian Minion",
+      "tags": [
+        "block",
+        "damage"
+      ],
+      "assemblyType": "VitruvianMinion"
+    },
+    {
+      "id": "RELIC.WAR_HAMMER",
+      "key": "WAR_HAMMER",
+      "name": "War Hammer",
+      "tags": [],
+      "assemblyType": "WarHammer"
+    },
+    {
+      "id": "RELIC.WAR_PAINT",
+      "key": "WAR_PAINT",
+      "name": "War Paint",
+      "tags": [],
+      "assemblyType": "WarPaint"
+    },
+    {
+      "id": "RELIC.WHETSTONE",
+      "key": "WHETSTONE",
+      "name": "Whetstone",
+      "tags": [],
+      "assemblyType": "Whetstone"
+    },
+    {
+      "id": "RELIC.WHISPERING_EARRING",
+      "key": "WHISPERING_EARRING",
+      "name": "Whispering Earring",
+      "tags": [
+        "energy"
+      ],
+      "assemblyType": "WhisperingEarring"
+    },
+    {
+      "id": "RELIC.WHITE_BEAST_STATUE",
+      "key": "WHITE_BEAST_STATUE",
+      "name": "White Beast Statue",
+      "tags": [],
+      "assemblyType": "WhiteBeastStatue"
+    },
+    {
+      "id": "RELIC.WHITE_STAR",
+      "key": "WHITE_STAR",
+      "name": "White Star",
+      "tags": [],
+      "assemblyType": "WhiteStar"
+    },
+    {
+      "id": "RELIC.WING_CHARM",
+      "key": "WING_CHARM",
+      "name": "Wing Charm",
+      "tags": [],
+      "assemblyType": "WingCharm"
+    },
+    {
+      "id": "RELIC.WINGED_BOOTS",
+      "key": "WINGED_BOOTS",
+      "name": "Winged Boots",
+      "tags": [],
+      "assemblyType": "WingedBoots"
+    },
+    {
+      "id": "RELIC.WONGO_CUSTOMER_APPRECIATION_BADGE",
+      "key": "WONGO_CUSTOMER_APPRECIATION_BADGE",
+      "name": "Wongo Customer Appreciation Badge",
+      "tags": [],
+      "assemblyType": "WongoCustomerAppreciationBadge"
+    },
+    {
+      "id": "RELIC.WONGOS_MYSTERY_TICKET",
+      "key": "WONGOS_MYSTERY_TICKET",
+      "name": "Wongo's Mystery Ticket",
+      "tags": [],
+      "assemblyType": "WongosMysteryTicket"
+    },
+    {
+      "id": "RELIC.YUMMY_COOKIE",
+      "key": "YUMMY_COOKIE",
+      "name": "Yummy Cookie",
+      "tags": [],
+      "assemblyType": "YummyCookie"
+    }
+  ]
+}

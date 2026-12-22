@@ -1,0 +1,596 @@
+{
+  "source": {
+    "tool": "scripts/extract-elite-mechanics.py",
+    "generatedAt": "2026-12-20T06:51:47.221950+00:00"
+  },
+  "encounters": [
+    {
+      "encounter": "AeonglassBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "Aeonglass",
+          "id": "MONSTER.AEONGLASS",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.ARTIFACT_POWER",
+              "POWER.STRENGTH_POWER",
+              "POWER.WITHERING_PRESENCE_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "BygoneEffigyElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "BygoneEffigy",
+          "id": "MONSTER.BYGONE_EFFIGY",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.SLOW_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "ByrdonisElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "Byrdonis",
+          "id": "MONSTER.BYRDONIS",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.TERRITORIAL_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "CeremonialBeastBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "CeremonialBeast",
+          "id": "MONSTER.CEREMONIAL_BEAST",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.PLOW_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.RINGING_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "DecimillipedeElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "DecimillipedeSegmentFront",
+          "id": "MONSTER.DECIMILLIPEDE_SEGMENT_FRONT",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.REATTACH_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        },
+        {
+          "className": "DecimillipedeSegmentMiddle",
+          "id": "MONSTER.DECIMILLIPEDE_SEGMENT_MIDDLE",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.REATTACH_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        },
+        {
+          "className": "DecimillipedeSegmentBack",
+          "id": "MONSTER.DECIMILLIPEDE_SEGMENT_BACK",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.REATTACH_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "EntomancerElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "Entomancer",
+          "id": "MONSTER.ENTOMANCER",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.PERSONAL_HIVE_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "InfestedPrismsElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "InfestedPrism",
+          "id": "MONSTER.INFESTED_PRISM",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.VITAL_SPARK_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "KaiserCrabBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "Crusher",
+          "id": "MONSTER.CRUSHER",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.BACK_ATTACK_LEFT_POWER",
+              "POWER.CRAB_RAGE_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.FRAIL_POWER",
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        },
+        {
+          "className": "Rocket",
+          "id": "MONSTER.ROCKET",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.BACK_ATTACK_RIGHT_POWER",
+              "POWER.CRAB_RAGE_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": [
+              "POWER.SURROUNDED_POWER"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "KnightsElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "FlailKnight",
+          "id": "MONSTER.FLAIL_KNIGHT",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        },
+        {
+          "className": "SpectralKnight",
+          "id": "MONSTER.SPECTRAL_KNIGHT",
+          "found": true,
+          "powers": {
+            "self": [],
+            "player": [
+              "POWER.HEX_POWER"
+            ],
+            "other": []
+          }
+        },
+        {
+          "className": "MagiKnight",
+          "id": "MONSTER.MAGI_KNIGHT",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.DAMPEN_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "KnowledgeDemonBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "KnowledgeDemon",
+          "id": "MONSTER.KNOWLEDGE_DEMON",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "LagavulinMatriarchBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "LagavulinMatriarch",
+          "id": "MONSTER.LAGAVULIN_MATRIARCH",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.ASLEEP_POWER",
+              "POWER.PLATING_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.DEXTERITY_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "MechaKnightElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "MechaKnight",
+          "id": "MONSTER.MECHA_KNIGHT",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.ARTIFACT_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "PhantasmalGardenersElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "PhantasmalGardener",
+          "id": "MONSTER.PHANTASMAL_GARDENER",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.SKITTISH_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "PhrogParasiteElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "PhrogParasite",
+          "id": "MONSTER.PHROG_PARASITE",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.INFESTED_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        },
+        {
+          "className": "Wriggler",
+          "id": "MONSTER.WRIGGLER",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "QueenBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "Queen",
+          "id": "MONSTER.QUEEN",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.CHAINS_OF_BINDING_POWER",
+              "POWER.FRAIL_POWER",
+              "POWER.VULNERABLE_POWER",
+              "POWER.WEAK_POWER"
+            ],
+            "other": [
+              "POWER.STRENGTH_POWER"
+            ]
+          }
+        },
+        {
+          "className": "TorchHeadAmalgam",
+          "id": "MONSTER.TORCH_HEAD_AMALGAM",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.MINION_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "SkulkingColonyElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "SkulkingColony",
+          "id": "MONSTER.SKULKING_COLONY",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.HARDENED_SHELL_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "SoulFyshBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "SoulFysh",
+          "id": "MONSTER.SOUL_FYSH",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.INTANGIBLE_POWER"
+            ],
+            "player": [
+              "POWER.VULNERABLE_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "SoulNexusElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "SoulNexus",
+          "id": "MONSTER.SOUL_NEXUS",
+          "found": true,
+          "powers": {
+            "self": [],
+            "player": [
+              "POWER.VULNERABLE_POWER",
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "TerrorEelElite",
+      "roomType": "Elite",
+      "monsters": [
+        {
+          "className": "TerrorEel",
+          "id": "MONSTER.TERROR_EEL",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.SHRIEK_POWER",
+              "POWER.VIGOR_POWER"
+            ],
+            "player": [
+              "POWER.VULNERABLE_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "TestSubjectBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "TestSubject",
+          "id": "MONSTER.TEST_SUBJECT",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.ADAPTABLE_POWER",
+              "POWER.ENRAGE_POWER",
+              "POWER.NEMESIS_POWER",
+              "POWER.PAINFUL_STABS_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.VULNERABLE_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "TheInsatiableBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "TheInsatiable",
+          "id": "MONSTER.THE_INSATIABLE",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.SANDPIT_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "TheKinBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "KinFollower",
+          "id": "MONSTER.KIN_FOLLOWER",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.MINION_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        },
+        {
+          "className": "KinPriest",
+          "id": "MONSTER.KIN_PRIEST",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [
+              "POWER.FRAIL_POWER",
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "VantomBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "Vantom",
+          "id": "MONSTER.VANTOM",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.SLIPPERY_POWER",
+              "POWER.STRENGTH_POWER"
+            ],
+            "player": [],
+            "other": []
+          }
+        }
+      ]
+    },
+    {
+      "encounter": "WaterfallGiantBoss",
+      "roomType": "Boss",
+      "monsters": [
+        {
+          "className": "WaterfallGiant",
+          "id": "MONSTER.WATERFALL_GIANT",
+          "found": true,
+          "powers": {
+            "self": [
+              "POWER.STEAM_ERUPTION_POWER"
+            ],
+            "player": [
+              "POWER.WEAK_POWER"
+            ],
+            "other": []
+          }
+        }
+      ]
+    }
+  ]
+}

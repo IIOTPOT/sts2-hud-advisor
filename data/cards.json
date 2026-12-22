@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Strike",
+    "class": "Neutral",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Deal 6 damage.",
+    "tags": ["basic", "damage"],
+    "baseScore": 1,
+    "notes": "Starter filler. Remove or exhaust when possible."
+  },
+  {
+    "name": "Defend",
+    "class": "Neutral",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Gain 5 Block.",
+    "tags": ["basic", "block"],
+    "baseScore": 1,
+    "notes": "Starter filler."
+  },
+  {
+    "name": "Falling Star",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 0,
+    "summary": "Deal damage, apply Weak and Vulnerable.",
+    "tags": ["damage", "weak", "vulnerable", "setup", "stars"],
+    "baseScore": 8,
+    "notes": "High priority setup card; play early against important enemies."
+  },
+  {
+    "name": "Venerate",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Gain stars.",
+    "tags": ["stars", "resource"],
+    "baseScore": 7,
+    "notes": "Good resource card when the turn can afford it."
+  },
+  {
+    "name": "Manifest Authority",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Gain Block. Add a random Colorless card into your hand.",
+    "tags": ["block", "generate", "colorless"],
+    "baseScore": 6,
+    "notes": "Flexible early card, but random output makes it less reliable than direct damage."
+  },
+  {
+    "name": "Celestial Might",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 2,
+    "summary": "Deal damage several times.",
+    "tags": ["damage", "multi-hit", "single-target"],
+    "baseScore": 8,
+    "notes": "Strong early single-target damage."
+  },
+  {
+    "name": "Spoils of Battle",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Forge and draw cards.",
+    "tags": ["draw", "forge", "scaling"],
+    "baseScore": 5,
+    "notes": "Better once the deck already has enough damage."
+  },
+  {
+    "name": "Astral Pulse",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 0,
+    "summary": "Spend stars. Deal damage to all enemies.",
+    "tags": ["damage", "aoe", "stars", "x-cost"],
+    "baseScore": 7,
+    "notes": "Good AoE; needs star support."
+  },
+  {
+    "name": "Solar Strike",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Deal damage and gain a star.",
+    "tags": ["damage", "stars", "tempo"],
+    "baseScore": 7,
+    "notes": "Solid early tempo and star economy."
+  },
+  {
+    "name": "Stardust",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 0,
+    "summary": "Spend stars. Deal damage to a random enemy X times.",
+    "tags": ["damage", "stars", "x-cost", "single-target"],
+    "baseScore": 8,
+    "notes": "Strong payoff when the deck can generate stars."
+  },
+  {
+    "name": "Neutron Aegis",
+    "class": "Regent",
+    "type": "Power",
+    "cost": 1,
+    "summary": "Gain Plating.",
+    "tags": ["block", "scaling", "plating"],
+    "baseScore": 8,
+    "notes": "Excellent defensive scaling."
+  },
+  {
+    "name": "Cloak of Stars",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 0,
+    "summary": "Gain Block.",
+    "tags": ["block", "tempo"],
+    "baseScore": 7,
+    "notes": "Efficient block."
+  },
+  {
+    "name": "Photon Cut",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Damage and card draw; one held card goes back on the draw pile.",
+    "tags": ["damage", "draw", "deck-control"],
+    "baseScore": 9,
+    "notes": "Premium tempo and card selection."
+  },
+  {
+    "name": "BEGONE!",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Transform a card in hand into Minion Strike.",
+    "tags": ["transform", "hand-control"],
+    "baseScore": 6,
+    "notes": "Can convert bad hand cards into damage."
+  },
+  {
+    "name": "Glitterstream",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 2,
+    "summary": "Gain Block now and next turn.",
+    "tags": ["block", "defense"],
+    "baseScore": 7,
+    "notes": "Good defense, better with cost discounts."
+  },
+  {
+    "name": "Void Form",
+    "class": "Regent",
+    "type": "Power",
+    "cost": 3,
+    "summary": "End your turn. The first cards you play each turn are free.",
+    "tags": ["power", "scaling", "free-cards", "build-around"],
+    "baseScore": 10,
+    "notes": "Major scaling plan; rewards expensive and high-impact cards."
+  },
+  {
+    "name": "Brightest Flame",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 0,
+    "summary": "Gain stars, draw cards, lose max HP.",
+    "tags": ["draw", "stars", "hp-cost"],
+    "baseScore": 8,
+    "notes": "Strong burst, but max HP loss matters."
+  },
+  {
+    "name": "Collision Course",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 0,
+    "summary": "Deal damage. Add Debris into your hand.",
+    "tags": ["damage", "debris", "tempo"],
+    "baseScore": 8,
+    "notes": "Сильный темповый урон; Debris требует места в руке и чистки колоды."
+  },
+  {
+    "name": "Resonance",
+    "class": "Regent",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Gain Strength. All enemies lose Strength.",
+    "tags": ["strength", "debuff", "scaling"],
+    "baseScore": 7,
+    "notes": "Хороший разгон силы и одновременное ослабление врагов."
+  },
+  {
+    "name": "Devastate",
+    "class": "Regent",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Deal heavy damage.",
+    "tags": ["damage", "frontload", "big-hit"],
+    "baseScore": 7.5,
+    "notes": "Эффективный разовый урон, но без дополнительной полезности."
+  },
+  {
+    "name": "Breakthrough",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Lose HP. Deal damage to all enemies.",
+    "tags": ["damage", "aoe", "hp-cost", "tempo"],
+    "baseScore": 6.7,
+    "notes": "Strong early AoE when HP is stable."
+  },
+  {
+    "name": "Inflame",
+    "class": "Ironclad",
+    "type": "Power",
+    "cost": 1,
+    "summary": "Gain Strength.",
+    "tags": ["strength", "power", "scaling"],
+    "baseScore": 7.2,
+    "notes": "Good early scaling, especially with many cheap attacks."
+  },
+  {
+    "name": "Anger",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 0,
+    "summary": "Deal damage. Add a copy of itself to the discard pile.",
+    "tags": ["damage", "zero-cost", "self-copy", "deck-bloat"],
+    "baseScore": 5.2,
+    "notes": "Fast early damage, but repeated copies can dilute the deck."
+  },
+  {
+    "name": "Thunderclap",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Deal damage and apply Vulnerable to all enemies.",
+    "tags": ["damage", "vulnerable", "aoe", "debuff"],
+    "baseScore": 6.2,
+    "notes": "Good early AoE debuff; improves starter attacks and multi-enemy fights."
+  },
+  {
+    "name": "True Grit",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Gain Block. Exhaust a card.",
+    "tags": ["block", "exhaust"],
+    "baseScore": 7,
+    "notes": "Excellent when upgraded; cleans starter cards and fuels exhaust synergies."
+  },
+  {
+    "name": "Juggling",
+    "class": "Ironclad",
+    "type": "Power",
+    "cost": 1,
+    "summary": "Copy the third Attack played each turn into your hand.",
+    "tags": ["power", "attack-synergy", "copy"],
+    "baseScore": 8,
+    "notes": "Good with strong attacks and free-card turns."
+  },
+  {
+    "name": "Dark Embrace",
+    "class": "Ironclad",
+    "type": "Power",
+    "cost": 2,
+    "summary": "Draws for every Exhausted card.",
+    "tags": ["power", "draw", "exhaust"],
+    "baseScore": 8,
+    "notes": "Excellent with True Grit, curses, and debris cleanup."
+  },
+  {
+    "name": "Uppercut",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 2,
+    "summary": "Deal damage, apply Weak and Vulnerable.",
+    "tags": ["damage", "weak", "vulnerable"],
+    "baseScore": 6,
+    "notes": "Good card, but redundant if Falling Star already handles debuffs."
+  },
+  {
+    "name": "Setup Strike",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Deal damage. Gain Strength this turn.",
+    "tags": ["damage", "strength", "tempo"],
+    "baseScore": 5,
+    "notes": "Fine early damage, but temporary Strength needs attack density."
+  },
+  {
+    "name": "Tremble",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Apply Vulnerable. Exhaust.",
+    "tags": ["vulnerable", "exhaust"],
+    "baseScore": 4,
+    "notes": "One-shot setup; usually lower priority."
+  },
+  {
+    "name": "Blood Wall",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 2,
+    "summary": "Lose HP. Gain Block.",
+    "tags": ["block", "hp-cost"],
+    "baseScore": 5,
+    "notes": "Efficient block if HP is stable; not a damage solve."
+  },
+  {
+    "name": "Havoc",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Plays the top of the draw pile for you, then Exhausts it.",
+    "tags": ["exhaust", "random", "risky"],
+    "baseScore": 3,
+    "notes": "Risky with important powers or setup cards."
+  },
+  {
+    "name": "Rage",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 0,
+    "summary": "Block for each Attack played this turn.",
+    "tags": ["block", "attack-synergy"],
+    "baseScore": 4,
+    "notes": "Needs heavy attack-spam turns."
+  },
+  {
+    "name": "Not Yet",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 2,
+    "summary": "Heal HP. Exhaust.",
+    "tags": ["heal", "exhaust"],
+    "baseScore": 4,
+    "notes": "Temporary sustain; rarely better than a real scaling card."
+  },
+  {
+    "name": "Conflagration",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 1,
+    "summary": "Deal damage to all enemies. Scales with other Attacks played this turn.",
+    "tags": ["damage", "aoe", "attack-synergy"],
+    "baseScore": 7,
+    "notes": "Good in attack-heavy turns."
+  },
+  {
+    "name": "Bludgeon",
+    "class": "Ironclad",
+    "type": "Attack",
+    "cost": 3,
+    "summary": "Deal 32 damage.",
+    "tags": ["damage", "frontload", "big-hit", "expensive"],
+    "baseScore": 7.3,
+    "notes": "Strong frontloaded damage, especially before the deck has enough reliable burst."
+  },
+  {
+    "name": "Pyre",
+    "class": "Ironclad",
+    "type": "Power",
+    "cost": 2,
+    "summary": "Extra energy every turn.",
+    "tags": ["energy", "power", "scaling"],
+    "baseScore": 8.8,
+    "notes": "Premium long-fight scaling; usually worth taking once immediate damage is covered."
+  },
+  {
+    "name": "Evil Eye",
+    "class": "Ironclad",
+    "type": "Skill",
+    "cost": 1,
+    "summary": "Gain Block. Gain more Block if a card was Exhausted this turn.",
+    "tags": ["block", "exhaust", "defense"],
+    "baseScore": 5.5,
+    "notes": "Playable block card with exhaust support, but lower priority than premium damage or energy scaling."
+  }
+]

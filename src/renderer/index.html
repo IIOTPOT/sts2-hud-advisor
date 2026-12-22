@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STS2 HUD Advisor</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="hud-shell">
+      <section id="card" class="card is-status is-compact tone-neutral" aria-live="polite">
+        <span id="grip" class="grip" aria-hidden="true"></span>
+        <span id="lang-badge" class="lang-badge hidden" aria-hidden="true"></span>
+        <div id="content" class="content">
+          <header class="head">
+            <span id="context" class="context"></span>
+            <span id="unsure" class="unsure hidden"></span>
+          </header>
+
+          <h1 id="recommendation" class="title">Starting HUD…</h1>
+
+          <div id="chips" class="chips hidden"></div>
+          <ol id="steps" class="steps hidden"></ol>
+          <ul id="detail" class="reasons"><li>Looking for the game and the mod — advice will appear on its own.</li></ul>
+          <div id="options" class="options hidden"></div>
+          <div id="accepted" class="accepted hidden"></div>
+          <div id="notice" class="notice hidden"></div>
+          <div id="move-hint" class="notice is-flash hidden"></div>
+
+          <section id="debug-block" class="debug-block hidden">
+            <div class="debug-meta">
+              <span id="debug-source"></span>
+              <span id="debug-confidence"></span>
+              <span id="status"></span>
+            </div>
+            <div id="keys-hint" class="debug-keys"></div>
+            <pre id="debug" class="debug"></pre>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="./strings.js"></script>
+    <script src="./renderer.js"></script>
+  </body>
+</html>

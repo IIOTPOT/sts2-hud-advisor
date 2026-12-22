@@ -1,0 +1,170 @@
+{
+  "schema": "sts-hud-bridge/0.2",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.2.0"
+  },
+  "affects_gameplay": false,
+  "inRun": true,
+  "screen": "NEventRoom",
+  "event": {
+    "id": "EVENT.NEOW",
+    "name": "loc:Neow",
+    "finished": false,
+    "options": [
+      {
+        "index": 0,
+        "key": "NEOW.pages.INITIAL.options.RELIC_0",
+        "title": "loc:Relic 0",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": "RELIC.SCROLL_BOXES"
+      },
+      {
+        "index": 1,
+        "key": "NEOW.pages.INITIAL.options.RELIC_1",
+        "title": "loc:Relic 1",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": "RELIC.NEW_LEAF"
+      },
+      {
+        "index": 2,
+        "key": "NEOW.pages.INITIAL.options.RELIC_2",
+        "title": "loc:Relic 2",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": "RELIC.NEOWS_BONES"
+      }
+    ]
+  },
+  "screenType": "event",
+  "run": {
+    "characterId": "CHARACTER.NECROBINDER",
+    "character": "loc:Necrobinder",
+    "act": 1,
+    "floor": 1,
+    "totalFloor": 1,
+    "ascension": 5,
+    "room": "Event",
+    "hp": 52,
+    "maxHp": 66,
+    "gold": 99,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_NECROBINDER",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_NECROBINDER",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_NECROBINDER",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_NECROBINDER",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_NECROBINDER",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_NECROBINDER",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_NECROBINDER",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_NECROBINDER",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BODYGUARD",
+        "name": "Bodyguard",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.UNLEASH",
+        "name": "Unleash",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.ASCENDERS_BANE",
+        "name": "Ascender's Bane",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BOUND_PHYLACTERY",
+        "name": "Bound Phylactery"
+      }
+    ],
+    "potions": [],
+    "potionSlots": 3
+  },
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 1
+}

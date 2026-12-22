@@ -1,0 +1,11 @@
+<!-- Copy to local.props and adjust if your paths differ from the macOS Apple Silicon defaults. -->
+<Project>
+  <PropertyGroup>
+    <!-- Game .../SlayTheSpire2.app/Contents -->
+    <!-- <STS2GamePath>$(HOME)/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents</STS2GamePath> -->
+    <!-- Intel mac: data_sts2_macos_x86_64 -->
+    <!-- <GameDataDir>$(STS2GamePath)/Resources/data_sts2_macos_arm64</GameDataDir> -->
+    <!-- Godot 4.5.1 .NET binary -->
+    <!-- <GodotExePath>/path/to/Godot_mono.app/Contents/MacOS/Godot</GodotExePath> -->
+  </PropertyGroup>
+</Project>

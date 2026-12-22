@@ -1,0 +1,119 @@
+{
+  "notes": "MAP-01/MAP-03: экран карты (>=2 якоря Map/Act/Proceed) с сильной декой на полном HP → adviseMap отдаёт greed (Elite-pays-relics) + act-pressure стратегический совет, pick:null",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Map\n      Act 2\n      Proceed\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Map",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Act 2",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Proceed",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Regent",
+      "act": 2,
+      "floor": 28,
+      "hp": 75,
+      "maxHp": 75,
+      "gold": 210,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Bash",
+        "Falling Star",
+        "Falling Star",
+        "Venerate",
+        "Manifest Authority",
+        "Dark Embrace",
+        "Inflame",
+        "Anger",
+        "Thunderclap",
+        "Stomp"
+      ],
+      "relics": [
+        "Burning Blood",
+        "Gorget"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "map",
+    "confidence": 50,
+    "advice": {
+      "recommendation": "Дека сильная и HP в порядке: бери Elite — реликвии окупают риск и ускоряют забег.",
+      "detail": "Глубже в забеге: подлатай HP и зачисти деку в Shop/Rest перед боссом акта. Балансируй жадность и безопасность: Treasure и Shop почти всегда полезны, Elite — только когда дека и HP позволяют.",
+      "pick": null
+    },
+    "detectedCards": [],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Map\n      Act 2\n      Proceed\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Map",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Act 2",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Proceed",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

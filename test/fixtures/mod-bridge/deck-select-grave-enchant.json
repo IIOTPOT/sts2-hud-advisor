@@ -1,0 +1,320 @@
+{
+ "schema": "sts-hud-bridge/0.3.8",
+ "mod": "StsHudBridge",
+ "affects_gameplay": false,
+ "ts": 1797700000000,
+ "seq": 1,
+ "inRun": true,
+ "screen": "NDeckEnchantSelectScreen",
+ "screenType": "deck_select",
+ "deckSelect": {
+  "kind": "enchant",
+  "purpose": "TO_ENCHANT",
+  "minSelect": 1,
+  "maxSelect": 1,
+  "cancelable": false,
+  "room": "Event",
+  "eventId": "EVENT.GRAVE_OF_THE_FORGOTTEN",
+  "enchantment": "ENCHANTMENT.SOULS_POWER",
+  "enchantmentName": "loc:Soul's Power",
+  "enchantmentAmount": 1,
+  "cards": [
+   {
+    "id": "CARD.PIERCING_WAIL",
+    "name": "Piercing Wail",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "keywords": [
+     "Exhaust"
+    ],
+    "vars": {
+     "StrengthLoss": 6
+    }
+   },
+   {
+    "id": "CARD.THE_HUNT",
+    "name": "The Hunt",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Rare",
+    "enchantment": null,
+    "cost": 1,
+    "costsX": false,
+    "keywords": [
+     "Exhaust"
+    ],
+    "vars": {
+     "Damage": 10
+    }
+   },
+   {
+    "id": "CARD.BACKSTAB",
+    "name": "Backstab",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "enchantment": null,
+    "cost": 0,
+    "costsX": false,
+    "keywords": [
+     "Exhaust",
+     "Innate"
+    ],
+    "vars": {
+     "Damage": 11
+    }
+   }
+  ]
+ },
+ "run": {
+  "characterId": "CHARACTER.SILENT",
+  "character": "loc:Silent",
+  "act": 3,
+  "floor": 3,
+  "totalFloor": 37,
+  "ascension": 6,
+  "room": "Event",
+  "hp": 83,
+  "maxHp": 91,
+  "gold": 120,
+  "maxEnergy": 3,
+  "deck": [
+   {
+    "id": "CARD.STRIKE_SILENT",
+    "name": "Strike Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.STRIKE_SILENT",
+    "name": "Strike Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.STRIKE_SILENT",
+    "name": "Strike Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.STRIKE_SILENT",
+    "name": "Strike Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DEFEND_SILENT",
+    "name": "Defend Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DEFEND_SILENT",
+    "name": "Defend Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DEFEND_SILENT",
+    "name": "Defend Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DEFEND_SILENT",
+    "name": "Defend Silent",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.NEUTRALIZE",
+    "name": "Neutralize",
+    "upgraded": true,
+    "upgrades": 1,
+    "type": "Attack",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.SURVIVOR",
+    "name": "Survivor",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Basic",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.ASCENDERS_BANE",
+    "name": "Ascenders Bane",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Curse",
+    "rarity": "Curse",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DECAY",
+    "name": "Decay",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Curse",
+    "rarity": "Curse",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.PIERCING_WAIL",
+    "name": "Piercing Wail",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.THE_HUNT",
+    "name": "The Hunt",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Rare",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.BACKSTAB",
+    "name": "Backstab",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.BLADE_DANCE",
+    "name": "Blade Dance",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DEADLY_POISON",
+    "name": "Deadly Poison",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.FOOTWORK",
+    "name": "Footwork",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Uncommon",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.ACROBATICS",
+    "name": "Acrobatics",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.LEG_SWEEP",
+    "name": "Leg Sweep",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.DAGGER_THROW",
+    "name": "Dagger Throw",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Common",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.NOXIOUS_FUMES",
+    "name": "Noxious Fumes",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Uncommon",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.BACKFLIP",
+    "name": "Backflip",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Skill",
+    "rarity": "Common",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.PREDATOR",
+    "name": "Predator",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "enchantment": null
+   },
+   {
+    "id": "CARD.ACCURACY",
+    "name": "Accuracy",
+    "upgraded": false,
+    "upgrades": 0,
+    "type": "Power",
+    "rarity": "Uncommon",
+    "enchantment": null
+   }
+  ],
+  "relics": [],
+  "potions": [],
+  "potionSlots": 2
+ },
+ "debug": []
+}

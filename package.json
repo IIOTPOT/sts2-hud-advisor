@@ -1,0 +1,87 @@
+{
+  "name": "sts2-hud-advisor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only advisor overlay for Slay the Spire 2 on macOS: card, combat, shop, event and route advice in a click-through HUD.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IIOTPOT/sts2-hud-advisor.git"
+  },
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "os": [
+    "darwin"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "setup": "./install.sh",
+    "data:local": "node scripts/build-local-data.js",
+    "doctor": "node scripts/doctor.js",
+    "check": "node scripts/check.js",
+    "test": "node --test test/**/*.test.js",
+    "test:clean": "node scripts/test-clean.js",
+    "test:e2e": "node scripts/e2e-image-check.js",
+    "capture:window": "node scripts/capture-game-window.js",
+    "extract:strings": "node scripts/extract-game-strings.js",
+    "extract:assembly": "python3 scripts/extract-assembly-types.py",
+    "build:cards": "node scripts/build-card-db.js && node scripts/build-auto-card-priors.js",
+    "build:game-db": "python3 scripts/extract-assembly-types.py && node scripts/extract-game-strings.js && node scripts/build-game-db.js",
+    "build:all": "npm run build:game-db && npm run build:cards && node scripts/build-auto-card-priors.js",
+    "audit:cards": "node scripts/audit-card-db.js",
+    "calibrate:history": "node scripts/calibrate-history.js",
+    "review": "node scripts/review-runs.js",
+    "perf": "node scripts/perf.js",
+    "combat:coverage": "node scripts/combat-coverage.js",
+    "build:monster-moves": "node scripts/extract-monster-moves.js",
+    "check:monster-moves-log": "node scripts/check-monster-moves-log.js",
+    "fetch:codex": "node scripts/fetch-codex-metrics.js",
+    "fetch:codex-extra": "node scripts/fetch-codex-extra.js",
+    "build:codex-context": "node scripts/build-codex-context.js",
+    "build:route-stats": "node scripts/build-route-stats.js",
+    "build:review-benchmarks": "node scripts/build-review-benchmarks.js",
+    "eval:codex-context": "node scripts/eval-codex-context.js",
+    "pack": "electron-builder --mac --dir",
+    "dist": "electron-builder --mac"
+  },
+  "build": {
+    "appId": "com.sts2.hud-advisor",
+    "productName": "STS2 HUD Advisor",
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.utilities"
+    },
+    "files": [
+      "src/**/*",
+      "data/**/*",
+      "!data/{local,cache,telemetry}/**/*",
+      "!data/extracted-game-strings.json",
+      "scripts/vision-ocr.swift",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "src/main.js"
+    }
+  },
+  "keywords": [
+    "slay-the-spire-2",
+    "slay-the-spire",
+    "sts2",
+    "overlay",
+    "hud",
+    "advisor",
+    "mod",
+    "macos",
+    "electron"
+  ],
+  "author": "IIOTPOT",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^42.1.0",
+    "electron-builder": "^26.8.1"
+  }
+}

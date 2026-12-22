@@ -1,0 +1,694 @@
+/* STS2 HUD — карточка совета поверх игры.
+   Окно click-through и точно по размеру карточки; под ним системное размытие (vibrancy),
+   поверх — полупрозрачная тонировка --tint (settings.json overlay.opacity, ⌃⌥[ / ⌃⌥]).
+   Текст с тонкой тёмной обводкой — читается и на светлом, и на тёмном фоне игры. Палитра: нейтральный светлый текст на плотном тёмном,
+   один акцент (тёплое золото) для главного действия, семантика — по смыслу. */
+
+:root {
+  color-scheme: dark;
+  --tint: 0.6;
+  --bg: rgba(14, 16, 22, var(--tint));
+  --bg-raised: rgba(0, 0, 0, 0.26);
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --text: #eef0f4;
+  --text-2: #dde1e8;
+  --text-3: #b7bfcb;
+  --accent: #ecc97a;
+  --accent-bg: rgba(236, 201, 122, 0.1);
+  --accent-line: rgba(236, 201, 122, 0.5);
+  --danger: #ff8a80;
+  --danger-bg: rgba(255, 110, 100, 0.13);
+  --danger-line: rgba(255, 120, 110, 0.45);
+  --success: #6fd49a;
+  --success-bg: rgba(90, 200, 140, 0.12);
+  --success-line: rgba(100, 210, 150, 0.42);
+  --warn: #f2bb5c;
+  --warn-bg: rgba(242, 187, 92, 0.12);
+  --warn-line: rgba(242, 187, 92, 0.42);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+  color: var(--text);
+  user-select: none;
+  cursor: default;
+}
+
+/* Карточка в левом верхнем углу окна; окно подгоняется под неё (предпросмотр сдвигает
+   её через --hud-x/--hud-y, чтобы показать на месте в кадре игры). */
+.hud-shell {
+  position: fixed;
+  left: var(--hud-x, 0);
+  top: var(--hud-y, 0);
+  pointer-events: none;
+}
+
+.card {
+  position: relative;
+  width: 320px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0) 60%),
+    var(--bg);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  /* В окне HUD размывает система (vibrancy); в предпросмотре — это правило. */
+  backdrop-filter: blur(14px) saturate(1.15);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95), 0 0 2px rgba(0, 0, 0, 0.9), 0 0 1px rgba(0, 0, 0, 1);
+}
+
+/* Экономный режим (overlay.eco): без размытия под окном — фон плотнее, CSS-размытие выключено. */
+.eco .card {
+  background: rgba(14, 16, 22, max(0.86, var(--tint)));
+  backdrop-filter: none;
+}
+
+/* Акцентная полоса слева: цвет говорит о характере совета. */
+.card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--accent);
+  opacity: 0.9;
+}
+
+.card.tone-danger::before { background: var(--danger); }
+.card.tone-success::before { background: var(--success); }
+.card.tone-warn::before { background: var(--warn); }
+.card.tone-neutral::before { background: #7f8a9a; }
+
+/* Ручка: полоска у левого края, за неё HUD тащат мышью (ширина — HANDLE_WIDTH в hud-mover.js).
+   Остальная карточка пропускает клики в игру. Точки видны при наведении. */
+.grip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 14px;
+}
+
+.grip::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  width: 3px;
+  height: 18px;
+  margin-top: -9px;
+  background: radial-gradient(circle, var(--text) 1.3px, transparent 1.7px) 0 0 / 3px 6px;
+  opacity: 0;
+}
+
+.card.can-grab .grip {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.card.can-grab .grip::after {
+  opacity: 0.9;
+}
+
+/* Режим перемещения (Ctrl+Option+G): рамка, и тащится вся карточка. */
+.card.is-moving {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 13px 16px 14px 18px;
+}
+
+.content.enter {
+  animation: content-in 200ms ease-out;
+}
+
+@keyframes content-in {
+  from { opacity: 0.4; transform: translateY(2px); }
+  to { opacity: 1; transform: none; }
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- Шапка --- */
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 16px;
+  margin-bottom: -4px;
+}
+
+.context {
+  color: var(--text-3);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.unsure {
+  flex: 0 0 auto;
+  border: 1px solid var(--warn-line);
+  border-radius: 999px;
+  padding: 2px 8px;
+  color: var(--warn);
+  background: var(--warn-bg);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.title {
+  margin: 0;
+  color: var(--accent);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+.tone-danger .title { color: var(--danger); }
+.tone-success .title { color: var(--success); }
+
+/* --- Ключевые числа --- */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 5px 10px;
+  background: var(--bg-raised);
+}
+
+.chip-label {
+  color: var(--text-3);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.chip-value {
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.chip.is-danger { border-color: var(--danger-line); background: var(--danger-bg); }
+.chip.is-danger .chip-value { color: var(--danger); }
+.chip.is-success { border-color: var(--success-line); background: var(--success-bg); }
+.chip.is-success .chip-value { color: var(--success); }
+.chip.is-warn { border-color: var(--warn-line); background: var(--warn-bg); }
+.chip.is-warn .chip-value { color: var(--warn); }
+
+/* --- План хода --- */
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  counter-increment: step;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.step::before {
+  content: counter(step);
+  flex: 0 0 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  transform: translateY(-1px);
+}
+
+.step-card {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.step-target {
+  color: var(--text-3);
+  font-size: 13.5px;
+}
+
+/* --- Причины --- */
+
+.reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reasons:empty {
+  display: none;
+}
+
+.reasons li {
+  position: relative;
+  padding-left: 14px;
+  color: var(--text-2);
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.reasons li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--text-3);
+}
+
+/* --- Варианты (награда, реликвии, магазин, событие) --- */
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.option {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  column-gap: 10px;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 7px 10px 7px 8px;
+  background: var(--bg-raised);
+}
+
+.option.is-best {
+  border-color: var(--accent-line);
+  background: var(--accent-bg);
+}
+
+.option.is-locked {
+  opacity: 0.6;
+}
+
+.badge {
+  width: 28px;
+  height: 24px;
+  border: 1px solid currentColor;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 22px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.tier-s { color: #ecc97a; }
+.tier-a { color: #78d6a0; }
+.tier-b { color: #7fb8ef; }
+.tier-c { color: #b9a6e6; }
+.tier-d { color: #a2aab5; }
+.tier-unknown,
+.tier-skip,
+.tier-locked { color: #8a93a1; }
+
+.badge.tier-s { background: rgba(236, 201, 122, 0.12); }
+.badge.tier-a { background: rgba(120, 214, 160, 0.11); }
+.badge.tier-b { background: rgba(127, 184, 239, 0.11); }
+.badge.tier-c { background: rgba(185, 166, 230, 0.11); }
+
+.option-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.option-name {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.option-reason {
+  color: var(--text-3);
+  font-size: 12.5px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.option-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  color: var(--text-3);
+  font-size: 12.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.option-tag {
+  border-radius: 6px;
+  padding: 1px 7px;
+  background: var(--accent);
+  color: #1a1408;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.option.is-skip .option-name {
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.option-meta .is-short { color: var(--danger); }
+
+/* --- Служебные строки --- */
+
+.accepted,
+.notice {
+  border-radius: 9px;
+  padding: 6px 10px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.accepted {
+  border: 1px solid var(--success-line);
+  color: var(--success);
+  background: var(--success-bg);
+}
+
+.notice {
+  border: 1px solid var(--warn-line);
+  color: var(--warn);
+  background: var(--warn-bg);
+}
+
+.notice.is-error {
+  border-color: var(--danger-line);
+  color: var(--danger);
+  background: var(--danger-bg);
+}
+
+/* --- Режим деталей (Ctrl+Option+D) --- */
+
+.debug-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.debug-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  color: var(--text-3);
+  font-size: 12px;
+}
+
+.debug-meta span:empty {
+  display: none;
+}
+
+#status[data-level="success"] { color: var(--success); }
+#status[data-level="warn"] { color: var(--warn); }
+#status[data-level="error"] { color: var(--danger); }
+
+.debug-keys {
+  color: var(--text-3);
+  font-size: 12px;
+}
+
+.debug {
+  max-height: 150px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  padding: 7px 8px;
+  color: #b8c4cf;
+  background: rgba(0, 0, 0, 0.35);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* --- Строка состояния: компактная плашка (ширину по тексту ставит renderer.js) --- */
+
+.is-status .content {
+  gap: 3px;
+  padding: 10px 15px 11px 17px;
+}
+
+.is-status .head {
+  display: none;
+}
+
+.is-status .title {
+  color: var(--text);
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.is-status .reasons li {
+  padding-left: 0;
+  color: var(--text-3);
+  font-size: 13px;
+}
+
+.is-status .reasons li::before {
+  display: none;
+}
+
+.is-status.tone-warn .title { color: var(--warn); }
+.is-status.tone-danger .title { color: var(--danger); }
+.is-status .debug-block { margin-top: 6px; }
+.is-status .notice,
+.is-status .accepted { margin-top: 6px; }
+
+/* --- Подтверждение горячих клавиш вида --- */
+
+.notice.is-flash {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: var(--bg-raised);
+}
+
+/* --- Метка языка после Ctrl+Option+L: поверх карточки, раскладку не двигает --- */
+
+.lang-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 1;
+  padding: 1px 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  color: var(--text);
+  background: rgba(14, 16, 22, 0.9);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* --- Компактный режим (по умолчанию) --- */
+
+.chip-minor {
+  align-self: center;
+  color: var(--text-2);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.steps.is-chain {
+  gap: 0;
+}
+
+.chain {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.is-compact .content {
+  gap: 6px;
+  padding: 9px 12px 10px 14px;
+}
+
+.is-compact .head {
+  margin-bottom: 0;
+}
+
+.is-compact .head:has(.context:empty):has(.unsure.hidden) {
+  display: none;
+}
+
+.is-compact .title {
+  font-size: 16.5px;
+  line-height: 1.22;
+}
+
+.is-compact .chips {
+  gap: 5px 8px;
+}
+
+.is-compact .chip {
+  padding: 2px 8px;
+  border-radius: 7px;
+}
+
+.is-compact .chip-label {
+  font-size: 12px;
+}
+
+.is-compact .chip-value {
+  font-size: 14.5px;
+}
+
+.is-compact .reasons li {
+  font-size: 13.5px;
+  line-height: 1.35;
+}
+
+.is-compact .options {
+  gap: 3px;
+}
+
+.is-compact .option {
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  column-gap: 8px;
+  border-radius: 8px;
+  padding: 4px 8px 4px 6px;
+}
+
+.is-compact .badge {
+  width: 24px;
+  height: 20px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.is-compact .option-name {
+  font-size: 14px;
+}
+
+.is-compact .option-reason {
+  font-size: 12px;
+}
+
+.is-compact .option-meta {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.is-compact .option-tag {
+  font-size: 11.5px;
+  padding: 0 6px;
+}
+
+.is-compact.is-status .content {
+  padding: 7px 12px 8px 14px;
+}
+
+.is-compact.is-status .title {
+  font-size: 14.5px;
+}
+
+.is-compact .card::before,
+.card.is-compact::before {
+  top: 10px;
+  bottom: 10px;
+}
+
+.option-tag {
+  text-shadow: none;
+}
+
+/* --- Перевод названия на язык игры: мелко и приглушённо рядом с английским --- */
+
+.loc {
+  margin-left: 0.3em;
+  color: var(--text-3);
+  font-size: 0.8em;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.title .loc {
+  font-size: 0.72em;
+  font-weight: 500;
+}
+
+.chain-step {
+  display: inline-block;
+}
+
+/* Хрустальный шар: мини-схема сетки 11×11 в подробном виде. */
+.sphere-grid {
+  margin: 0;
+  font-family: "SF Mono", Menlo, monospace;
+  font-size: 11px;
+  line-height: 1.15;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}

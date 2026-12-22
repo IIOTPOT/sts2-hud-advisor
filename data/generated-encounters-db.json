@@ -1,0 +1,1110 @@
+{
+  "source": {
+    "from": "sts2.dll decompiled (ilspycmd)",
+    "note": "encounter -> monster roster"
+  },
+  "encounters": [
+    {
+      "name": "Aeonglass Boss",
+      "className": "AeonglassBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "Aeonglass"
+      ],
+      "totalHpRange": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "Axebots Normal",
+      "className": "AxebotsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Axebot"
+      ],
+      "totalHpRange": [
+        70,
+        78
+      ]
+    },
+    {
+      "name": "Battleworn Dummy Event V1 Encounter",
+      "className": "BattlewornDummyEventV1Encounter",
+      "roomType": "Monster",
+      "monsters": [
+        "BattleFriendV1"
+      ],
+      "totalHpRange": [
+        75,
+        75
+      ]
+    },
+    {
+      "name": "Battleworn Dummy Event V2 Encounter",
+      "className": "BattlewornDummyEventV2Encounter",
+      "roomType": "Monster",
+      "monsters": [
+        "BattleFriendV2"
+      ],
+      "totalHpRange": [
+        150,
+        150
+      ]
+    },
+    {
+      "name": "Battleworn Dummy Event V3 Encounter",
+      "className": "BattlewornDummyEventV3Encounter",
+      "roomType": "Monster",
+      "monsters": [
+        "BattleFriendV3"
+      ],
+      "totalHpRange": [
+        300,
+        300
+      ]
+    },
+    {
+      "name": "Bowlbugs Normal",
+      "className": "BowlbugsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "BowlbugEgg",
+        "BowlbugSilk",
+        "BowlbugNectar",
+        "BowlbugRock"
+      ],
+      "totalHpRange": [
+        141,
+        151
+      ]
+    },
+    {
+      "name": "Bowlbugs Weak",
+      "className": "BowlbugsWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "BowlbugEgg",
+        "BowlbugNectar",
+        "BowlbugRock"
+      ],
+      "totalHpRange": [
+        101,
+        108
+      ]
+    },
+    {
+      "name": "Bygone Effigy Elite",
+      "className": "BygoneEffigyElite",
+      "roomType": "Elite",
+      "monsters": [
+        "BygoneEffigy"
+      ],
+      "totalHpRange": [
+        127,
+        127
+      ]
+    },
+    {
+      "name": "Byrdonis Elite",
+      "className": "ByrdonisElite",
+      "roomType": "Elite",
+      "monsters": [
+        "Byrdonis"
+      ],
+      "totalHpRange": [
+        81,
+        84
+      ]
+    },
+    {
+      "name": "Ceremonial Beast Boss",
+      "className": "CeremonialBeastBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "CeremonialBeast"
+      ],
+      "totalHpRange": [
+        252,
+        252
+      ]
+    },
+    {
+      "name": "Chompers Normal",
+      "className": "ChompersNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Chomper"
+      ],
+      "totalHpRange": [
+        60,
+        64
+      ]
+    },
+    {
+      "name": "Construct Menagerie Normal",
+      "className": "ConstructMenagerieNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "PunchConstruct",
+        "CubexConstruct"
+      ],
+      "totalHpRange": [
+        120,
+        120
+      ]
+    },
+    {
+      "name": "Corpse Slugs Normal",
+      "className": "CorpseSlugsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "CorpseSlug"
+      ],
+      "totalHpRange": [
+        25,
+        27
+      ]
+    },
+    {
+      "name": "Corpse Slugs Weak",
+      "className": "CorpseSlugsWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "CorpseSlug"
+      ],
+      "totalHpRange": [
+        25,
+        27
+      ]
+    },
+    {
+      "name": "Cubex Construct Normal",
+      "className": "CubexConstructNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "CubexConstruct"
+      ],
+      "totalHpRange": [
+        65,
+        65
+      ]
+    },
+    {
+      "name": "Cultists Normal",
+      "className": "CultistsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "CalcifiedCultist",
+        "DampCultist"
+      ],
+      "totalHpRange": [
+        89,
+        94
+      ]
+    },
+    {
+      "name": "Decimillipede Elite",
+      "className": "DecimillipedeElite",
+      "roomType": "Elite",
+      "monsters": [
+        "DecimillipedeSegmentFront",
+        "DecimillipedeSegmentMiddle",
+        "DecimillipedeSegmentBack"
+      ]
+    },
+    {
+      "name": "Dense Vegetation Event Encounter",
+      "className": "DenseVegetationEventEncounter",
+      "roomType": "Monster",
+      "monsters": [
+        "Wriggler"
+      ],
+      "totalHpRange": [
+        17,
+        21
+      ]
+    },
+    {
+      "name": "Devoted Sculptor Weak",
+      "className": "DevotedSculptorWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "DevotedSculptor"
+      ],
+      "totalHpRange": [
+        162,
+        162
+      ]
+    },
+    {
+      "name": "Entomancer Elite",
+      "className": "EntomancerElite",
+      "roomType": "Elite",
+      "monsters": [
+        "Entomancer"
+      ],
+      "totalHpRange": [
+        145,
+        145
+      ]
+    },
+    {
+      "name": "Exoskeletons Normal",
+      "className": "ExoskeletonsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Exoskeleton"
+      ],
+      "totalHpRange": [
+        24,
+        28
+      ]
+    },
+    {
+      "name": "Exoskeletons Weak",
+      "className": "ExoskeletonsWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "Exoskeleton"
+      ],
+      "totalHpRange": [
+        24,
+        28
+      ]
+    },
+    {
+      "name": "Fabricator Normal",
+      "className": "FabricatorNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Fabricator"
+      ],
+      "totalHpRange": [
+        150,
+        150
+      ]
+    },
+    {
+      "name": "Fake Merchant Event Encounter",
+      "className": "FakeMerchantEventEncounter",
+      "roomType": "Monster",
+      "monsters": [
+        "FakeMerchantMonster"
+      ],
+      "totalHpRange": [
+        165,
+        165
+      ]
+    },
+    {
+      "name": "Flyconid Normal",
+      "className": "FlyconidNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "LeafSlimeM",
+        "TwigSlimeM",
+        "Flyconid"
+      ],
+      "totalHpRange": [
+        105,
+        112
+      ]
+    },
+    {
+      "name": "Fogmog Normal",
+      "className": "FogmogNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Fogmog",
+        "EyeWithTeeth"
+      ],
+      "totalHpRange": [
+        80,
+        80
+      ]
+    },
+    {
+      "name": "Fossil Stalker Normal",
+      "className": "FossilStalkerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "FossilStalker"
+      ],
+      "totalHpRange": [
+        51,
+        53
+      ]
+    },
+    {
+      "name": "Frog Knight Normal",
+      "className": "FrogKnightNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "FrogKnight"
+      ],
+      "totalHpRange": [
+        191,
+        191
+      ]
+    },
+    {
+      "name": "Fuzzy Wurm Crawler Weak",
+      "className": "FuzzyWurmCrawlerWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "FuzzyWurmCrawler"
+      ],
+      "totalHpRange": [
+        55,
+        57
+      ]
+    },
+    {
+      "name": "Globe Head Normal",
+      "className": "GlobeHeadNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "GlobeHead"
+      ],
+      "totalHpRange": [
+        148,
+        148
+      ]
+    },
+    {
+      "name": "Gremlin Merc Normal",
+      "className": "GremlinMercNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "GremlinMerc",
+        "FatGremlin",
+        "SneakyGremlin"
+      ],
+      "totalHpRange": [
+        70,
+        80
+      ]
+    },
+    {
+      "name": "Haunted Ship Normal",
+      "className": "HauntedShipNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "HauntedShip"
+      ],
+      "totalHpRange": [
+        63,
+        63
+      ]
+    },
+    {
+      "name": "Hunter Killer Normal",
+      "className": "HunterKillerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "HunterKiller"
+      ],
+      "totalHpRange": [
+        121,
+        121
+      ]
+    },
+    {
+      "name": "Infested Prisms Elite",
+      "className": "InfestedPrismsElite",
+      "roomType": "Elite",
+      "monsters": [
+        "InfestedPrism"
+      ],
+      "totalHpRange": [
+        161,
+        161
+      ]
+    },
+    {
+      "name": "Inklets Normal",
+      "className": "InkletsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Inklet"
+      ],
+      "totalHpRange": [
+        11,
+        17
+      ]
+    },
+    {
+      "name": "Kaiser Crab Boss",
+      "className": "KaiserCrabBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "Crusher",
+        "Rocket"
+      ],
+      "totalHpRange": [
+        408,
+        408
+      ]
+    },
+    {
+      "name": "Knights Elite",
+      "className": "KnightsElite",
+      "roomType": "Elite",
+      "monsters": [
+        "FlailKnight",
+        "SpectralKnight",
+        "MagiKnight"
+      ],
+      "totalHpRange": [
+        276,
+        276
+      ]
+    },
+    {
+      "name": "Knowledge Demon Boss",
+      "className": "KnowledgeDemonBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "KnowledgeDemon"
+      ],
+      "totalHpRange": [
+        379,
+        379
+      ]
+    },
+    {
+      "name": "Lagavulin Matriarch Boss",
+      "className": "LagavulinMatriarchBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "LagavulinMatriarch"
+      ],
+      "totalHpRange": [
+        222,
+        222
+      ]
+    },
+    {
+      "name": "Living Fog Normal",
+      "className": "LivingFogNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "LivingFog",
+        "GasBomb"
+      ],
+      "totalHpRange": [
+        87,
+        87
+      ]
+    },
+    {
+      "name": "Louse Progenitor Normal",
+      "className": "LouseProgenitorNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "LouseProgenitor"
+      ],
+      "totalHpRange": [
+        134,
+        136
+      ]
+    },
+    {
+      "name": "Mawler Normal",
+      "className": "MawlerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Mawler"
+      ],
+      "totalHpRange": [
+        72,
+        72
+      ]
+    },
+    {
+      "name": "Mecha Knight Elite",
+      "className": "MechaKnightElite",
+      "roomType": "Elite",
+      "monsters": [
+        "MechaKnight"
+      ],
+      "totalHpRange": [
+        300,
+        300
+      ]
+    },
+    {
+      "name": "Mysterious Knight Event Encounter",
+      "className": "MysteriousKnightEventEncounter",
+      "roomType": "Monster",
+      "monsters": [
+        "MysteriousKnight"
+      ]
+    },
+    {
+      "name": "Mytes Normal",
+      "className": "MytesNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Myte"
+      ],
+      "totalHpRange": [
+        61,
+        67
+      ]
+    },
+    {
+      "name": "Nibbits Normal",
+      "className": "NibbitsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Nibbit"
+      ],
+      "totalHpRange": [
+        42,
+        46
+      ]
+    },
+    {
+      "name": "Nibbits Weak",
+      "className": "NibbitsWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "Nibbit"
+      ],
+      "totalHpRange": [
+        42,
+        46
+      ]
+    },
+    {
+      "name": "Overgrowth Crawlers",
+      "className": "OvergrowthCrawlers",
+      "roomType": "Monster",
+      "monsters": [
+        "ShrinkerBeetle",
+        "FuzzyWurmCrawler"
+      ],
+      "totalHpRange": [
+        93,
+        97
+      ]
+    },
+    {
+      "name": "Ovicopter Normal",
+      "className": "OvicopterNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Ovicopter",
+        "ToughEgg"
+      ],
+      "totalHpRange": [
+        138,
+        148
+      ]
+    },
+    {
+      "name": "Owl Magistrate Normal",
+      "className": "OwlMagistrateNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "OwlMagistrate"
+      ],
+      "totalHpRange": [
+        231,
+        231
+      ]
+    },
+    {
+      "name": "Phantasmal Gardeners Elite",
+      "className": "PhantasmalGardenersElite",
+      "roomType": "Elite",
+      "monsters": [
+        "PhantasmalGardener"
+      ],
+      "totalHpRange": [
+        26,
+        31
+      ]
+    },
+    {
+      "name": "Phrog Parasite Elite",
+      "className": "PhrogParasiteElite",
+      "roomType": "Elite",
+      "monsters": [
+        "PhrogParasite",
+        "Wriggler"
+      ],
+      "totalHpRange": [
+        78,
+        85
+      ]
+    },
+    {
+      "name": "Punch Construct Normal",
+      "className": "PunchConstructNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "PunchConstruct"
+      ],
+      "totalHpRange": [
+        55,
+        55
+      ]
+    },
+    {
+      "name": "Punch Off Event Encounter",
+      "className": "PunchOffEventEncounter",
+      "roomType": "Monster",
+      "monsters": [
+        "PunchConstruct"
+      ],
+      "totalHpRange": [
+        55,
+        55
+      ]
+    },
+    {
+      "name": "Queen Boss",
+      "className": "QueenBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "Queen",
+        "TorchHeadAmalgam"
+      ],
+      "totalHpRange": [
+        599,
+        599
+      ]
+    },
+    {
+      "name": "Ruby Raiders Normal",
+      "className": "RubyRaidersNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "AxeRubyRaider",
+        "AssassinRubyRaider",
+        "BruteRubyRaider",
+        "CrossbowRubyRaider",
+        "TrackerRubyRaider"
+      ],
+      "totalHpRange": [
+        107,
+        124
+      ]
+    },
+    {
+      "name": "Scrolls Of Biting Normal",
+      "className": "ScrollsOfBitingNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "ScrollOfBiting"
+      ],
+      "totalHpRange": [
+        30,
+        37
+      ]
+    },
+    {
+      "name": "Scrolls Of Biting Weak",
+      "className": "ScrollsOfBitingWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "ScrollOfBiting"
+      ],
+      "totalHpRange": [
+        30,
+        37
+      ]
+    },
+    {
+      "name": "Seapunk Normal",
+      "className": "SeapunkNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Seapunk",
+        "CalcifiedCultist"
+      ],
+      "totalHpRange": [
+        82,
+        87
+      ]
+    },
+    {
+      "name": "Seapunk Weak",
+      "className": "SeapunkWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "Seapunk"
+      ],
+      "totalHpRange": [
+        44,
+        46
+      ]
+    },
+    {
+      "name": "Sewer Clam Normal",
+      "className": "SewerClamNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "SewerClam"
+      ],
+      "totalHpRange": [
+        56,
+        56
+      ]
+    },
+    {
+      "name": "Shrinker Beetle Weak",
+      "className": "ShrinkerBeetleWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "ShrinkerBeetle"
+      ],
+      "totalHpRange": [
+        38,
+        40
+      ]
+    },
+    {
+      "name": "Skulking Colony Elite",
+      "className": "SkulkingColonyElite",
+      "roomType": "Elite",
+      "monsters": [
+        "SkulkingColony"
+      ],
+      "totalHpRange": [
+        75,
+        75
+      ]
+    },
+    {
+      "name": "Slimed Berserker Normal",
+      "className": "SlimedBerserkerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "SlimedBerserker"
+      ],
+      "totalHpRange": [
+        261,
+        261
+      ]
+    },
+    {
+      "name": "Slimes Normal",
+      "className": "SlimesNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "LeafSlimeS",
+        "TwigSlimeS",
+        "TwigSlimeM",
+        "LeafSlimeM"
+      ],
+      "totalHpRange": [
+        76,
+        89
+      ]
+    },
+    {
+      "name": "Slimes Weak",
+      "className": "SlimesWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "LeafSlimeS",
+        "TwigSlimeS",
+        "LeafSlimeM",
+        "TwigSlimeM"
+      ],
+      "totalHpRange": [
+        76,
+        89
+      ]
+    },
+    {
+      "name": "Slithering Strangler Normal",
+      "className": "SlitheringStranglerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "LeafSlimeS",
+        "TwigSlimeS",
+        "LeafSlimeM",
+        "TwigSlimeM",
+        "SnappingJaxfruit",
+        "SlitheringStrangler"
+      ],
+      "totalHpRange": [
+        160,
+        177
+      ]
+    },
+    {
+      "name": "Sludge Spinner Weak",
+      "className": "SludgeSpinnerWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "SludgeSpinner"
+      ],
+      "totalHpRange": [
+        37,
+        39
+      ]
+    },
+    {
+      "name": "Slumbering Beetle Normal",
+      "className": "SlumberingBeetleNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "BowlbugRock",
+        "SlumberingBeetle",
+        "BowlbugSilk"
+      ],
+      "totalHpRange": [
+        171,
+        177
+      ]
+    },
+    {
+      "name": "Snapping Jaxfruit Normal",
+      "className": "SnappingJaxfruitNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "SnappingJaxfruit",
+        "Flyconid"
+      ],
+      "totalHpRange": [
+        78,
+        82
+      ]
+    },
+    {
+      "name": "Soul Fysh Boss",
+      "className": "SoulFyshBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "SoulFysh"
+      ],
+      "totalHpRange": [
+        211,
+        211
+      ]
+    },
+    {
+      "name": "Soul Nexus Elite",
+      "className": "SoulNexusElite",
+      "roomType": "Elite",
+      "monsters": [
+        "SoulNexus"
+      ],
+      "totalHpRange": [
+        234,
+        234
+      ]
+    },
+    {
+      "name": "Spiny Toad Normal",
+      "className": "SpinyToadNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "SpinyToad"
+      ],
+      "totalHpRange": [
+        116,
+        119
+      ]
+    },
+    {
+      "name": "Terror Eel Elite",
+      "className": "TerrorEelElite",
+      "roomType": "Elite",
+      "monsters": [
+        "TerrorEel"
+      ],
+      "totalHpRange": [
+        140,
+        140
+      ]
+    },
+    {
+      "name": "Test Subject Boss",
+      "className": "TestSubjectBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "TestSubject"
+      ],
+      "totalHpRange": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "The Architect Event Encounter",
+      "className": "TheArchitectEventEncounter",
+      "roomType": "Monster",
+      "monsters": [
+        "Architect"
+      ]
+    },
+    {
+      "name": "The Insatiable Boss",
+      "className": "TheInsatiableBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "TheInsatiable"
+      ],
+      "totalHpRange": [
+        321,
+        321
+      ]
+    },
+    {
+      "name": "The Kin Boss",
+      "className": "TheKinBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "KinFollower",
+        "KinPriest"
+      ],
+      "totalHpRange": [
+        248,
+        249
+      ]
+    },
+    {
+      "name": "The Lost And Forgotten Normal",
+      "className": "TheLostAndForgottenNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "TheLost",
+        "TheForgotten"
+      ],
+      "totalHpRange": [
+        199,
+        199
+      ]
+    },
+    {
+      "name": "The Obscura Normal",
+      "className": "TheObscuraNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "TheObscura",
+        "Parafright"
+      ],
+      "totalHpRange": [
+        144,
+        144
+      ]
+    },
+    {
+      "name": "Thieving Hopper Weak",
+      "className": "ThievingHopperWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "ThievingHopper"
+      ],
+      "totalHpRange": [
+        79,
+        79
+      ]
+    },
+    {
+      "name": "Toadpoles Weak",
+      "className": "ToadpolesWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "Toadpole"
+      ],
+      "totalHpRange": [
+        21,
+        25
+      ]
+    },
+    {
+      "name": "Tunneler Normal",
+      "className": "TunnelerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "Tunneler",
+        "Chomper"
+      ],
+      "totalHpRange": [
+        147,
+        151
+      ]
+    },
+    {
+      "name": "Tunneler Weak",
+      "className": "TunnelerWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "Tunneler"
+      ],
+      "totalHpRange": [
+        87,
+        87
+      ]
+    },
+    {
+      "name": "Turret Operator Weak",
+      "className": "TurretOperatorWeak",
+      "roomType": "Monster",
+      "monsters": [
+        "LivingShield",
+        "TurretOperator"
+      ],
+      "totalHpRange": [
+        96,
+        96
+      ]
+    },
+    {
+      "name": "Two Tailed Rats Normal",
+      "className": "TwoTailedRatsNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "TwoTailedRat"
+      ],
+      "totalHpRange": [
+        17,
+        21
+      ]
+    },
+    {
+      "name": "Vantom Boss",
+      "className": "VantomBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "Vantom"
+      ],
+      "totalHpRange": [
+        173,
+        173
+      ]
+    },
+    {
+      "name": "Vine Shambler Normal",
+      "className": "VineShamblerNormal",
+      "roomType": "Monster",
+      "monsters": [
+        "VineShambler"
+      ],
+      "totalHpRange": [
+        61,
+        61
+      ]
+    },
+    {
+      "name": "Waterfall Giant Boss",
+      "className": "WaterfallGiantBoss",
+      "roomType": "Boss",
+      "monsters": [
+        "WaterfallGiant"
+      ],
+      "totalHpRange": [
+        240,
+        240
+      ]
+    }
+  ]
+}

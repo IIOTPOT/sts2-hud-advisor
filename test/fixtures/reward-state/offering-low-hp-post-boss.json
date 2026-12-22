@@ -1,0 +1,15 @@
+{
+  "notes": "Живой снимок мода (2026-12-20): Ironclad A6, награда за босса акта 1 (этаж 17), HP 19/72, колода 16 карт. Раньше ручная поправка hpRiskAdjustment −4 («current HP is too low for HP-cost cards») опускала Offering (база Codex 9.2, берут в 63%, винрейт +10%) на последнее место, и рекомендовался Mangle. Выгрузка Codex (a10, 2026-12-20): при HP<35% карты со стоимостью в HP берут почти так же, как ожидается (Δ логита −0.10, n=25 032; Offering −0.12, n=2 053, винрейт взявших 41% против 33% у не взявших), поэтому поправка сведена к −0.2. Ожидание: Offering рекомендована; если данные когда-нибудь скажут иначе — первой причиной у Offering идёт поправка, которая её опустила.",
+  "offered": ["Mangle", "Hellraiser", "Offering"],
+  "state": {
+    "character": "CHARACTER.IRONCLAD",
+    "ascension": 6,
+    "act": 1,
+    "floor": 17,
+    "hp": 19,
+    "maxHp": 72,
+    "deck": ["Strike", "Strike", "Strike", "Strike", "Strike", "Defend", "Defend", "Defend", "Defend", "Bash", "Ascender's Bane", "Taunt+", "Taunt", "Flame Barrier", "Pommel Strike+", "Second Wind"],
+    "relics": ["Burning Blood"]
+  },
+  "expectedPick": "Offering"
+}

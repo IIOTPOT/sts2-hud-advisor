@@ -1,0 +1,169 @@
+{
+  "notes": "battle-экран с картами руки — test/ocr-smoke.test.js",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Falling Star\n      Venerate\n      Manifest Authority\n      End Turn\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Falling Star",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Venerate",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Manifest Authority",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      End Turn",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 120,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Regent",
+      "floor": 3,
+      "hp": 54,
+      "maxHp": 75,
+      "gold": 122,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Falling Star",
+        "Venerate",
+        "Manifest Authority"
+      ],
+      "relics": []
+    }
+  },
+  "expected": {
+    "screenType": "battle",
+    "confidence": 72,
+    "advice": {
+      "recommendation": "Сыграй Falling Star рано по главной угрозе: Weak + Vulnerable ускорят добивание.",
+      "detail": "Используй Venerate, если после этого хватает блока; он заряжает payoff-карты на Stars. Manifest Authority хорош, когда нужен блок или гибкая сгенерированная карта.",
+      "pick": null
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.FALLING_STAR",
+        "name": "Falling Star",
+        "type": "Attack",
+        "class": "Regent",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.MANIFEST_AUTHORITY",
+        "name": "Manifest Authority",
+        "type": "Skill",
+        "class": "Regent",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.VENERATE",
+        "name": "Venerate",
+        "type": "Skill",
+        "class": "Regent",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Falling Star\n      Venerate\n      Manifest Authority\n      End Turn\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Falling Star",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Venerate",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Manifest Authority",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      End Turn",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 120,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

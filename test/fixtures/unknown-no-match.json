@@ -1,0 +1,114 @@
+{
+  "notes": "no-match / низкая уверенность — нераспознанный экран (D-05 покрывает negative полным снимком)",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      qwz xplf\n      ?!?\n      zzzz\n    ",
+      "confidence": 12,
+      "lines": [
+        {
+          "text": "",
+          "conf": 12,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      qwz xplf",
+          "conf": 12,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      ?!?",
+          "conf": 12,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      zzzz",
+          "conf": 12,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 12,
+          "top": 96,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Regent",
+      "floor": 3,
+      "hp": 54,
+      "maxHp": 75,
+      "gold": 122,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Falling Star",
+        "Venerate",
+        "Manifest Authority"
+      ],
+      "relics": []
+    }
+  },
+  "expected": {
+    "screenType": "unknown",
+    "confidence": 24,
+    "advice": {
+      "recommendation": "Низкая уверенность",
+      "detail": "Не удалось уверенно распознать экран. Повтори hotkey после окончания анимаций.",
+      "pick": null
+    },
+    "detectedCards": [],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      qwz xplf\n      ?!?\n      zzzz\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 12,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      qwz xplf",
+        "conf": 12,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      ?!?",
+        "conf": 12,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      zzzz",
+        "conf": 12,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 12,
+        "top": 96,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

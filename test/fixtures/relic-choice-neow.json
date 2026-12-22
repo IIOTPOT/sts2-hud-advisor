@@ -1,0 +1,175 @@
+{
+  "notes": "P1a relic_choice: Act-1 Neow offer of 3 neow-pool relics → scoreRelicChoice → «Возьми Precise Scissors» (bloated starter deck → deck:large favours thinning). No Neow-specific dialog anchor exists in the assembly; the >=2-pool-name + >=3-matched branch carries detection.",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Neow\n      Precise Scissors\n      Nutritious Oyster\n      Large Capsule\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Neow",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Precise Scissors",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      Nutritious Oyster",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      Large Capsule",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 120,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Ironclad",
+      "act": 1,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Bash",
+        "Anger",
+        "Thunderclap",
+        "Clothesline",
+        "Body Slam",
+        "Headbutt"
+      ],
+      "relics": [
+        "Burning Blood"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "relic_choice",
+    "confidence": 72,
+    "advice": {
+      "recommendation": "Возьми Precise Scissors",
+      "detail": "Precise Scissors: тир S. Precise Scissors: подходит под текущий забег (deck:large).",
+      "pick": "Precise Scissors",
+      "ranked": [
+        {
+          "relic": {
+            "name": "Precise Scissors",
+            "key": "PRECISE_SCISSORS"
+          },
+          "name": "Precise Scissors",
+          "score": 9.2,
+          "tier": "S",
+          "reasons": [
+            "Precise Scissors: подходит под текущий забег (deck:large)"
+          ]
+        },
+        {
+          "relic": {
+            "name": "Nutritious Oyster",
+            "key": "NUTRITIOUS_OYSTER"
+          },
+          "name": "Nutritious Oyster",
+          "score": 6.5,
+          "tier": "B",
+          "reasons": [
+            "Nutritious Oyster: +11 макс. HP. Надёжная безопасность для агрессивного/слабозащищённого старта; слабее когда HP уже в порядке и есть темповый/скейл-вариант."
+          ]
+        },
+        {
+          "relic": {
+            "name": "Large Capsule",
+            "key": "LARGE_CAPSULE"
+          },
+          "name": "Large Capsule",
+          "score": 6,
+          "tier": "B",
+          "reasons": [
+            "Large Capsule: даёт 2 случайные реликвии ценой лишних Strike и Defend."
+          ]
+        }
+      ],
+      "skipReasons": [],
+      "confidence": 78
+    },
+    "detectedCards": [],
+    "detectedEvent": {
+      "title": "Neow",
+      "confidence": 100
+    },
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Neow\n      Precise Scissors\n      Nutritious Oyster\n      Large Capsule\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Neow",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Precise Scissors",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      Nutritious Oyster",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      Large Capsule",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 120,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

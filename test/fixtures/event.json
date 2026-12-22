@@ -1,0 +1,158 @@
+{
+  "notes": "event-экран Crystal Sphere — test/ocr-smoke.test.js",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Crystal Sphere\n      Uncover Future\n      67 Gold for 3 divinations.\n      Payment Plan\n      Take a Debt for 6 divinations.\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Crystal Sphere",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      Uncover Future",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      67 Gold for 3 divinations.",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      Payment Plan",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "      Take a Debt for 6 divinations.",
+          "conf": 90,
+          "top": 120,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 144,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Regent",
+      "floor": 3,
+      "hp": 54,
+      "maxHp": 75,
+      "gold": 122,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Falling Star",
+        "Venerate",
+        "Manifest Authority",
+        "True Grit",
+        "Dark Embrace"
+      ],
+      "relics": []
+    }
+  },
+  "expected": {
+    "screenType": "event",
+    "confidence": 86,
+    "advice": {
+      "recommendation": "Выбирай Payment Plan, затем чаще жми Big Divination. Колода лучше среднего переживёт Debt за счёт curse/exhaust cleanup.",
+      "detail": "Событие распознано: Crystal Sphere.",
+      "event": "Crystal Sphere"
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.DEBT",
+        "name": "Debt",
+        "type": "Unknown",
+        "class": "Unknown",
+        "confidence": 96,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": {
+      "title": "Crystal Sphere",
+      "confidence": 100
+    },
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Crystal Sphere\n      Uncover Future\n      67 Gold for 3 divinations.\n      Payment Plan\n      Take a Debt for 6 divinations.\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Crystal Sphere",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      Uncover Future",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      67 Gold for 3 divinations.",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      Payment Plan",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "      Take a Debt for 6 divinations.",
+        "conf": 90,
+        "top": 120,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 144,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

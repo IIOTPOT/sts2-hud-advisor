@@ -1,0 +1,563 @@
+{
+  "notes": "card_reward exact title match (vision-shaped lines) — test/ocr-smoke.test.js Codex-база (a10:IRONCLAD): Pyre остаётся первым (45%), Evil Eye (27%) обгоняет Bludgeon (18%). Пропуск на данных (2026-12-19): пик Pyre не изменился; набор пропускают ~10%, скорее берут; skipThreshold 4.8→−2.8 (две другие карты уже держат пропуск ниже 75%, брать при любом разумном score); добавлено поле skipModel. Контекст Codex (2026-12-19, a10:IRONCLAD): пик Pyre не изменился, порядок тот же. Ручные правила (энергия, медленный разгон, блок) заменены данными; у Evil Eye причина «с True Grit в колоде берут в 47% (обычно 37%)». Пропуск по клеткам акта 1 (source context, порог 0.5): доли взятия в начале акта 1 выше средних, сумма >100% → пропуск ~0.5%, skipThreshold −2.8→−9.3. Причины по-русски (2026-12-20): ranked[].reasons теперь переведены в оценщике, исходные английские коды — в новом поле reasonCodes; оценки и порядок не изменились. «Чего не хватает колоде» (2026-12-20, data/deck-role-effects.json): в advice добавлен deckProfile (профиль колоды по ролям). Акт 1: у Bludgeon «быстрого урона уже достаточно: 6 карт» (−0.08 логита → 4.7→4.6); пик Pyre и порядок не изменились, skipThreshold −9.3→−9.2.",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "Choose a Card\nBludgeon\nEvil Eye\nPyre\nGain 8 Block.\nEvery turn begins with extra •\nAfter an Exhausted card the\nDeal 32 damage.\nsame Block comes\nturn.\nSkip",
+      "confidence": 62,
+      "lines": [
+        {
+          "text": "Choose a Card",
+          "conf": 100,
+          "top": 318,
+          "left": 674,
+          "engine": "vision"
+        },
+        {
+          "text": "Bludgeon",
+          "conf": 100,
+          "top": 509,
+          "left": 410,
+          "engine": "vision"
+        },
+        {
+          "text": "Evil Eye",
+          "conf": 100,
+          "top": 513,
+          "left": 1070,
+          "engine": "vision"
+        },
+        {
+          "text": "Pyre",
+          "conf": 100,
+          "top": 518,
+          "left": 758,
+          "engine": "vision"
+        },
+        {
+          "text": "Gain 8 Block.",
+          "conf": 100,
+          "top": 699,
+          "left": 1065,
+          "engine": "vision"
+        },
+        {
+          "text": "Every turn begins with extra •",
+          "conf": 100,
+          "top": 717,
+          "left": 694,
+          "engine": "vision"
+        },
+        {
+          "text": "After an Exhausted card the",
+          "conf": 100,
+          "top": 720,
+          "left": 1017,
+          "engine": "vision"
+        },
+        {
+          "text": "Deal 32 damage.",
+          "conf": 100,
+          "top": 726,
+          "left": 403,
+          "engine": "vision"
+        },
+        {
+          "text": "same Block comes",
+          "conf": 100,
+          "top": 736,
+          "left": 1017,
+          "engine": "vision"
+        },
+        {
+          "text": "turn.",
+          "conf": 100,
+          "top": 756,
+          "left": 1090,
+          "engine": "vision"
+        },
+        {
+          "text": "Skip",
+          "conf": 100,
+          "top": 924,
+          "left": 747,
+          "engine": "vision"
+        }
+      ]
+    },
+    "state": {
+      "character": "Ironclad",
+      "act": 1,
+      "floor": 11,
+      "hp": 43,
+      "maxHp": 87,
+      "gold": 63,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Bash",
+        "Setup Strike",
+        "Breakthrough",
+        "Inflame",
+        "Anger",
+        "Thunderclap",
+        "Stomp",
+        "True Grit"
+      ],
+      "relics": [
+        "Burning Blood",
+        "Strawberry",
+        "Gorget"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "card_reward",
+    "confidence": 63,
+    "advice": {
+      "recommendation": "Возьми Pyre",
+      "detail": "Pyre: тир A. берут в 45%, винрейт +6%.",
+      "pick": "Pyre",
+      "alternative": "Evil Eye (6.7, B)",
+      "ranked": [
+        {
+          "card": {
+            "id": "CARD.PYRE",
+            "key": "PYRE",
+            "name": "Pyre",
+            "class": "Ironclad",
+            "mechanicTags": [
+              "energy"
+            ],
+            "effectTags": [
+              "energy"
+            ],
+            "textSignals": [
+              "star"
+            ],
+            "assemblyType": "Pyre",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "energy",
+              "scaling",
+              "power"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.49,
+            "priorSource": "auto",
+            "type": "Power",
+            "baseScore": 8.8,
+            "tier": "B",
+            "roles": [
+              "energy",
+              "scaling"
+            ],
+            "archetypes": [],
+            "confidence": 0.49,
+            "cost": 2,
+            "summary": "Extra energy every turn.",
+            "notes": "Premium long-fight scaling; usually worth taking once immediate damage is covered."
+          },
+          "score": 7.9,
+          "tier": "A",
+          "breakdown": {
+            "basePrior": 7.7,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 0.2
+          },
+          "reasons": [
+            "берут в 45%, винрейт +6%"
+          ],
+          "reasonCodes": [
+            "берут в 45%, винрейт +6%"
+          ],
+          "community": {
+            "slice": "a10:IRONCLAD",
+            "pickRate": 45.4,
+            "lift": 5.6,
+            "liftN": 21959,
+            "offered": 42485,
+            "base": 7.7,
+            "priorBase": 8.8
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.5,
+            "overallRate": 0.466,
+            "actDelta": 0.133,
+            "pairDelta": 0,
+            "scoreAdjust": 0.2,
+            "actScore": 0.2,
+            "plus": null,
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.EVIL_EYE",
+            "key": "EVIL_EYE",
+            "name": "Evil Eye",
+            "class": "Ironclad",
+            "mechanicTags": [
+              "block"
+            ],
+            "effectTags": [
+              "block"
+            ],
+            "textSignals": [
+              "exhaust",
+              "block",
+              "roleBlock"
+            ],
+            "assemblyType": "EvilEye",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "block",
+              "exhaust",
+              "defense"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.41,
+            "priorSource": "auto",
+            "type": "Skill",
+            "baseScore": 5.5,
+            "tier": "C",
+            "roles": [
+              "block"
+            ],
+            "archetypes": [],
+            "confidence": 0.41,
+            "cost": 1,
+            "summary": "Gain Block. Gain more Block if a card was Exhausted this turn.",
+            "notes": "Playable block card with exhaust support, but lower priority than premium damage or energy scaling."
+          },
+          "score": 6.7,
+          "tier": "B",
+          "breakdown": {
+            "basePrior": 6,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": 0.7
+          },
+          "reasons": [
+            "берут в 27%, винрейт +1%",
+            "с True Grit в колоде берут в 47% (обычно 37%)"
+          ],
+          "reasonCodes": [
+            "берут в 27%, винрейт +1%",
+            "с True Grit в колоде берут в 47% (обычно 37%)"
+          ],
+          "community": {
+            "slice": "a10:IRONCLAD",
+            "pickRate": 26.5,
+            "lift": 1.4,
+            "liftN": 31412,
+            "offered": 108528,
+            "base": 6,
+            "priorBase": 5.5
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.367,
+            "overallRate": 0.36,
+            "actDelta": 0.031,
+            "pairDelta": 0.402,
+            "scoreAdjust": 0.7,
+            "actScore": 0.1,
+            "plus": "C:TRUE_GRIT",
+            "minus": null
+          }
+        },
+        {
+          "card": {
+            "id": "CARD.BLUDGEON",
+            "key": "BLUDGEON",
+            "name": "Bludgeon",
+            "class": "Ironclad",
+            "mechanicTags": [
+              "damage"
+            ],
+            "effectTags": [
+              "damage"
+            ],
+            "textSignals": [
+              "roleDamage"
+            ],
+            "assemblyType": "Bludgeon",
+            "source": {
+              "gameVersion": "v0.111.1",
+              "extractedAt": "2026-12-22T09:12:18.790Z",
+              "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+            },
+            "tags": [
+              "damage",
+              "frontload",
+              "big-hit",
+              "expensive"
+            ],
+            "sourceRefs": [
+              "auto-card-priors-v1"
+            ],
+            "priorConfidence": 0.41,
+            "priorSource": "auto",
+            "type": "Attack",
+            "baseScore": 7.3,
+            "tier": "B",
+            "roles": [
+              "damage"
+            ],
+            "archetypes": [],
+            "confidence": 0.41,
+            "cost": 3,
+            "summary": "Deal 32 damage.",
+            "notes": "Strong frontloaded damage, especially before the deck has enough reliable burst."
+          },
+          "score": 4.6,
+          "tier": "C",
+          "breakdown": {
+            "basePrior": 5,
+            "roleNeed": 0,
+            "deckSynergy": 0,
+            "actPressure": 0,
+            "hpRiskAdjustment": 0,
+            "relicSynergy": 0,
+            "archetypeSynergy": 0,
+            "duplicatePenalty": 0,
+            "dilutionPenalty": 0,
+            "skipOpportunityCost": 0,
+            "contextData": -0.3,
+            "deckNeeds": -0.1
+          },
+          "reasons": [
+            "берут в 18%, винрейт −2%",
+            "быстрого урона уже достаточно: 6 карт"
+          ],
+          "reasonCodes": [
+            "берут в 18%, винрейт −2%",
+            "быстрого урона уже достаточно: 6 карт"
+          ],
+          "deckNeeds": [
+            {
+              "rule": "frontDamage",
+              "band": "4+",
+              "delta": -0.084
+            }
+          ],
+          "community": {
+            "slice": "a10:IRONCLAD",
+            "pickRate": 17.9,
+            "lift": -1.8,
+            "liftN": 21624,
+            "offered": 107164,
+            "base": 5,
+            "priorBase": 7.3
+          },
+          "context": {
+            "tier": "a10",
+            "cellRate": 0.262,
+            "overallRate": 0.237,
+            "actDelta": 0.133,
+            "pairDelta": -0.346,
+            "scoreAdjust": -0.3,
+            "actScore": 0.2,
+            "plus": null,
+            "minus": "C:ANGER"
+          }
+        }
+      ],
+      "skipReasons": [],
+      "skipThreshold": -9.2,
+      "skipModel": {
+        "source": "context",
+        "bar": 0.5,
+        "communitySkip": 0.005,
+        "contextSkip": 0.005,
+        "threshold": -9.2,
+        "pickRates": [
+          50,
+          36.7,
+          26.2
+        ]
+      },
+      "deckProfile": {
+        "size": 17,
+        "basic": 9,
+        "damage": 6,
+        "aoe": 3,
+        "block": 5,
+        "blockShare": 0.29,
+        "scaling": 2,
+        "draw": 0,
+        "upgraded": 0,
+        "upgradedShare": 0,
+        "cycleLength": 3.4
+      },
+      "confidence": 78
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.BLUDGEON",
+        "name": "Bludgeon",
+        "type": "Attack",
+        "class": "Ironclad",
+        "confidence": 100,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.PYRE",
+        "name": "Pyre",
+        "type": "Power",
+        "class": "Ironclad",
+        "confidence": 100,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      },
+      {
+        "id": "CARD.EVIL_EYE",
+        "name": "Evil Eye",
+        "type": "Skill",
+        "class": "Ironclad",
+        "confidence": 100,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "Choose a Card\nBludgeon\nEvil Eye\nPyre\nGain 8 Block.\nEvery turn begins with extra •\nAfter an Exhausted card the\nDeal 32 damage.\nsame Block comes\nturn.\nSkip",
+    "ocrLines": [
+      {
+        "text": "Choose a Card",
+        "conf": 100,
+        "top": 318,
+        "left": 674,
+        "engine": "vision"
+      },
+      {
+        "text": "Bludgeon",
+        "conf": 100,
+        "top": 509,
+        "left": 410,
+        "engine": "vision"
+      },
+      {
+        "text": "Evil Eye",
+        "conf": 100,
+        "top": 513,
+        "left": 1070,
+        "engine": "vision"
+      },
+      {
+        "text": "Pyre",
+        "conf": 100,
+        "top": 518,
+        "left": 758,
+        "engine": "vision"
+      },
+      {
+        "text": "Gain 8 Block.",
+        "conf": 100,
+        "top": 699,
+        "left": 1065,
+        "engine": "vision"
+      },
+      {
+        "text": "Every turn begins with extra •",
+        "conf": 100,
+        "top": 717,
+        "left": 694,
+        "engine": "vision"
+      },
+      {
+        "text": "After an Exhausted card the",
+        "conf": 100,
+        "top": 720,
+        "left": 1017,
+        "engine": "vision"
+      },
+      {
+        "text": "Deal 32 damage.",
+        "conf": 100,
+        "top": 726,
+        "left": 403,
+        "engine": "vision"
+      },
+      {
+        "text": "same Block comes",
+        "conf": 100,
+        "top": 736,
+        "left": 1017,
+        "engine": "vision"
+      },
+      {
+        "text": "turn.",
+        "conf": 100,
+        "top": 756,
+        "left": 1090,
+        "engine": "vision"
+      },
+      {
+        "text": "Skip",
+        "conf": 100,
+        "top": 924,
+        "left": 747,
+        "engine": "vision"
+      }
+    ],
+    "rewardOcr": null
+  }
+}

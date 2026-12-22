@@ -1,0 +1,14 @@
+{
+  "schema": "sts-hud-bridge/0.2",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.2.0"
+  },
+  "affects_gameplay": false,
+  "inRun": false,
+  "screen": "NMainMenu",
+  "screenType": "menu",
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 1
+}

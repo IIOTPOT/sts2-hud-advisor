@@ -1,0 +1,114 @@
+{
+  "notes": "battle распознан, но conf<45 → observed all-null, интенты не читаются → FALLBACK_STEP degrade (BAT-04)",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      blurry unreadable combat\n      6x3\n      End Turn\n    ",
+      "confidence": 30,
+      "lines": [
+        {
+          "text": "",
+          "conf": 30,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      blurry unreadable combat",
+          "conf": 30,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      6x3",
+          "conf": 30,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      End Turn",
+          "conf": 30,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 30,
+          "top": 96,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Regent",
+      "floor": 3,
+      "hp": 70,
+      "maxHp": 80,
+      "gold": 122,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Defend",
+        "Falling Star",
+        "Venerate",
+        "Manifest Authority"
+      ],
+      "relics": []
+    }
+  },
+  "expected": {
+    "screenType": "battle",
+    "confidence": 30,
+    "advice": {
+      "recommendation": "Бой распознан с низкой уверенностью: сначала ищи летал, иначе набирай блок под входящий урон и ставь дебаффы перед атаками.",
+      "detail": "Боевой совет пока консервативный, пока намерения врагов не распознаны точнее.",
+      "pick": null
+    },
+    "detectedCards": [],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      blurry unreadable combat\n      6x3\n      End Turn\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 30,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      blurry unreadable combat",
+        "conf": 30,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      6x3",
+        "conf": 30,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      End Turn",
+        "conf": 30,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 30,
+        "top": 96,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

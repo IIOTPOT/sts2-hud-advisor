@@ -1,0 +1,10211 @@
+{
+ "cards": {
+  "CARD.ABRASIVE": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Abrasive",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Dexterity",
+    "Power:Thorns"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ABUNDANCE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Abundance",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ACCELERANT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Accelerant",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Accelerant"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ACCURACY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Accuracy",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Accuracy"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ACROBATICS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Acrobatics",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHandForDiscard"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ADAPTIVE_STRIKE": {
+   "base": {
+    "Damage": 18,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "AdaptiveStrike",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CostChange",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ADRENALINE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Adrenaline",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.AFTERIMAGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Afterimage",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Afterimage"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.AFTERLIFE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Afterlife",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.AGGRESSION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Aggression",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Aggression"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ALCHEMIZE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Alchemize",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "PotionCmd.TryToProcure"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ALIGNMENT": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Alignment",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ALL_FOR_ONE": {
+   "base": {
+    "Damage": 10,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "AllForOne",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ANGER": {
+   "base": {
+    "Damage": 6,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Anger",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ANOINTED": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Anointed",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ANTICIPATE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Anticipate",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:Anticipate"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.APOTHEOSIS": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Apotheosis",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CardCmd.Upgrade"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.APPARITION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Apparition",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "Power:Intangible"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ARMAMENTS": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Armaments",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromHandForUpgrade",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ARSENAL": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Arsenal",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Arsenal"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ASCENDERS_BANE": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "AscendersBane",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.ASHEN_STRIKE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "AshenStrike",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ASSASSINATE": {
+   "base": {
+    "Damage": 10,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Assassinate",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ASTRAL_PULSE": {
+   "base": {
+    "Damage": 6,
+    "Repeat": 2,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "AstralPulse",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.AUTOMATION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Automation",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Automation"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BACKFLIP": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Backflip",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BACKSTAB": {
+   "base": {
+    "Damage": 11,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Backstab",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BAD_LUCK": {
+   "base": {
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "BadLuck",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.BALL_LIGHTNING": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BallLightning",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Channel"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BANSHEES_CRY": {
+   "base": {
+    "Damage": 33,
+    "cost": 9
+   },
+   "category": "approx",
+   "class": "BansheesCry",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "AfterCardPlayedHook",
+    "DamageCmd.Attack",
+    "Hook:AfterCardEnteredCombat",
+    "Hook:AfterCardPlayed"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BARRAGE": {
+   "base": {
+    "Damage": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Barrage",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BARRICADE": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Barricade",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Barricade"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BASH": {
+   "base": {
+    "Damage": 8,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Bash",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BATTLE_TRANCE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "BattleTrance",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "Power:NoDraw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BEACON_OF_HOPE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "BeaconOfHope",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:BeaconOfHope"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BEAM_CELL": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "BeamCell",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BEAT_DOWN": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "BeatDown",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.AutoPlay",
+    "RandomTarget"
+   ],
+   "type": "Skill",
+   "unplayable": true
+  },
+  "CARD.BEAT_INTO_SHAPE": {
+   "base": {
+    "Damage": 5,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BeatIntoShape",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "ForgeCmd.Forge"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BECKON": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Beckon",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.BEGONE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Begone",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Transform",
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BELIEVE_IN_YOU": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "BelieveInYou",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BIASED_COGNITION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BiasedCognition",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "Power:BiasedCognition",
+    "Power:Focus"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BIG_BANG": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "BigBang",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "ForgeCmd.Forge",
+    "PlayerCmd.GainEnergy",
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLACK_HOLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BlackHole",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:BlackHole"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BLADE_DANCE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BladeDance",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreateShiv"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLADE_OF_INK": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BladeOfInk",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Enchant",
+    "CreateShiv"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLADE_SYMPHONY": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "BladeSymphony",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreateShiv"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLAZE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Blaze",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Strength"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLIGHT_STRIKE": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BlightStrike",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Doom"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BLOODLETTING": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Bloodletting",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLOOD_WALL": {
+   "base": {
+    "Block": 16,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "BloodWall",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BLUDGEON": {
+   "base": {
+    "Damage": 32,
+    "cost": 3
+   },
+   "category": "game",
+   "class": "Bludgeon",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BLUR": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Blur",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Blur"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BODYGUARD": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Bodyguard",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BODY_SLAM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "BodySlam",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BOLAS": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Bolas",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add",
+    "DamageCmd.Attack",
+    "Hook:BeforeHandDraw"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BOMBARDMENT": {
+   "base": {
+    "Damage": 18,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Bombardment",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.AutoPlay",
+    "DamageCmd.Attack",
+    "Hook:AfterAutoPrePlayPhaseEnteredEarly"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BONE_SHARDS": {
+   "base": {
+    "Block": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BoneShards",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "CreatureCmd.Kill",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BOOST_AWAY": {
+   "base": {
+    "Block": 6,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "BoostAway",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BOOT_SEQUENCE": {
+   "base": {
+    "Block": 10,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "BootSequence",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BORROWED_TIME": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BorrowedTime",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy",
+    "Power:BorrowedTime"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BOUNCING_FLASK": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "BouncingFlask",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Poison",
+    "RandomTarget"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BRAND": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Brand",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardSelectCmd.FromHand",
+    "CreatureCmd.Damage",
+    "Power:Strength"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BREAK": {
+   "base": {
+    "Damage": 20,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Break",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BREAKTHROUGH": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Breakthrough",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BRIGHTEST_FLAME": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "BrightestFlame",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.LoseMaxHp",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BUBBLE_BUBBLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BubbleBubble",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Poison"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BUFFER": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Buffer",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Buffer"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BULK_UP": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "BulkUp",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.RemoveSlots",
+    "Power:Dexterity",
+    "Power:Strength"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.BULLET_TIME": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "BulletTime",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:NoDraw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BULLY": {
+   "base": {
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Bully",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BULWARK": {
+   "base": {
+    "Block": 12,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Bulwark",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "ForgeCmd.Forge"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BUNDLE_OF_JOY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BundleOfJoy",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BURN": {
+   "base": {
+    "Damage": 2,
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Burn",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.BURNING_PACT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "BurningPact",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BURST": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Burst",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Burst"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.BURY": {
+   "base": {
+    "Damage": 52,
+    "cost": 4
+   },
+   "category": "game",
+   "class": "Bury",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.BYRDONIS_EGG": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "ByrdonisEgg",
+   "pools": [
+    "Quest"
+   ],
+   "rarity": "Quest",
+   "tokens": [],
+   "type": "Quest",
+   "unplayable": true
+  },
+  "CARD.BYRD_SWOOP": {
+   "base": {
+    "Damage": 14,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "ByrdSwoop",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CACOPHONY": {
+   "base": {
+    "Damage": 66,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Cacophony",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Cacophony"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CALAMITY": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Calamity",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Calamity"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CALCIFY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Calcify",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Calcify"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CALCULATED_GAMBLE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "CalculatedGamble",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.DiscardAndDraw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CALL_OF_THE_VOID": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CallOfTheVoid",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:CallOfTheVoid"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CALTROPS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Caltrops",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "Power:Thorns"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CAPACITOR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Capacitor",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.AddSlots"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CAPTURE_SPIRIT": {
+   "base": {
+    "Damage": 3,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CaptureSpirit",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "CreatureCmd.Damage"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CASCADE": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Cascade",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AutoPlayFromDrawPile",
+    "Hook:HasEnergyCostX"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CATASTROPHE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Catastrophe",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.AutoPlay"
+   ],
+   "type": "Skill",
+   "unplayable": true
+  },
+  "CARD.CELESTIAL_MIGHT": {
+   "base": {
+    "Damage": 6,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "CelestialMight",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CHAOS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Chaos",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CHARGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Charge",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.TransformTo",
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CHARGE_BATTERY": {
+   "base": {
+    "Block": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ChargeBattery",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CHILD_OF_THE_STARS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ChildOfTheStars",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:ChildOfTheStars"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CHILL": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Chill",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CINDER": {
+   "base": {
+    "Damage": 18,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Cinder",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "DamageCmd.Attack",
+    "RandomExhaustAttack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CLASH": {
+   "base": {
+    "Damage": 14,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Clash",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:IsPlayable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CLAW": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Claw",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CLEANSE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Cleanse",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardSelectCmd.FromCombatPile",
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CLOAK_AND_DAGGER": {
+   "base": {
+    "Block": 6,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CloakAndDagger",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreateShiv",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CLOAK_OF_STARS": {
+   "base": {
+    "Block": 7,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "CloakOfStars",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CLUMSY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Clumsy",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.COLD_SNAP": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ColdSnap",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Channel"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.COLLISION_COURSE": {
+   "base": {
+    "Damage": 10,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "CollisionCourse",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.COLOSSUS": {
+   "base": {
+    "Block": 4,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Colossus",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Colossus"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.COMET": {
+   "base": {
+    "Damage": 33,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Comet",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.COMPACT": {
+   "base": {
+    "Block": 6,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Compact",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Transform",
+    "CardCmd.Upgrade",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.COMPILE_DRIVER": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "CompileDriver",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CONCOCT": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Concoct",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Concoct"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CONFLAGRATION": {
+   "base": {
+    "Damage": 2,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Conflagration",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CONQUEROR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Conqueror",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "ForgeCmd.Forge",
+    "Power:Conqueror"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CONSTELLATION": {
+   "base": {
+    "Block": 9,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Constellation",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.GainBlock",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CONSUMING_SHADOW": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "ConsumingShadow",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "OrbCmd.Channel",
+    "Power:ConsumingShadow"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CONVERGENCE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Convergence",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:EnergyNextTurn",
+    "Power:RetainHand",
+    "Power:StarNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.COOLANT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Coolant",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Coolant"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.COOLHEADED": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Coolheaded",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.COORDINATE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Coordinate",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Coordinate"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CORROSIVE_WAVE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CorrosiveWave",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:CorrosiveWave"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.CORRUPTION": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Corruption",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "Power:Corruption"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.COSMIC_INDIFFERENCE": {
+   "base": {
+    "Block": 6,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CosmicIndifference",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.COUNTDOWN": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Countdown",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Countdown"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CRASH_LANDING": {
+   "base": {
+    "Damage": 21,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CrashLanding",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CREATIVE_AI": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "CreativeAi",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:CreativeAi"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CRESCENT_SPEAR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "CrescentSpear",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CRIMSON_MANTLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CrimsonMantle",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:CrimsonMantle"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CRUELTY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Cruelty",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Cruelty"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.CRUSH_UNDER": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "CrushUnder",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:CrushUnder"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.CURSE_OF_THE_BELL": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "CurseOfTheBell",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.DAGGER_SPRAY": {
+   "base": {
+    "Damage": 4,
+    "Repeat": 2,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DaggerSpray",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DAGGER_THROW": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DaggerThrow",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHandForDiscard",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DANSE_MACABRE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DanseMacabre",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:DanseMacabre"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.DARKNESS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Darkness",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.Channel",
+    "OrbCmd.Passive"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DARK_EMBRACE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "DarkEmbrace",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:DarkEmbrace"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.DARK_SHACKLES": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "DarkShackles",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:DarkShackles"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DASH": {
+   "base": {
+    "Block": 10,
+    "Damage": 10,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "Dash",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DAZED": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Dazed",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.DEADLY_POISON": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DeadlyPoison",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:Poison"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEATHBRINGER": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Deathbringer",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Doom",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEATHS_DOOR": {
+   "base": {
+    "Block": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DeathsDoor",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEATH_MARCH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DeathMarch",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DEBILITATE": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Debilitate",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Debilitate"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DEBRIS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Debris",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.DEBT": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Debt",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand",
+    "PlayerCmd.LoseGold"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.DECAY": {
+   "base": {
+    "Damage": 2,
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Decay",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.DECISIONS_DECISIONS": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "DecisionsDecisions",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.AutoPlay",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": true
+  },
+  "CARD.DEFEND_DEFECT": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DefendDefect",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEFEND_IRONCLAD": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DefendIronclad",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEFEND_NECROBINDER": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DefendNecrobinder",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEFEND_REGENT": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DefendRegent",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEFEND_SILENT": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "DefendSilent",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEFILE": {
+   "base": {
+    "Damage": 13,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Defile",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DEFLECT": {
+   "base": {
+    "Block": 4,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Deflect",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEFRAGMENT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Defragment",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Focus"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.DEFY": {
+   "base": {
+    "Block": 6,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Defy",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DELAY": {
+   "base": {
+    "Block": 11,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Delay",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEMESNE": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Demesne",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Demesne"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.DEMONIC_SHIELD": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "DemonicShield",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DEMON_FORM": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "DemonForm",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:DemonForm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.DEVASTATE": {
+   "base": {
+    "Damage": 35,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Devastate",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DEVOUR_LIFE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DevourLife",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:DevourLife"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.DIRGE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Dirge",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "Hook:HasEnergyCostX",
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DISCOVERY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Discovery",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DISINTEGRATION": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Disintegration",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "Power:Disintegration"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.DISMANTLE": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Dismantle",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DISTRACTION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Distraction",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DODGE_AND_ROLL": {
+   "base": {
+    "Block": 4,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DodgeAndRoll",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:BlockNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DOMINATE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Dominate",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Strength",
+    "Power:Vulnerable"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DOUBLE_ENERGY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "DoubleEnergy",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DOUBT": {
+   "base": {
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Doubt",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand",
+    "Power:Weak"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.DOWSING": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Dowsing",
+   "pools": [
+    "Quest"
+   ],
+   "rarity": "Quest",
+   "tokens": [
+    "CardCmd.TransformTo",
+    "PlayerCmd.CompleteQuest"
+   ],
+   "type": "Quest",
+   "unplayable": true
+  },
+  "CARD.DRAIN_POWER": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DrainPower",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DRAMATIC_ENTRANCE": {
+   "base": {
+    "Damage": 11,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "DramaticEntrance",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.DREDGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Dredge",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DRUM_OF_BATTLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DrumOfBattle",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "Hook:AfterCardExhausted",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DUALCAST": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Dualcast",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "OrbCmd.EvokeNext"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DUAL_WIELD": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DualWield",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.DYING_STAR": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "DyingStar",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:DyingStar"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ECHOING_SLASH": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "EchoingSlash",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.Damage"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ECHO_FORM": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "EchoForm",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:EchoForm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.EIDOLON": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Eidolon",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.AutoPlay"
+   ],
+   "type": "Skill",
+   "unplayable": true
+  },
+  "CARD.END_OF_DAYS": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "EndOfDays",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Doom"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ENERGY_SURGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "EnergySurge",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ENFEEBLING_TOUCH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "EnfeeblingTouch",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:EnfeeblingTouch"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ENLIGHTENMENT": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Enlightenment",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CostChange"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ENTHRALLED": {
+   "base": {
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Enthralled",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "Hook:ShouldPlay"
+   ],
+   "type": "Curse",
+   "unplayable": false
+  },
+  "CARD.ENTRENCH": {
+   "base": {
+    "cost": 2
+   },
+   "category": "game",
+   "class": "Entrench",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ENTROPY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Entropy",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Entropy"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ENVENOM": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Envenom",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Envenom"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.EQUILIBRIUM": {
+   "base": {
+    "Block": 13,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Equilibrium",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:RetainHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ERADICATE": {
+   "base": {
+    "Damage": 11,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Eradicate",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:HasEnergyCostX"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ESCAPE_PLAN": {
+   "base": {
+    "Block": 3,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "EscapePlan",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ETERNAL_ARMOR": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "EternalArmor",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Plating"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.EVIL_EYE": {
+   "base": {
+    "Block": 8,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "EvilEye",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.EXPECT_A_FIGHT": {
+   "base": {
+    "cost": 3
+   },
+   "category": "game",
+   "class": "ExpectAFight",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.EXPERTISE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Expertise",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.ApplySingleTurnRetain",
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.EXPOSE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Expose",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.LoseBlock",
+    "Power:Vulnerable",
+    "PowerCmd.Remove"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.EXTERMINATE": {
+   "base": {
+    "Damage": 3,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Exterminate",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FADE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Fade",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Fade"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FALLING_STAR": {
+   "base": {
+    "Damage": 8,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "FallingStar",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FAN_OF_KNIVES": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "FanOfKnives",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreateShiv",
+    "Power:FanOfKnives"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FASTEN": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Fasten",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Fasten"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FEAR": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Fear",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FEED": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Feed",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainMaxHp",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FEEDING_FRENZY": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "FeedingFrenzy",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "Power:FeedingFrenzy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FEEL_NO_PAIN": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "FeelNoPain",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:FeelNoPain"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FERAL": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Feral",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Feral"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FETCH": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Fetch",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FIEND_FIRE": {
+   "base": {
+    "Damage": 7,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "FiendFire",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FIGHT_ME": {
+   "base": {
+    "Damage": 5,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "FightMe",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Strength"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FIGHT_THROUGH": {
+   "base": {
+    "Block": 13,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "FightThrough",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FINESSE": {
+   "base": {
+    "Block": 4,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Finesse",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FINISHER": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Finisher",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FISTICUFFS": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Fisticuffs",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FLAK_CANNON": {
+   "base": {
+    "Damage": 8,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "FlakCannon",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "DamageCmd.Attack",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FLAME_BARRIER": {
+   "base": {
+    "Block": 12,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "FlameBarrier",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:FlameBarrier"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FLANKING": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Flanking",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Flanking"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FLASH_OF_STEEL": {
+   "base": {
+    "Damage": 5,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "FlashOfSteel",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FLATTEN": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Flatten",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CostChange",
+    "DamageCmd.Attack",
+    "Hook:AfterAttack",
+    "Hook:AfterCardEnteredCombat"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FLECHETTES": {
+   "base": {
+    "Damage": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Flechettes",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FLICK_FLACK": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "FlickFlack",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FOCUSED_STRIKE": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "FocusedStrike",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:FocusedStrike"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FOLLY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Folly",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.FOOTWORK": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Footwork",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Dexterity"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FORBIDDEN_GRIMOIRE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "ForbiddenGrimoire",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "Power:ForbiddenGrimoire"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FOREGONE_CONCLUSION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ForegoneConclusion",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:ForegoneConclusion"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FORGOTTEN_RITUAL": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "ForgottenRitual",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FRANTIC_ESCAPE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "FranticEscape",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "PowerCmd.ModifyAmount"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.FRIENDSHIP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Friendship",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Friendship",
+    "Power:Strength"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FTL": {
+   "base": {
+    "Damage": 5,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Ftl",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.FUEL": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Fuel",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.FURNACE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Furnace",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Furnace"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.FUSION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Fusion",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GAMMA_BLAST": {
+   "base": {
+    "Damage": 13,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "GammaBlast",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GANG_UP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "GangUp",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GATHER_LIGHT": {
+   "base": {
+    "Block": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "GatherLight",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GENESIS": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Genesis",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Genesis"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.GENETIC_ALGORITHM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "GeneticAlgorithm",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GIANT_ROCK": {
+   "base": {
+    "Damage": 20,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "GiantRock",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GLACIER": {
+   "base": {
+    "Block": 6,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Glacier",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GLASSWORK": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Glasswork",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GLIMMER": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Glimmer",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GLIMPSE_BEYOND": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "GlimpseBeyond",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GLITTERSTREAM": {
+   "base": {
+    "Block": 11,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Glitterstream",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:BlockNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GLOW": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Glow",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "PlayerCmd.GainStars",
+    "Power:DrawCardsNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GOLD_AXE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "GoldAxe",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GO_FOR_THE_EYES": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "GoForTheEyes",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GRAND_FINALE": {
+   "base": {
+    "Damage": 60,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "GrandFinale",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:IsPlayable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GRAVEBLAST": {
+   "base": {
+    "Damage": 4,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Graveblast",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GRAVE_WARDEN": {
+   "base": {
+    "Block": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "GraveWarden",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GREED": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Greed",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.GUARDS": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Guards",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Transform",
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.GUIDING_STAR": {
+   "base": {
+    "Damage": 12,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "GuidingStar",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:DrawCardsNextTurn"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.GUILTY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Guilty",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "CardPileCmd.RemoveFromDeck"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.GUNK_UP": {
+   "base": {
+    "Damage": 4,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "GunkUp",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HAILSTORM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Hailstorm",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Hailstorm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.HAMMER_TIME": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "HammerTime",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:HammerTime"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.HAND_OF_GREED": {
+   "base": {
+    "Damage": 20,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "HandOfGreed",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "PlayerCmd.GainGold"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HAND_TRICK": {
+   "base": {
+    "Block": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "HandTrick",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.ApplySingleTurnSly",
+    "CardSelectCmd.FromHand",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HANG": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Hang",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Hang"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HAUNT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Haunt",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Haunt"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.HAVOC": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Havoc",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AutoPlayFromDrawPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HAZE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Haze",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Poison",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HEADBUTT": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Headbutt",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HEAVENLY_DRILL": {
+   "base": {
+    "Damage": 8,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "HeavenlyDrill",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:HasEnergyCostX"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HEGEMONY": {
+   "base": {
+    "Damage": 15,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Hegemony",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HEIRLOOM_HAMMER": {
+   "base": {
+    "Damage": 20,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "HeirloomHammer",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromHand",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HELIX_DRILL": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "HelixDrill",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HELLO_WORLD": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "HelloWorld",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "Power:HelloWorld"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.HELLRAISER": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Hellraiser",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Hellraiser"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.HEMOKINESIS": {
+   "base": {
+    "Damage": 15,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Hemokinesis",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HIBERNATE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Hibernate",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.Channel",
+    "Power:Hibernate"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HIDDEN_CACHE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "HiddenCache",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "PlayerCmd.GainStars",
+    "Power:StarNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HIDDEN_DAGGERS": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "HiddenDaggers",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardCmd.Upgrade",
+    "CardSelectCmd.FromHandForDiscard",
+    "CreateShiv"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HIDDEN_GEM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "HiddenGem",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [],
+   "type": "Skill",
+   "unplayable": true
+  },
+  "CARD.HIGH_FIVE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "HighFive",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:IsPlayable",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HOLOGRAM": {
+   "base": {
+    "Block": 3,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Hologram",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HOTFIX": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Hotfix",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:Hotfix"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HOWL_FROM_BEYOND": {
+   "base": {
+    "Damage": 18,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "HowlFromBeyond",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.AutoPlay",
+    "DamageCmd.Attack",
+    "Hook:AfterAutoPostPlayPhaseEntered"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.HUDDLE_UP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "HuddleUp",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.DrawWithoutBlockingOnOtherPlayers"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.HYPERBEAM": {
+   "base": {
+    "Damage": 24,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Hyperbeam",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:HyperbeamFocusDown"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.I_AM_INVINCIBLE": {
+   "base": {
+    "Block": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "IAmInvincible",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AutoPlayFromDrawPile",
+    "CreatureCmd.GainBlock",
+    "Hook:AfterAutoPostPlayPhaseEntered"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ICE_LANCE": {
+   "base": {
+    "Damage": 19,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "IceLance",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Channel"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.IGNITION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Ignition",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.IMITATION_LEARNING": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ImitationLearning",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:ImitationLearning",
+    "PowerCmd.ModifyAmount"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.IMPATIENCE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Impatience",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.IMPERVIOUS": {
+   "base": {
+    "Block": 30,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "Impervious",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.INFECTION": {
+   "base": {
+    "Damage": 3,
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Infection",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.INFERNAL_BLADE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "InfernalBlade",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.INFERNO": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Inferno",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Inferno"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.INFINITE_BLADES": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "InfiniteBlades",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:InfiniteBlades"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.INFLAME": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Inflame",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Strength"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.INJURY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Injury",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.INTERCEPT": {
+   "base": {
+    "Block": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Intercept",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Covered"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.INVOKE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Invoke",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:EnergyNextTurn",
+    "Power:SummonNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.IRON_WAVE": {
+   "base": {
+    "Block": 5,
+    "Damage": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "IronWave",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ITERATION": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Iteration",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Iteration"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.JACKPOT": {
+   "base": {
+    "Damage": 25,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Jackpot",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.JACK_OF_ALL_TRADES": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "JackOfAllTrades",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.JUGGERNAUT": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Juggernaut",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Juggernaut"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.JUGGLING": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Juggling",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Juggling"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.KINGLY_KICK": {
+   "base": {
+    "Damage": 27,
+    "cost": 4
+   },
+   "category": "approx",
+   "class": "KinglyKick",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:AfterCardDrawn",
+    "OnDrawEffect"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.KINGLY_PUNCH": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "KinglyPunch",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:AfterCardDrawn",
+    "OnDrawEffect"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.KNIFE_TRAP": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "KnifeTrap",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.AutoPlay",
+    "CardCmd.Upgrade"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.KNOCKDOWN": {
+   "base": {
+    "Damage": 10,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Knockdown",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Knockdown"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.KNOCKOUT_BLOW": {
+   "base": {
+    "Damage": 30,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "KnockoutBlow",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.KNOW_THY_PLACE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "KnowThyPlace",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LANTERN_KEY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "LanternKey",
+   "pools": [
+    "Quest"
+   ],
+   "rarity": "Quest",
+   "tokens": [],
+   "type": "Quest",
+   "unplayable": true
+  },
+  "CARD.LARGESSE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Largesse",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LEADING_STRIKE": {
+   "base": {
+    "Damage": 3,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "LeadingStrike",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreateShiv",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.LEAP": {
+   "base": {
+    "Block": 9,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Leap",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LEGION_OF_BONE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "LegionOfBone",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LEG_SWEEP": {
+   "base": {
+    "Block": 11,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "LegSweep",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LETHALITY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Lethality",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Lethality"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.LIFT": {
+   "base": {
+    "Block": 11,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Lift",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LIGHTNING_ROD": {
+   "base": {
+    "Block": 4,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "LightningRod",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:LightningRod"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LOOP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Loop",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Loop"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.LUMINESCE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Luminesce",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.LUNAR_BLAST": {
+   "base": {
+    "Damage": 4,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "LunarBlast",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MACHINE_LEARNING": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "MachineLearning",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:MachineLearning"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.MAD_SCIENCE": {
+   "base": {
+    "Block": 8,
+    "Damage": 12,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "MadScience",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardPileCmd.Draw",
+    "CreatureCmd.GainBlock",
+    "DamageCmd.Attack",
+    "PlayerCmd.GainEnergy",
+    "Power:Curious",
+    "Power:Dexterity",
+    "Power:Improvement",
+    "Power:Strangle",
+    "Power:Strength",
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MAKE_IT_SO": {
+   "base": {
+    "Damage": 6,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "MakeItSo",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "AfterCardPlayedHook",
+    "CardPileCmd.Add",
+    "DamageCmd.Attack",
+    "Hook:AfterCardPlayedLate"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MALAISE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Malaise",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Hook:HasEnergyCostX",
+    "Power:Strength",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MANGLE": {
+   "base": {
+    "Damage": 20,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Mangle",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Mangle"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MANIFEST_AUTHORITY": {
+   "base": {
+    "Block": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ManifestAuthority",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MASTER_OF_STRATEGY": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "MasterOfStrategy",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MASTER_PLANNER": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "MasterPlanner",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:MasterPlanner"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.MAUL": {
+   "base": {
+    "Damage": 5,
+    "Repeat": 2,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Maul",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MAYHEM": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Mayhem",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Mayhem"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.MELANCHOLY": {
+   "base": {
+    "Block": 13,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Melancholy",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Hook:AfterDeath"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MEMENTO_MORI": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "MementoMori",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.METAMORPHOSIS": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Metamorphosis",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.METEOR_SHOWER": {
+   "base": {
+    "Damage": 14,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "MeteorShower",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.METEOR_STRIKE": {
+   "base": {
+    "Damage": 24,
+    "cost": 5
+   },
+   "category": "approx",
+   "class": "MeteorStrike",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Channel"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MIDNIGHT": {
+   "base": {
+    "Damage": 60,
+    "cost": 12
+   },
+   "category": "approx",
+   "class": "Midnight",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:AfterCardEnteredCombat",
+    "Hook:AfterCardExhausted"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MIMIC": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Mimic",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MIND_BLAST": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "MindBlast",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MIND_ROT": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "MindRot",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "Power:MindRot"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.MINION_DIVE_BOMB": {
+   "base": {
+    "Damage": 13,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "MinionDiveBomb",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MINION_SACRIFICE": {
+   "base": {
+    "Block": 7,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "MinionSacrifice",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MINION_STRIKE": {
+   "base": {
+    "Damage": 6,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "MinionStrike",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MIRAGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Mirage",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MISERY": {
+   "base": {
+    "Damage": 7,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Misery",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "PowerCmd.ModifyAmount"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MODDED": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Modded",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "OrbCmd.AddSlots"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MOLTEN_FIST": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "MoltenFist",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MOMENTUM_STRIKE": {
+   "base": {
+    "Damage": 11,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "MomentumStrike",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CostChange",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.MONARCHS_GAZE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "MonarchsGaze",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:MonarchsGaze"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.MONOLOGUE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Monologue",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Monologue"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MULTI_CAST": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "MultiCast",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Hook:HasEnergyCostX",
+    "OrbCmd.EvokeNext"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.MURDER": {
+   "base": {
+    "cost": 3
+   },
+   "category": "game",
+   "class": "Murder",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.NECRO_MASTERY": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "NecroMastery",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "OstyCmd.Summon",
+    "Power:NecroMastery"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.NEGATIVE_PULSE": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "NegativePulse",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Doom"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.NEOWS_FURY": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "NeowsFury",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.NEUROSURGE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Neurosurge",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "PlayerCmd.GainEnergy",
+    "Power:Neurosurge"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.NEUTRALIZE": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Neutralize",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.NEUTRON_AEGIS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "NeutronAegis",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Plating"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.NIGHTMARE": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Nightmare",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardSelectCmd.FromHand",
+    "Power:Nightmare"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.NORMALITY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Normality",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "Hook:ShouldPlay"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.NOSTALGIA": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Nostalgia",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Nostalgia"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.NOT_YET": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "NotYet",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.Heal"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.NOXIOUS_FUMES": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "NoxiousFumes",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:NoxiousFumes"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.NO_ESCAPE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "NoEscape",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Doom"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.NULL": {
+   "base": {
+    "Damage": 10,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Null",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Channel",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.OBLIVION": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Oblivion",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Oblivion"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.OFFERING": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Offering",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.Damage",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.OMNISLICE": {
+   "base": {
+    "Damage": 8,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Omnislice",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.Damage"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ONE_FOR_ALL": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "OneForAll",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:OneForAll"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ONE_TWO_PUNCH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "OneTwoPunch",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:OneTwoPunch"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ORBIT": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Orbit",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Orbit"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.OUTBREAK": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Outbreak",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Poison"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.OUTMANEUVER": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Outmaneuver",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.OUTRAGE": {
+   "base": {
+    "Damage": 9,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Outrage",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.OVERCLOCK": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Overclock",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PACTS_END": {
+   "base": {
+    "Damage": 18,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "PactsEnd",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PAGESTORM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Pagestorm",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Pagestorm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PALE_BLUE_DOT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PaleBlueDot",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:PaleBlueDot"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PANACHE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Panache",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Panache"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PANIC_BUTTON": {
+   "base": {
+    "Block": 30,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "PanicButton",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:NoBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PARRY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Parry",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Parry"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PARSE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Parse",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PARTICLE_WALL": {
+   "base": {
+    "Block": 9,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "ParticleWall",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Hook:GetResultLocationForCardPlay"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PATTER": {
+   "base": {
+    "Block": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Patter",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Vigor"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PECK": {
+   "base": {
+    "Damage": 2,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Peck",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PERFECTED_STRIKE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "game",
+   "class": "PerfectedStrike",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PHANTOM_BLADES": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PhantomBlades",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:PhantomBlades"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PHOTON_CUT": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PhotonCut",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHand",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PIERCING_WAIL": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PiercingWail",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:PiercingWail"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PILLAGE": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Pillage",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PILLAR_OF_CREATION": {
+   "base": {
+    "Block": 2,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PillarOfCreation",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:PillarOfCreation"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PINPOINT": {
+   "base": {
+    "Damage": 15,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Pinpoint",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "AfterCardPlayedHook",
+    "CostChange",
+    "DamageCmd.Attack",
+    "Hook:AfterCardEnteredCombat",
+    "Hook:AfterCardPlayed"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PLOT": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Plot",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:DrawCardsNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.POISONED_STAB": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PoisonedStab",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Poison"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.POKE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Poke",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.POMMEL_STRIKE": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "PommelStrike",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.POOR_SLEEP": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "PoorSleep",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.POUNCE": {
+   "base": {
+    "Damage": 14,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Pounce",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:FreeSkill"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PRECISE_CUT": {
+   "base": {
+    "cost": 0
+   },
+   "category": "game",
+   "class": "PreciseCut",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PREDATOR": {
+   "base": {
+    "Damage": 15,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Predator",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:DrawCardsNextTurn"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PREPARED": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Prepared",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHandForDiscard"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PREP_TIME": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "PrepTime",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:PrepTime"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PRIMAL_FORCE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "PrimalForce",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Transform",
+    "CardCmd.Upgrade"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PRODUCTION": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Production",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PROLONG": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Prolong",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:BlockNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PROPHESIZE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Prophesize",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PROTECTOR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Protector",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PROWESS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Prowess",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Dexterity",
+    "Power:Strength"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.PULL_AGGRO": {
+   "base": {
+    "Block": 7,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "PullAggro",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PULL_FROM_BELOW": {
+   "base": {
+    "Damage": 5,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "PullFromBelow",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.PURITY": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Purity",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PUTREFY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Putrefy",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.PYRE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Pyre",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Pyre"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.QUADCAST": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Quadcast",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "OrbCmd.EvokeNext"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.QUASAR": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Quasar",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RADIATE": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Radiate",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.RAGE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Rage",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Rage"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RAINBOW": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Rainbow",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RALLY": {
+   "base": {
+    "Block": 12,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "Rally",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RAMPAGE": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Rampage",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.RATTLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Rattle",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.REANIMATE": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Reanimate",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.REAP": {
+   "base": {
+    "Damage": 27,
+    "cost": 3
+   },
+   "category": "game",
+   "class": "Reap",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.REAPER_FORM": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "ReaperForm",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:ReaperForm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.REAVE": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Reave",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.REBOOT": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Reboot",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardPileCmd.Draw",
+    "CardPileCmd.Shuffle"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.REBOUND": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Rebound",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Rebound"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.REFINE_BLADE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "RefineBlade",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "ForgeCmd.Forge",
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.REFLECT": {
+   "base": {
+    "Block": 15,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Reflect",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Reflect"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.REFLEX": {
+   "base": {
+    "cost": 3
+   },
+   "category": "modeled",
+   "class": "Reflex",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.REFRACT": {
+   "base": {
+    "Damage": 10,
+    "Repeat": 2,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Refract",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Channel"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.REGRET": {
+   "base": {
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Regret",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:BeforeSideTurnEnd",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.RELAX": {
+   "base": {
+    "Block": 16,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Relax",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:DrawCardsNextTurn",
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.REND": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Rend",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.RESONANCE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Resonance",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Strength"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RESTLESSNESS": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Restlessness",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RICOCHET": {
+   "base": {
+    "Damage": 3,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Ricochet",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.RIGHT_HAND_HAND": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "RightHandHand",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "AfterCardPlayedHook",
+    "CardPileCmd.Add",
+    "DamageCmd.Attack",
+    "Hook:AfterCardPlayedLate"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.RIP_AND_TEAR": {
+   "base": {
+    "Damage": 7,
+    "Repeat": 2,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "RipAndTear",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ROCKET_PUNCH": {
+   "base": {
+    "Damage": 13,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "RocketPunch",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack",
+    "Hook:AfterCardGeneratedForCombat"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ROLLING_BOULDER": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "RollingBoulder",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:RollingBoulder"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ROYALTIES": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Royalties",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Royalties"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ROYAL_GAMBLE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "RoyalGamble",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.RUPTURE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Rupture",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Rupture"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SACRIFICE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Sacrifice",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "CreatureCmd.Kill"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SALVO": {
+   "base": {
+    "Damage": 12,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Salvo",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:RetainHand"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SCAVENGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Scavenge",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardSelectCmd.FromHand",
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SCOURGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Scourge",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "Power:Doom"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SCRAPE": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Scrape",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SCRAWL": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Scrawl",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SCULPTING_STRIKE": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SculptingStrike",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.ApplyKeyword",
+    "CardSelectCmd.FromHand",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SEANCE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Seance",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.TransformTo",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SECOND_WIND": {
+   "base": {
+    "Block": 5,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "SecondWind",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SECRET_TECHNIQUE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "SecretTechnique",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SECRET_WEAPON": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "SecretWeapon",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SEEKER_STRIKE": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SeekerStrike",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SEEKING_EDGE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SeekingEdge",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "ForgeCmd.Forge",
+    "Power:SeekingEdge"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SENTRY_MODE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "SentryMode",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:SentryMode"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SERPENT_FORM": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "SerpentForm",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:SerpentForm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SETUP_STRIKE": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SetupStrike",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:SetupStrike"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SEVEN_STARS": {
+   "base": {
+    "Damage": 7,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "SevenStars",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SEVERANCE": {
+   "base": {
+    "Damage": 13,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Severance",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SHADOWMELD": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Shadowmeld",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Shadowmeld"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SHADOW_SHIELD": {
+   "base": {
+    "Block": 11,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "ShadowShield",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SHADOW_STEP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ShadowStep",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Discard",
+    "Power:ShadowStep"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SHAME": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Shame",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand",
+    "Power:Frail"
+   ],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.SHARED_FATE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "SharedFate",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Strength"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SHATTER": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Shatter",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.EvokeNext"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SHINING_STRIKE": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ShiningStrike",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:GetResultLocationForCardPlay",
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SHIV": {
+   "base": {
+    "Damage": 4,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Shiv",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SHOCKWAVE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Shockwave",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SHROUD": {
+   "base": {
+    "Block": 3,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Shroud",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Shroud"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SHRUG_IT_OFF": {
+   "base": {
+    "Block": 8,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "ShrugItOff",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SIC_EM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SicEm",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:SicEm"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SIDESTEP": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Sidestep",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:EnergyNextTurn"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SIGNAL_BOOST": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SignalBoost",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:SignalBoost"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SKEWER": {
+   "base": {
+    "Damage": 8,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Skewer",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:HasEnergyCostX"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SKIM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Skim",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SLEIGHT_OF_FLESH": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "SleightOfFlesh",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:SleightOfFlesh"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SLICE": {
+   "base": {
+    "Damage": 6,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Slice",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SLIMED": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Slimed",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "CardPileCmd.Draw"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.SLOTH": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Sloth",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "Power:Sloth"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.SMOKESTACK": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Smokestack",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Smokestack"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SNAKEBITE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Snakebite",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:Poison"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SNAP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Snap",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.ApplyKeyword",
+    "CardSelectCmd.FromHand",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SNEAKY": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Sneaky",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Sneaky"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SOLAR_STRIKE": {
+   "base": {
+    "Damage": 9,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SolarStrike",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SOOT": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Soot",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.SOUL": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Soul",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardsToCombat",
+    "CardPileCmd.Draw"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SOULBOUND": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Soulbound",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Soulbound"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SOUL_STORM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "SoulStorm",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SOVEREIGN_BLADE": {
+   "base": {
+    "Damage": 10,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "SovereignBlade",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "DamageCmd.Attack",
+    "Hook:AfterCardChangedPiles"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SOW": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Sow",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SPECTRUM_SHIFT": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "SpectrumShift",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:SpectrumShift"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SPEEDSTER": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Speedster",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Speedster"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SPINNER": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Spinner",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "OrbCmd.Channel",
+    "Power:Spinner"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SPIRIT_OF_ASH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SpiritOfAsh",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:SpiritOfAsh"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SPITE": {
+   "base": {
+    "Damage": 5,
+    "cost": 0
+   },
+   "category": "game",
+   "class": "Spite",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SPLASH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Splash",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CardSelectCmd.FromChooseACardScreen"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SPOILS_MAP": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "SpoilsMap",
+   "pools": [
+    "Quest"
+   ],
+   "rarity": "Quest",
+   "tokens": [
+    "CardPileCmd.RemoveFromDeck",
+    "PlayerCmd.CompleteQuest",
+    "PlayerCmd.GainGold"
+   ],
+   "type": "Quest",
+   "unplayable": true
+  },
+  "CARD.SPOILS_OF_BATTLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SpoilsOfBattle",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "ForgeCmd.Forge"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SPORE_MIND": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "SporeMind",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": false
+  },
+  "CARD.SPUR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Spur",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.Heal",
+    "OstyCmd.Summon"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SQUASH": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Squash",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SQUEEZE": {
+   "base": {
+    "cost": 3
+   },
+   "category": "game",
+   "class": "Squeeze",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STACK": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Stack",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.STAMPEDE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Stampede",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Stampede"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.STARDUST": {
+   "base": {
+    "Damage": 5,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Stardust",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STOKE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Stoke",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardCmd.Upgrade",
+    "CardPileCmd.AddGeneratedCardsToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.STOMP": {
+   "base": {
+    "Damage": 12,
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Stomp",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CostChange",
+    "DamageCmd.Attack",
+    "Hook:AfterCardEnteredCombat",
+    "Hook:BeforeCardPlayed"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STONE_ARMOR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "StoneArmor",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Plating"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.STORM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Storm",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Storm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.STORM_OF_STEEL": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "StormOfSteel",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardCmd.Upgrade",
+    "CreateShiv"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.STRANGLE": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Strangle",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Strangle"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STRATAGEM": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Stratagem",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Stratagem"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.STRIKE_DEFECT": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "StrikeDefect",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STRIKE_IRONCLAD": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "StrikeIronclad",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STRIKE_NECROBINDER": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "StrikeNecrobinder",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STRIKE_REGENT": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "StrikeRegent",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.STRIKE_SILENT": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "StrikeSilent",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SUBROUTINE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Subroutine",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Subroutine"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SUCKER_PUNCH": {
+   "base": {
+    "Damage": 8,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "SuckerPunch",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SUMMON_FORTH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SummonForth",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Add",
+    "ForgeCmd.Forge"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SUNDER": {
+   "base": {
+    "Damage": 26,
+    "cost": 3
+   },
+   "category": "modeled",
+   "class": "Sunder",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SUPERCRITICAL": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Supercritical",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SUPERMASSIVE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Supermassive",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SUPPRESS": {
+   "base": {
+    "Damage": 11,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Suppress",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SURVIVOR": {
+   "base": {
+    "Block": 8,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Survivor",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "CardCmd.Discard",
+    "CardSelectCmd.FromHandForDiscard",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SWEEPING_BEAM": {
+   "base": {
+    "Damage": 6,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "SweepingBeam",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.Draw",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SWEEPING_GAZE": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "SweepingGaze",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Token",
+   "tokens": [
+    "DamageCmd.Attack",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SWORD_BOOMERANG": {
+   "base": {
+    "Damage": 3,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "SwordBoomerang",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.SWORD_SAGE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "SwordSage",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:SwordSage"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.SYNCHRONIZE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Synchronize",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Synchronize"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.SYNTHESIS": {
+   "base": {
+    "Damage": 14,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Synthesis",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:FreePower"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.TACTICIAN": {
+   "base": {
+    "cost": 3
+   },
+   "category": "modeled",
+   "class": "Tactician",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TAG_TEAM": {
+   "base": {
+    "Damage": 11,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "TagTeam",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:TagTeam"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.TANK": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Tank",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Tank"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.TAUNT": {
+   "base": {
+    "Block": 6,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Taunt",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:Vulnerable"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TEAR_ASUNDER": {
+   "base": {
+    "Damage": 5,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "TearAsunder",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.TEMPEST": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Tempest",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Hook:HasEnergyCostX",
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TERRAFORMING": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Terraforming",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Vigor"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TESLA_COIL": {
+   "base": {
+    "Damage": 3,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "TeslaCoil",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "OrbCmd.Passive"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.THE_BALL": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "TheBall",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:GetResultLocationForCardPlay"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.THE_BOMB": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "TheBomb",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:TheBomb"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.THE_GAMBIT": {
+   "base": {
+    "Block": 50,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "TheGambit",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:TheGambit"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.THE_HUNT": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "TheHunt",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:TheHunt"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.THE_SCYTHE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "game",
+   "class": "TheScythe",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.THE_SEALED_THRONE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "TheSealedThrone",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "Power:TheSealedThrone"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.THE_SMITH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "TheSmith",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "ForgeCmd.Forge"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.THINKING_AHEAD": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "ThinkingAhead",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardPileCmd.Draw",
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.THRASH": {
+   "base": {
+    "Damage": 4,
+    "Repeat": 2,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Thrash",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "DamageCmd.Attack",
+    "RandomExhaustAttack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.THRUMMING_HATCHET": {
+   "base": {
+    "Damage": 11,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ThrummingHatchet",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.Add",
+    "DamageCmd.Attack",
+    "Hook:BeforeHandDraw"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.THUNDER": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Thunder",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Thunder"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.THUNDERCLAP": {
+   "base": {
+    "Damage": 4,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Thunderclap",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.TIMES_UP": {
+   "base": {
+    "cost": 2
+   },
+   "category": "game",
+   "class": "TimesUp",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.TOOLS_OF_THE_TRADE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "ToolsOfTheTrade",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:ToolsOfTheTrade"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.TORIC_TOUGHNESS": {
+   "base": {
+    "Block": 5,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "ToricToughness",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Event",
+   "tokens": [
+    "CreatureCmd.GainBlock",
+    "Power:ToricToughness"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TOXIC": {
+   "base": {
+    "Damage": 5,
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Toxic",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.TRACKING": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Tracking",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Tracking"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.TRANSFIGURE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Transfigure",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardSelectCmd.FromHand"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TRASH_TO_TREASURE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "TrashToTreasure",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:TrashToTreasure"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.TREMBLE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "modeled",
+   "class": "Tremble",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "Power:Vulnerable"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TRUE_GRIT": {
+   "base": {
+    "Block": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "TrueGrit",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.Exhaust",
+    "CardSelectCmd.FromHand",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TURBO": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Turbo",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TUTOR": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Tutor",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.TWIN_STRIKE": {
+   "base": {
+    "Damage": 5,
+    "Repeat": 2,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "TwinStrike",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.TYRANNY": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Tyranny",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Tyranny"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.ULTIMATE_DEFEND": {
+   "base": {
+    "Block": 11,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "UltimateDefend",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.ULTIMATE_STRIKE": {
+   "base": {
+    "Damage": 14,
+    "cost": 1
+   },
+   "category": "game",
+   "class": "UltimateStrike",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.UNDEATH": {
+   "base": {
+    "Block": 7,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Undeath",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat",
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.UNDERWORLD": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Underworld",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Underworld"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.UNLEASH": {
+   "base": {
+    "cost": 1
+   },
+   "category": "game",
+   "class": "Unleash",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.UNMOVABLE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Unmovable",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:Unmovable"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.UNRELENTING": {
+   "base": {
+    "Damage": 14,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Unrelenting",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:FreeAttack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.UNTOUCHABLE": {
+   "base": {
+    "Block": 6,
+    "cost": 2
+   },
+   "category": "game",
+   "class": "Untouchable",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CreatureCmd.GainBlock"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.UPPERCUT": {
+   "base": {
+    "Damage": 13,
+    "cost": 2
+   },
+   "category": "modeled",
+   "class": "Uppercut",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Vulnerable",
+    "Power:Weak"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.UPROAR": {
+   "base": {
+    "Damage": 6,
+    "Repeat": 2,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Uproar",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "CardCmd.AutoPlay",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": true
+  },
+  "CARD.UP_MY_SLEEVE": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "UpMySleeve",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CreateShiv"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.VEILPIERCER": {
+   "base": {
+    "Damage": 10,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Veilpiercer",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Power:Veilpiercer"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.VENERATE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Venerate",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "PlayerCmd.GainStars"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.VICIOUS": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Vicious",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "Power:Vicious"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.VOID": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "Void",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "Hook:AfterCardDrawn",
+    "OnDrawEffect",
+    "PlayerCmd.LoseEnergy"
+   ],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.VOID_FORM": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "VoidForm",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "PlayerCmd.EndTurn",
+    "Power:VoidForm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.VOLLEY": {
+   "base": {
+    "Damage": 10,
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Volley",
+   "pools": [
+    "Colorless"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:HasEnergyCostX",
+    "RandomTarget"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.VOLTAIC": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "Voltaic",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.WASTE_AWAY": {
+   "base": {
+    "cost": -1
+   },
+   "category": "approx",
+   "class": "WasteAway",
+   "pools": [
+    "Token"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "Power:WasteAway"
+   ],
+   "type": "Status",
+   "unplayable": false
+  },
+  "CARD.WELL_LAID_PLANS": {
+   "base": {
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "WellLaidPlans",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Rare",
+   "tokens": [
+    "Power:WellLaidPlans"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.WHIRLWIND": {
+   "base": {
+    "Damage": 5,
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Whirlwind",
+   "pools": [
+    "Ironclad"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "DamageCmd.Attack",
+    "Hook:HasEnergyCostX"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.WHISTLE": {
+   "base": {
+    "Damage": 33,
+    "cost": 2
+   },
+   "category": "approx",
+   "class": "Whistle",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CreatureCmd.Stun",
+    "DamageCmd.Attack"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.WHITE_NOISE": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "WhiteNoise",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Uncommon",
+   "tokens": [
+    "CardPileCmd.AddGeneratedCardToCombat"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.WISH": {
+   "base": {
+    "cost": 0
+   },
+   "category": "approx",
+   "class": "Wish",
+   "pools": [
+    "Event"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "CardPileCmd.Add",
+    "CardSelectCmd.FromCombatPile"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.WISP": {
+   "base": {
+    "cost": 0
+   },
+   "category": "modeled",
+   "class": "Wisp",
+   "pools": [
+    "Necrobinder"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "PlayerCmd.GainEnergy"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  },
+  "CARD.WITHER": {
+   "base": {
+    "Damage": 3,
+    "cost": -1
+   },
+   "category": "modeled",
+   "class": "Wither",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [
+    "CreatureCmd.Damage",
+    "HasTurnEndInHandEffect",
+    "Hook:OnTurnEndInHand"
+   ],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.WOUND": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Wound",
+   "pools": [
+    "Status"
+   ],
+   "rarity": "Status",
+   "tokens": [],
+   "type": "Status",
+   "unplayable": true
+  },
+  "CARD.WRAITH_FORM": {
+   "base": {
+    "cost": 3
+   },
+   "category": "approx",
+   "class": "WraithForm",
+   "pools": [
+    "Silent"
+   ],
+   "rarity": "Ancient",
+   "tokens": [
+    "Power:Intangible",
+    "Power:WraithForm"
+   ],
+   "type": "Power",
+   "unplayable": false
+  },
+  "CARD.WRITHE": {
+   "base": {
+    "cost": -1
+   },
+   "category": "game",
+   "class": "Writhe",
+   "pools": [
+    "Curse"
+   ],
+   "rarity": "Curse",
+   "tokens": [],
+   "type": "Curse",
+   "unplayable": true
+  },
+  "CARD.WROUGHT_IN_WAR": {
+   "base": {
+    "Damage": 7,
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "WroughtInWar",
+   "pools": [
+    "Regent"
+   ],
+   "rarity": "Common",
+   "tokens": [
+    "DamageCmd.Attack",
+    "ForgeCmd.Forge"
+   ],
+   "type": "Attack",
+   "unplayable": false
+  },
+  "CARD.ZAP": {
+   "base": {
+    "cost": 1
+   },
+   "category": "approx",
+   "class": "Zap",
+   "pools": [
+    "Defect"
+   ],
+   "rarity": "Basic",
+   "tokens": [
+    "OrbCmd.Channel"
+   ],
+   "type": "Skill",
+   "unplayable": false
+  }
+ },
+ "source": "ilspycmd decompilation of sts2.dll (read-only)",
+ "summary": {
+  "Colorless": {
+   "approx": 41,
+   "game": 12,
+   "modeled": 12
+  },
+  "Curse": {
+   "approx": 3,
+   "game": 9,
+   "modeled": 6
+  },
+  "Defect": {
+   "approx": 73,
+   "game": 8,
+   "modeled": 10
+  },
+  "Event": {
+   "approx": 21,
+   "game": 6,
+   "modeled": 1
+  },
+  "Ironclad": {
+   "approx": 44,
+   "game": 18,
+   "modeled": 28
+  },
+  "Necrobinder": {
+   "approx": 66,
+   "game": 17,
+   "modeled": 8
+  },
+  "Quest": {
+   "approx": 2,
+   "game": 2
+  },
+  "Regent": {
+   "approx": 70,
+   "game": 11,
+   "modeled": 10
+  },
+  "Silent": {
+   "approx": 62,
+   "game": 15,
+   "modeled": 14
+  },
+  "Status": {
+   "approx": 2,
+   "game": 4,
+   "modeled": 6
+  },
+  "Token": {
+   "approx": 8,
+   "game": 3,
+   "modeled": 3
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+  "schema": "sts-hud-bridge/0.2",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.2.0"
+  },
+  "affects_gameplay": false,
+  "inRun": true,
+  "screen": "NEventRoom",
+  "event": {
+    "id": "EVENT.NEOW",
+    "name": "loc:Neow",
+    "finished": false,
+    "options": [
+      {
+        "index": 0,
+        "key": "NEOW.pages.INITIAL.options.RELIC_0",
+        "title": "loc:Relic 0",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": "RELIC.PRECISE_SCISSORS"
+      },
+      {
+        "index": 1,
+        "key": "NEOW.pages.INITIAL.options.RELIC_1",
+        "title": "loc:Relic 1",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": "RELIC.WINGED_BOOTS"
+      },
+      {
+        "index": 2,
+        "key": "NEOW.pages.INITIAL.options.RELIC_2",
+        "title": "loc:Relic 2",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": "RELIC.HEFTY_TABLET"
+      }
+    ]
+  },
+  "screenType": "event",
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": "loc:Ironclad",
+    "act": 1,
+    "floor": 0,
+    "totalFloor": 0,
+    "ascension": 0,
+    "room": "Monster",
+    "hp": 80,
+    "maxHp": 80,
+    "gold": 131,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "loc:Bash",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD",
+        "name": "loc:Burning Blood"
+      }
+    ],
+    "potions": [
+      {
+        "id": "POTION.FIRE_POTION",
+        "name": "loc:Fire Potion"
+      }
+    ],
+    "potionSlots": 3
+  },
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 1
+}

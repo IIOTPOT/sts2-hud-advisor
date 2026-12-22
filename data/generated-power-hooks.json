@@ -1,0 +1,2032 @@
+{
+ "source": "ilspycmd decompilation of sts2.dll (read-only)",
+ "generatedAt": "2026-12-19T19:39:37+00:00",
+ "powers": {
+  "POWER.ACCELERANT_POWER": {
+   "class": "AccelerantPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.ACCURACY_POWER": {
+   "class": "AccuracyPower",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.ADAPTABLE_POWER": {
+   "class": "AdaptablePower",
+   "hooks": [
+    "AfterDeath",
+    "ShouldAllowHitting",
+    "ShouldCreatureBeRemovedFromCombatAfterDeath",
+    "ShouldStopCombatFromEnding"
+   ],
+   "monster": true
+  },
+  "POWER.AFTERIMAGE_POWER": {
+   "class": "AfterimagePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.AGGRESSION_POWER": {
+   "class": "AggressionPower",
+   "hooks": [
+    "BeforeSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.AMBERGRIS_POWER": {
+   "class": "AmbergrisPower",
+   "hooks": [
+    "AfterTakingExtraTurn",
+    "ShouldTakeExtraTurn"
+   ],
+   "monster": false
+  },
+  "POWER.ANTICIPATE_POWER": {
+   "class": "AnticipatePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.ARSENAL_POWER": {
+   "class": "ArsenalPower",
+   "hooks": [
+    "AfterCardGeneratedForCombat"
+   ],
+   "monster": false
+  },
+  "POWER.ARTIFACT_POWER": {
+   "class": "ArtifactPower",
+   "hooks": [
+    "AfterModifyingPowerAmountReceived",
+    "TryModifyPowerAmountReceived"
+   ],
+   "monster": true
+  },
+  "POWER.ASLEEP_POWER": {
+   "class": "AsleepPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterSideTurnEnd",
+    "BeforeSideTurnEndVeryEarly"
+   ],
+   "monster": true
+  },
+  "POWER.AUTOMATION_POWER": {
+   "class": "AutomationPower",
+   "hooks": [
+    "AfterCardDrawn"
+   ],
+   "monster": false
+  },
+  "POWER.BACK_ATTACK_LEFT_POWER": {
+   "class": "BackAttackLeftPower",
+   "hooks": [],
+   "monster": true
+  },
+  "POWER.BACK_ATTACK_RIGHT_POWER": {
+   "class": "BackAttackRightPower",
+   "hooks": [],
+   "monster": true
+  },
+  "POWER.BARRICADE_POWER": {
+   "class": "BarricadePower",
+   "hooks": [
+    "AfterApplied",
+    "ShouldClearBlock"
+   ],
+   "monster": false
+  },
+  "POWER.BATTLEWORN_DUMMY_TIME_LIMIT_POWER": {
+   "class": "BattlewornDummyTimeLimitPower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.BEACON_OF_HOPE_POWER": {
+   "class": "BeaconOfHopePower",
+   "hooks": [
+    "AfterBlockGained"
+   ],
+   "monster": false
+  },
+  "POWER.BIASED_COGNITION_POWER": {
+   "class": "BiasedCognitionPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.BLACK_HOLE_POWER": {
+   "class": "BlackHolePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterStarsGained"
+   ],
+   "monster": false
+  },
+  "POWER.BLOCK_NEXT_TURN_POWER": {
+   "class": "BlockNextTurnPower",
+   "hooks": [
+    "AfterBlockCleared"
+   ],
+   "monster": false
+  },
+  "POWER.BLUR_POWER": {
+   "class": "BlurPower",
+   "hooks": [
+    "AfterPreventingBlockClear",
+    "AfterSideTurnStart",
+    "ShouldClearBlock"
+   ],
+   "monster": false
+  },
+  "POWER.BORROWED_TIME_POWER": {
+   "class": "BorrowedTimePower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "TryModifyEnergyCostInCombat"
+   ],
+   "monster": false
+  },
+  "POWER.BUFFER_POWER": {
+   "class": "BufferPower",
+   "hooks": [
+    "AfterModifyingHpLostAfterOsty",
+    "ModifyHpLostAfterOstyLate"
+   ],
+   "monster": false
+  },
+  "POWER.BURROWED_POWER": {
+   "class": "BurrowedPower",
+   "hooks": [
+    "AfterBlockBroken",
+    "AfterRemoved",
+    "ShouldClearBlock"
+   ],
+   "monster": true
+  },
+  "POWER.BURST_POWER": {
+   "class": "BurstPower",
+   "hooks": [
+    "AfterModifyingCardPlayCount",
+    "AfterSideTurnEnd",
+    "ModifyCardPlayCount"
+   ],
+   "monster": false
+  },
+  "POWER.CACOPHONY_POWER": {
+   "class": "CacophonyPower",
+   "hooks": [
+    "AfterCardDrawn"
+   ],
+   "monster": false
+  },
+  "POWER.CALAMITY_POWER": {
+   "class": "CalamityPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.CALCIFY_POWER": {
+   "class": "CalcifyPower",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.CALL_OF_THE_VOID_POWER": {
+   "class": "CallOfTheVoidPower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.CHAINS_OF_BINDING_POWER": {
+   "class": "ChainsOfBindingPower",
+   "hooks": [
+    "AfterCardDrawn",
+    "BeforeCardPlayed",
+    "BeforeSideTurnEnd",
+    "ShouldPlay"
+   ],
+   "monster": true
+  },
+  "POWER.CHILD_OF_THE_STARS_POWER": {
+   "class": "ChildOfTheStarsPower",
+   "hooks": [
+    "AfterStarsSpent"
+   ],
+   "monster": false
+  },
+  "POWER.CLARITY_POWER": {
+   "class": "ClarityPower",
+   "hooks": [
+    "AfterSideTurnStart",
+    "ModifyHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.COLOSSUS_POWER": {
+   "class": "ColossusPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.CONCOCT_POWER": {
+   "class": "ConcoctPower",
+   "hooks": [
+    "AfterDamageGiven",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.CONFUSED_POWER": {
+   "class": "ConfusedPower",
+   "hooks": [
+    "AfterCardDrawn"
+   ],
+   "monster": false
+  },
+  "POWER.CONQUEROR_POWER": {
+   "class": "ConquerorPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.CONSTRICT_POWER": {
+   "class": "ConstrictPower",
+   "hooks": [
+    "AfterDeath",
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.CONSUMING_SHADOW_POWER": {
+   "class": "ConsumingShadowPower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.COOLANT_POWER": {
+   "class": "CoolantPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.COORDINATE_POWER": {
+   "class": "CoordinatePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.CORROSIVE_WAVE_POWER": {
+   "class": "CorrosiveWavePower",
+   "hooks": [
+    "AfterCardDrawn",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.CORRUPTION_POWER": {
+   "class": "CorruptionPower",
+   "hooks": [
+    "AfterModifyingCardPlayResultLocation",
+    "ModifyCardPlayResultLocation",
+    "TryModifyEnergyCostInCombatLate"
+   ],
+   "monster": false
+  },
+  "POWER.COUNTDOWN_POWER": {
+   "class": "CountdownPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.COVERED_POWER": {
+   "class": "CoveredPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterDeath",
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.CRAB_RAGE_POWER": {
+   "class": "CrabRagePower",
+   "hooks": [
+    "AfterDeath"
+   ],
+   "monster": true
+  },
+  "POWER.CREATIVE_AI_POWER": {
+   "class": "CreativeAiPower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.CRIMSON_MANTLE_POWER": {
+   "class": "CrimsonMantlePower",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.CRUELTY_POWER": {
+   "class": "CrueltyPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.CRUSH_UNDER_POWER": {
+   "class": "CrushUnderPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.CURIOUS_POWER": {
+   "class": "CuriousPower",
+   "hooks": [
+    "TryModifyEnergyCostInCombat"
+   ],
+   "monster": false
+  },
+  "POWER.CURL_UP_POWER": {
+   "class": "CurlUpPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterDamageReceived"
+   ],
+   "monster": true
+  },
+  "POWER.DAMPEN_POWER": {
+   "class": "DampenPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterDeath",
+    "AfterRemoved"
+   ],
+   "monster": true
+  },
+  "POWER.DANSE_MACABRE_POWER": {
+   "class": "DanseMacabrePower",
+   "hooks": [
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.DARK_EMBRACE_POWER": {
+   "class": "DarkEmbracePower",
+   "hooks": [
+    "AfterCardExhausted",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.DARK_SHACKLES_POWER": {
+   "class": "DarkShacklesPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.DEBILITATE_POWER": {
+   "class": "DebilitatePower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.DEMESNE_POWER": {
+   "class": "DemesnePower",
+   "hooks": [
+    "ModifyHandDraw",
+    "ModifyMaxEnergy"
+   ],
+   "monster": false
+  },
+  "POWER.DEMISE_POWER": {
+   "class": "DemisePower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.DEMON_FORM_POWER": {
+   "class": "DemonFormPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterRemoved",
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.DEVOUR_LIFE_POWER": {
+   "class": "DevourLifePower",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.DEXTERITY_POWER": {
+   "class": "DexterityPower",
+   "hooks": [
+    "ModifyBlockAdditive"
+   ],
+   "monster": true
+  },
+  "POWER.DIE_FOR_YOU_POWER": {
+   "class": "DieForYouPower",
+   "hooks": [
+    "ModifyUnblockedDamageTarget",
+    "ShouldAllowHitting",
+    "ShouldCreatureBeRemovedFromCombatAfterDeath"
+   ],
+   "monster": false
+  },
+  "POWER.DISINTEGRATION_POWER": {
+   "class": "DisintegrationPower",
+   "hooks": [
+    "AfterSideTurnEndLate"
+   ],
+   "monster": false
+  },
+  "POWER.DOOM_POWER": {
+   "class": "DoomPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "BeforeSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.DOUBLE_DAMAGE_POWER": {
+   "class": "DoubleDamagePower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.DRAW_CARDS_NEXT_TURN_POWER": {
+   "class": "DrawCardsNextTurnPower",
+   "hooks": [
+    "AfterSideTurnStart",
+    "ModifyHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.DUPLICATION_POWER": {
+   "class": "DuplicationPower",
+   "hooks": [
+    "AfterModifyingCardPlayCount",
+    "AfterSideTurnEnd",
+    "ModifyCardPlayCount"
+   ],
+   "monster": false
+  },
+  "POWER.DYING_STAR_POWER": {
+   "class": "DyingStarPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.ECHO_FORM_POWER": {
+   "class": "EchoFormPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardPlayed",
+    "AfterModifyingCardPlayCount",
+    "AfterRemoved",
+    "BeforeSideTurnStart",
+    "ModifyCardPlayCount"
+   ],
+   "monster": false
+  },
+  "POWER.ENERGY_NEXT_TURN_POWER": {
+   "class": "EnergyNextTurnPower",
+   "hooks": [
+    "AfterEnergyReset"
+   ],
+   "monster": false
+  },
+  "POWER.ENFEEBLING_TOUCH_POWER": {
+   "class": "EnfeeblingTouchPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.ENRAGE_POWER": {
+   "class": "EnragePower",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "monster": true
+  },
+  "POWER.ENTROPY_POWER": {
+   "class": "EntropyPower",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.ENVENOM_POWER": {
+   "class": "EnvenomPower",
+   "hooks": [
+    "AfterDamageGiven"
+   ],
+   "monster": false
+  },
+  "POWER.ESCAPE_ARTIST_POWER": {
+   "class": "EscapeArtistPower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.FADE_POWER": {
+   "class": "FadePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.FAN_OF_KNIVES_POWER": {
+   "class": "FanOfKnivesPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.FASTEN_POWER": {
+   "class": "FastenPower",
+   "hooks": [
+    "AfterModifyingBlockAmount",
+    "ModifyBlockAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.FEEDING_FRENZY_POWER": {
+   "class": "FeedingFrenzyPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.FEEL_NO_PAIN_POWER": {
+   "class": "FeelNoPainPower",
+   "hooks": [
+    "AfterCardExhausted"
+   ],
+   "monster": false
+  },
+  "POWER.FERAL_POWER": {
+   "class": "FeralPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterModifyingCardPlayResultLocation",
+    "AfterSideTurnStart",
+    "ModifyCardPlayResultLocation"
+   ],
+   "monster": false
+  },
+  "POWER.FLAME_BARRIER_POWER": {
+   "class": "FlameBarrierPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.FLANKING_POWER": {
+   "class": "FlankingPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.FLEX_POTION_POWER": {
+   "class": "FlexPotionPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.FLUTTER_POWER": {
+   "class": "FlutterPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.FOCUS_POWER": {
+   "class": "FocusPower",
+   "hooks": [
+    "ModifyOrbValue"
+   ],
+   "monster": false
+  },
+  "POWER.FOCUSED_STRIKE_POWER": {
+   "class": "FocusedStrikePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.FORBIDDEN_GRIMOIRE_POWER": {
+   "class": "ForbiddenGrimoirePower",
+   "hooks": [
+    "AfterCombatEnd"
+   ],
+   "monster": false
+  },
+  "POWER.FOREGONE_CONCLUSION_POWER": {
+   "class": "ForegoneConclusionPower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.FRAIL_POWER": {
+   "class": "FrailPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyBlockMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.FREE_ATTACK_POWER": {
+   "class": "FreeAttackPower",
+   "hooks": [
+    "BeforeCardPlayed",
+    "TryModifyEnergyCostInCombatLate"
+   ],
+   "monster": false
+  },
+  "POWER.FREE_POWER_POWER": {
+   "class": "FreePowerPower",
+   "hooks": [
+    "BeforeCardPlayed",
+    "TryModifyEnergyCostInCombatLate"
+   ],
+   "monster": false
+  },
+  "POWER.FREE_SKILL_POWER": {
+   "class": "FreeSkillPower",
+   "hooks": [
+    "BeforeCardPlayed",
+    "TryModifyEnergyCostInCombatLate"
+   ],
+   "monster": false
+  },
+  "POWER.FRIENDSHIP_POWER": {
+   "class": "FriendshipPower",
+   "hooks": [
+    "ModifyMaxEnergy"
+   ],
+   "monster": false
+  },
+  "POWER.FURNACE_POWER": {
+   "class": "FurnacePower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.GALVANIC_POWER": {
+   "class": "GalvanicPower",
+   "hooks": [
+    "AfterCardEnteredCombat",
+    "AfterCardPlayed",
+    "BeforeCombatStart"
+   ],
+   "monster": true
+  },
+  "POWER.GENESIS_POWER": {
+   "class": "GenesisPower",
+   "hooks": [
+    "AfterEnergyReset"
+   ],
+   "monster": false
+  },
+  "POWER.GIGANTIFICATION_POWER": {
+   "class": "GigantificationPower",
+   "hooks": [
+    "AfterAttack",
+    "BeforeAttack",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.GRAVITY_POWER": {
+   "class": "GravityPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.GUARDED_POWER": {
+   "class": "GuardedPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterDeath",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.HAILSTORM_POWER": {
+   "class": "HailstormPower",
+   "hooks": [
+    "BeforeSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.HAMMER_TIME_POWER": {
+   "class": "HammerTimePower",
+   "hooks": [
+    "AfterForge"
+   ],
+   "monster": false
+  },
+  "POWER.HANG_POWER": {
+   "class": "HangPower",
+   "hooks": [
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.HARD_TO_KILL_POWER": {
+   "class": "HardToKillPower",
+   "hooks": [
+    "AfterModifyingDamageAmount",
+    "ModifyDamageCap"
+   ],
+   "monster": true
+  },
+  "POWER.HARDENED_SHELL_POWER": {
+   "class": "HardenedShellPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterModifyingHpLostBeforeOsty",
+    "BeforeSideTurnStart",
+    "ModifyHpLostBeforeOstyLate"
+   ],
+   "monster": true
+  },
+  "POWER.HATCH_POWER": {
+   "class": "HatchPower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.HAUNT_POWER": {
+   "class": "HauntPower",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.HEIST_POWER": {
+   "class": "HeistPower",
+   "hooks": [
+    "BeforeDeath"
+   ],
+   "monster": true
+  },
+  "POWER.HELICAL_DART_POWER": {
+   "class": "HelicalDartPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.HELLO_WORLD_POWER": {
+   "class": "HelloWorldPower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.HELLRAISER_POWER": {
+   "class": "HellraiserPower",
+   "hooks": [
+    "AfterCardDrawnEarly",
+    "AfterSideTurnEnd",
+    "BeforeAttack"
+   ],
+   "monster": false
+  },
+  "POWER.HEX_POWER": {
+   "class": "HexPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardEnteredCombat",
+    "AfterDeath",
+    "AfterRemoved",
+    "TryModifyKeywordsInCombat"
+   ],
+   "monster": true
+  },
+  "POWER.HIBERNATE_POWER": {
+   "class": "HibernatePower",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.HIGH_VOLTAGE_POWER": {
+   "class": "HighVoltagePower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.HOTFIX_POWER": {
+   "class": "HotfixPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.HYPERBEAM_FOCUS_DOWN_POWER": {
+   "class": "HyperbeamFocusDownPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.ILLUSION_POWER": {
+   "class": "IllusionPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCombatEnd",
+    "AfterDeath",
+    "ShouldAllowHitting",
+    "ShouldCreatureBeRemovedFromCombatAfterDeath",
+    "ShouldPowerBeRemovedOnDeath"
+   ],
+   "monster": true
+  },
+  "POWER.IMBALANCED_POWER": {
+   "class": "ImbalancedPower",
+   "hooks": [
+    "AfterDamageGiven"
+   ],
+   "monster": true
+  },
+  "POWER.IMITATION_LEARNING_POWER": {
+   "class": "ImitationLearningPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.IMPROVEMENT_POWER": {
+   "class": "ImprovementPower",
+   "hooks": [
+    "AfterCombatEnd"
+   ],
+   "monster": false
+  },
+  "POWER.INFERNO_POWER": {
+   "class": "InfernoPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.INFESTED_POWER": {
+   "class": "InfestedPower",
+   "hooks": [
+    "AfterDeath",
+    "ShouldStopCombatFromEnding"
+   ],
+   "monster": true
+  },
+  "POWER.INFINITE_BLADES_POWER": {
+   "class": "InfiniteBladesPower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.INTANGIBLE_POWER": {
+   "class": "IntangiblePower",
+   "hooks": [
+    "AfterModifyingDamageAmount",
+    "AfterModifyingHpLostAfterOsty",
+    "AfterSideTurnEnd",
+    "ModifyDamageCap",
+    "ModifyHpLostAfterOsty"
+   ],
+   "monster": true
+  },
+  "POWER.INTERCEPT_POWER": {
+   "class": "InterceptPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.ITERATION_POWER": {
+   "class": "IterationPower",
+   "hooks": [
+    "AfterCardDrawn"
+   ],
+   "monster": false
+  },
+  "POWER.JUGGERNAUT_POWER": {
+   "class": "JuggernautPower",
+   "hooks": [
+    "AfterBlockGained"
+   ],
+   "monster": false
+  },
+  "POWER.JUGGLING_POWER": {
+   "class": "JugglingPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterSideTurnEnd",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.KNOCKDOWN_POWER": {
+   "class": "KnockdownPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.LEADERSHIP_POWER": {
+   "class": "LeadershipPower",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.LETHALITY_POWER": {
+   "class": "LethalityPower",
+   "hooks": [
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.LIGHTNING_ROD_POWER": {
+   "class": "LightningRodPower",
+   "hooks": [
+    "AfterEnergyReset"
+   ],
+   "monster": false
+  },
+  "POWER.LOOP_POWER": {
+   "class": "LoopPower",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.MACHINE_LEARNING_POWER": {
+   "class": "MachineLearningPower",
+   "hooks": [
+    "ModifyHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.MAGIC_BOMB_POWER": {
+   "class": "MagicBombPower",
+   "hooks": [
+    "AfterDeath",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.MANGLE_POWER": {
+   "class": "ManglePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.MASTER_PLANNER_POWER": {
+   "class": "MasterPlannerPower",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.MAYHEM_POWER": {
+   "class": "MayhemPower",
+   "hooks": [
+    "AfterAutoPrePlayPhaseEntered"
+   ],
+   "monster": false
+  },
+  "POWER.MIND_ROT_POWER": {
+   "class": "MindRotPower",
+   "hooks": [
+    "AfterModifyingHandDraw",
+    "ModifyHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.MINION_POWER": {
+   "class": "MinionPower",
+   "hooks": [],
+   "monster": true
+  },
+  "POWER.MONARCHS_GAZE_POWER": {
+   "class": "MonarchsGazePower",
+   "hooks": [
+    "AfterDamageGiven"
+   ],
+   "monster": false
+  },
+  "POWER.MONARCHS_GAZE_STRENGTH_DOWN_POWER": {
+   "class": "MonarchsGazeStrengthDownPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.MONOLOGUE_POWER": {
+   "class": "MonologuePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.NECRO_MASTERY_POWER": {
+   "class": "NecroMasteryPower",
+   "hooks": [
+    "AfterCurrentHpChanged"
+   ],
+   "monster": false
+  },
+  "POWER.NEMESIS_POWER": {
+   "class": "NemesisPower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.NEUROSURGE_POWER": {
+   "class": "NeurosurgePower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.NIGHTMARE_POWER": {
+   "class": "NightmarePower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.NO_BLOCK_POWER": {
+   "class": "NoBlockPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyBlockMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.NO_DRAW_POWER": {
+   "class": "NoDrawPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ShouldDraw"
+   ],
+   "monster": false
+  },
+  "POWER.NO_ENERGY_GAIN_POWER": {
+   "class": "NoEnergyGainPower",
+   "hooks": [
+    "AfterModifyingEnergyGain",
+    "AfterSideTurnEnd",
+    "ModifyEnergyGain"
+   ],
+   "monster": false
+  },
+  "POWER.NOSTALGIA_POWER": {
+   "class": "NostalgiaPower",
+   "hooks": [
+    "AfterModifyingCardPlayResultLocation",
+    "ModifyCardPlayResultLocation"
+   ],
+   "monster": false
+  },
+  "POWER.NOXIOUS_FUMES_POWER": {
+   "class": "NoxiousFumesPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.OBLIVION_POWER": {
+   "class": "OblivionPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.ONE_FOR_ALL_POWER": {
+   "class": "OneForAllPower",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.ONE_TWO_PUNCH_POWER": {
+   "class": "OneTwoPunchPower",
+   "hooks": [
+    "AfterModifyingCardPlayCount",
+    "AfterSideTurnEnd",
+    "ModifyCardPlayCount"
+   ],
+   "monster": false
+  },
+  "POWER.ORBIT_POWER": {
+   "class": "OrbitPower",
+   "hooks": [
+    "AfterEnergySpent"
+   ],
+   "monster": false
+  },
+  "POWER.PAGESTORM_POWER": {
+   "class": "PagestormPower",
+   "hooks": [
+    "AfterCardDrawn"
+   ],
+   "monster": false
+  },
+  "POWER.PAINFUL_STABS_POWER": {
+   "class": "PainfulStabsPower",
+   "hooks": [
+    "AfterAttack",
+    "ShouldCreatureBeRemovedFromCombatAfterDeath"
+   ],
+   "monster": true
+  },
+  "POWER.PALE_BLUE_DOT_POWER": {
+   "class": "PaleBlueDotPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.PANACHE_POWER": {
+   "class": "PanachePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.PAPER_CUTS_POWER": {
+   "class": "PaperCutsPower",
+   "hooks": [
+    "AfterDamageGiven"
+   ],
+   "monster": true
+  },
+  "POWER.PARRY_POWER": {
+   "class": "ParryPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.PERSONAL_HIVE_POWER": {
+   "class": "PersonalHivePower",
+   "hooks": [
+    "AfterDamageReceived"
+   ],
+   "monster": true
+  },
+  "POWER.PHANTOM_BLADES_POWER": {
+   "class": "PhantomBladesPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardEnteredCombat",
+    "ModifyDamageAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.PIERCING_WAIL_POWER": {
+   "class": "PiercingWailPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.PILLAR_OF_CREATION_POWER": {
+   "class": "PillarOfCreationPower",
+   "hooks": [
+    "AfterCardGeneratedForCombat"
+   ],
+   "monster": false
+  },
+  "POWER.PLATING_POWER": {
+   "class": "PlatingPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterSideTurnStart",
+    "BeforeSideTurnEndEarly",
+    "BeforeSideTurnStart"
+   ],
+   "monster": true
+  },
+  "POWER.PLOW_POWER": {
+   "class": "PlowPower",
+   "hooks": [
+    "AfterDamageReceived"
+   ],
+   "monster": true
+  },
+  "POWER.POISON_POWER": {
+   "class": "PoisonPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.POSSESS_SPEED_POWER": {
+   "class": "PossessSpeedPower",
+   "hooks": [
+    "AfterDeath",
+    "AfterPowerAmountChanged"
+   ],
+   "monster": true
+  },
+  "POWER.POSSESS_STRENGTH_POWER": {
+   "class": "PossessStrengthPower",
+   "hooks": [
+    "AfterDeath",
+    "AfterPowerAmountChanged"
+   ],
+   "monster": true
+  },
+  "POWER.PREP_TIME_POWER": {
+   "class": "PrepTimePower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.PYRE_POWER": {
+   "class": "PyrePower",
+   "hooks": [
+    "ModifyMaxEnergy"
+   ],
+   "monster": false
+  },
+  "POWER.RADIANCE_POWER": {
+   "class": "RadiancePower",
+   "hooks": [
+    "AfterEnergyReset"
+   ],
+   "monster": false
+  },
+  "POWER.RAGE_POWER": {
+   "class": "RagePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.RAMPART_POWER": {
+   "class": "RampartPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": true
+  },
+  "POWER.RAVENOUS_POWER": {
+   "class": "RavenousPower",
+   "hooks": [
+    "AfterDeath"
+   ],
+   "monster": true
+  },
+  "POWER.REAPER_FORM_POWER": {
+   "class": "ReaperFormPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterDamageGiven",
+    "AfterRemoved"
+   ],
+   "monster": false
+  },
+  "POWER.REATTACH_POWER": {
+   "class": "ReattachPower",
+   "hooks": [
+    "AfterDeath",
+    "ShouldAllowHitting",
+    "ShouldCreatureBeRemovedFromCombatAfterDeath"
+   ],
+   "monster": true
+  },
+  "POWER.REBOUND_POWER": {
+   "class": "ReboundPower",
+   "hooks": [
+    "AfterModifyingCardPlayResultLocation",
+    "AfterSideTurnEnd",
+    "ModifyCardPlayResultLocation"
+   ],
+   "monster": false
+  },
+  "POWER.REFLECT_POWER": {
+   "class": "ReflectPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.REGEN_POWER": {
+   "class": "RegenPower",
+   "hooks": [
+    "BeforeSideTurnEndEarly"
+   ],
+   "monster": false
+  },
+  "POWER.REPTILE_TRINKET_POWER": {
+   "class": "ReptileTrinketPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.RETAIN_HAND_POWER": {
+   "class": "RetainHandPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ShouldFlush"
+   ],
+   "monster": false
+  },
+  "POWER.RINGING_POWER": {
+   "class": "RingingPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardEnteredCombat",
+    "AfterRemoved",
+    "AfterSideTurnEnd",
+    "ShouldPlay"
+   ],
+   "monster": true
+  },
+  "POWER.RITUAL_POWER": {
+   "class": "RitualPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.ROLLING_BOULDER_POWER": {
+   "class": "RollingBoulderPower",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.ROYALTIES_POWER": {
+   "class": "RoyaltiesPower",
+   "hooks": [
+    "AfterCombatEnd"
+   ],
+   "monster": false
+  },
+  "POWER.RUPTURE_POWER": {
+   "class": "RupturePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterDamageReceived",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.SANDPIT_POWER": {
+   "class": "SandpitPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCreatureAddedToCombat",
+    "AfterOstyRevived",
+    "AfterPowerAmountChanged",
+    "AfterRemoved",
+    "AfterSideTurnStartLate",
+    "BeforeSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.SEEKING_EDGE_POWER": {
+   "class": "SeekingEdgePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.SELF_FORMING_CLAY_POWER": {
+   "class": "SelfFormingClayPower",
+   "hooks": [
+    "AfterBlockCleared"
+   ],
+   "monster": false
+  },
+  "POWER.SENTRY_MODE_POWER": {
+   "class": "SentryModePower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.SERPENT_FORM_POWER": {
+   "class": "SerpentFormPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardPlayed",
+    "AfterRemoved",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.SETUP_STRIKE_POWER": {
+   "class": "SetupStrikePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.SHACKLING_POTION_POWER": {
+   "class": "ShacklingPotionPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.SHADOW_STEP_POWER": {
+   "class": "ShadowStepPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.SHADOWMELD_POWER": {
+   "class": "ShadowmeldPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyBlockMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.SHRIEK_POWER": {
+   "class": "ShriekPower",
+   "hooks": [
+    "AfterDamageReceived"
+   ],
+   "monster": true
+  },
+  "POWER.SHRINK_POWER": {
+   "class": "ShrinkPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterDeath",
+    "AfterRemoved",
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.SHROUD_POWER": {
+   "class": "ShroudPower",
+   "hooks": [
+    "AfterPowerAmountChanged"
+   ],
+   "monster": false
+  },
+  "POWER.SIC_EM_POWER": {
+   "class": "SicEmPower",
+   "hooks": [
+    "AfterDamageGiven",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.SIGNAL_BOOST_POWER": {
+   "class": "SignalBoostPower",
+   "hooks": [
+    "AfterModifyingCardPlayCount",
+    "ModifyCardPlayCount"
+   ],
+   "monster": false
+  },
+  "POWER.SKITTISH_POWER": {
+   "class": "SkittishPower",
+   "hooks": [
+    "AfterAttack",
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.SLEIGHT_OF_FLESH_POWER": {
+   "class": "SleightOfFleshPower",
+   "hooks": [
+    "AfterPowerAmountChanged"
+   ],
+   "monster": false
+  },
+  "POWER.SLIPPERY_POWER": {
+   "class": "SlipperyPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "ModifyHpLostAfterOsty"
+   ],
+   "monster": true
+  },
+  "POWER.SLOTH_POWER": {
+   "class": "SlothPower",
+   "hooks": [
+    "BeforeCardPlayed",
+    "BeforeSideTurnStart",
+    "ShouldPlay"
+   ],
+   "monster": false
+  },
+  "POWER.SLOW_POWER": {
+   "class": "SlowPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterModifyingDamageAmount",
+    "AfterSideTurnStart",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.SLUMBER_POWER": {
+   "class": "SlumberPower",
+   "hooks": [
+    "AfterDamageReceived",
+    "AfterRemoved",
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.SMOGGY_POWER": {
+   "class": "SmoggyPower",
+   "hooks": [
+    "AfterCardEnteredCombat",
+    "AfterCardPlayed",
+    "AfterSideTurnEnd",
+    "ShouldPlay"
+   ],
+   "monster": true
+  },
+  "POWER.SMOKESTACK_POWER": {
+   "class": "SmokestackPower",
+   "hooks": [
+    "AfterCardGeneratedForCombat"
+   ],
+   "monster": false
+  },
+  "POWER.SNEAKY_POWER": {
+   "class": "SneakyPower",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.SOAR_POWER": {
+   "class": "SoarPower",
+   "hooks": [
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.SOULBOUND_POWER": {
+   "class": "SoulboundPower",
+   "hooks": [
+    "AfterCardGeneratedForCombat"
+   ],
+   "monster": false
+  },
+  "POWER.SPECTRUM_SHIFT_POWER": {
+   "class": "SpectrumShiftPower",
+   "hooks": [
+    "BeforeHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.SPEED_POTION_POWER": {
+   "class": "SpeedPotionPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.SPEEDSTER_POWER": {
+   "class": "SpeedsterPower",
+   "hooks": [
+    "AfterCardDrawn"
+   ],
+   "monster": false
+  },
+  "POWER.SPINNER_POWER": {
+   "class": "SpinnerPower",
+   "hooks": [
+    "AfterEnergyReset"
+   ],
+   "monster": false
+  },
+  "POWER.SPIRIT_OF_ASH_POWER": {
+   "class": "SpiritOfAshPower",
+   "hooks": [
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.STAMPEDE_POWER": {
+   "class": "StampedePower",
+   "hooks": [
+    "AfterAutoPostPlayPhaseEntered"
+   ],
+   "monster": false
+  },
+  "POWER.STAR_NEXT_TURN_POWER": {
+   "class": "StarNextTurnPower",
+   "hooks": [
+    "AfterEnergyReset"
+   ],
+   "monster": false
+  },
+  "POWER.STEAM_ERUPTION_POWER": {
+   "class": "SteamEruptionPower",
+   "hooks": [
+    "AfterDeath",
+    "ShouldCreatureBeRemovedFromCombatAfterDeath",
+    "ShouldStopCombatFromEnding"
+   ],
+   "monster": true
+  },
+  "POWER.STOCK_POWER": {
+   "class": "StockPower",
+   "hooks": [
+    "AfterDeath",
+    "ShouldStopCombatFromEnding"
+   ],
+   "monster": true
+  },
+  "POWER.STORM_POWER": {
+   "class": "StormPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.STRANGLE_POWER": {
+   "class": "StranglePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.STRATAGEM_POWER": {
+   "class": "StratagemPower",
+   "hooks": [
+    "AfterShuffle"
+   ],
+   "monster": false
+  },
+  "POWER.STRENGTH_POWER": {
+   "class": "StrengthPower",
+   "hooks": [
+    "ModifyDamageAdditive"
+   ],
+   "monster": true
+  },
+  "POWER.SUBROUTINE_POWER": {
+   "class": "SubroutinePower",
+   "hooks": [
+    "AfterCardPlayed",
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.SUCK_POWER": {
+   "class": "SuckPower",
+   "hooks": [
+    "AfterAttack"
+   ],
+   "monster": true
+  },
+  "POWER.SUMMON_NEXT_TURN_POWER": {
+   "class": "SummonNextTurnPower",
+   "hooks": [
+    "AfterPlayerTurnStart"
+   ],
+   "monster": false
+  },
+  "POWER.SURPRISE_POWER": {
+   "class": "SurprisePower",
+   "hooks": [
+    "AfterDeath",
+    "ShouldStopCombatFromEnding"
+   ],
+   "monster": true
+  },
+  "POWER.SURROUNDED_POWER": {
+   "class": "SurroundedPower",
+   "hooks": [
+    "AfterDeath",
+    "BeforeCardPlayed",
+    "BeforePotionUsed",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.SWIPE_POWER": {
+   "class": "SwipePower",
+   "hooks": [
+    "BeforeDeath"
+   ],
+   "monster": true
+  },
+  "POWER.SWORD_SAGE_POWER": {
+   "class": "SwordSagePower",
+   "hooks": [
+    "AfterCardEnteredCombat",
+    "AfterPowerAmountChanged",
+    "AfterRemoved"
+   ],
+   "monster": false
+  },
+  "POWER.SYNCHRONIZE_POWER": {
+   "class": "SynchronizePower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.TAG_TEAM_POWER": {
+   "class": "TagTeamPower",
+   "hooks": [
+    "AfterModifyingCardPlayCount",
+    "ModifyCardPlayCount"
+   ],
+   "monster": false
+  },
+  "POWER.TAINTED_POWER": {
+   "class": "TaintedPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageAdditive"
+   ],
+   "monster": false
+  },
+  "POWER.TANGLED_POWER": {
+   "class": "TangledPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardEnteredCombat",
+    "AfterRemoved",
+    "AfterSideTurnEnd",
+    "TryModifyEnergyCostInCombat"
+   ],
+   "monster": true
+  },
+  "POWER.TANK_POWER": {
+   "class": "TankPower",
+   "hooks": [
+    "AfterApplied",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.TEMPORARY_DEXTERITY_POWER": {
+   "class": "TemporaryDexterityPower",
+   "hooks": [
+    "AfterPowerAmountChanged",
+    "AfterSideTurnEnd",
+    "BeforeApplied"
+   ],
+   "monster": false
+  },
+  "POWER.TEMPORARY_FOCUS_POWER": {
+   "class": "TemporaryFocusPower",
+   "hooks": [
+    "AfterPowerAmountChanged",
+    "AfterSideTurnEnd",
+    "BeforeApplied"
+   ],
+   "monster": false
+  },
+  "POWER.TEMPORARY_STRENGTH_POWER": {
+   "class": "TemporaryStrengthPower",
+   "hooks": [
+    "AfterPowerAmountChanged",
+    "AfterSideTurnEnd",
+    "BeforeApplied"
+   ],
+   "monster": false
+  },
+  "POWER.TENDER_POWER": {
+   "class": "TenderPower",
+   "hooks": [
+    "AfterCardPlayed",
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.TERRITORIAL_POWER": {
+   "class": "TerritorialPower",
+   "hooks": [
+    "AfterSideTurnEnd"
+   ],
+   "monster": true
+  },
+  "POWER.THE_BOMB_POWER": {
+   "class": "TheBombPower",
+   "hooks": [
+    "BeforeSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.THE_GAMBIT_POWER": {
+   "class": "TheGambitPower",
+   "hooks": [
+    "AfterDamageReceived"
+   ],
+   "monster": false
+  },
+  "POWER.THE_HUNT_POWER": {
+   "class": "TheHuntPower",
+   "hooks": [],
+   "monster": false
+  },
+  "POWER.THE_SEALED_THRONE_POWER": {
+   "class": "TheSealedThronePower",
+   "hooks": [
+    "BeforeCardPlayed"
+   ],
+   "monster": false
+  },
+  "POWER.THIEVERY_POWER": {
+   "class": "ThieveryPower",
+   "hooks": [],
+   "monster": true
+  },
+  "POWER.THORNS_POWER": {
+   "class": "ThornsPower",
+   "hooks": [
+    "BeforeDamageReceived"
+   ],
+   "monster": true
+  },
+  "POWER.THUNDER_POWER": {
+   "class": "ThunderPower",
+   "hooks": [
+    "AfterOrbEvoked"
+   ],
+   "monster": false
+  },
+  "POWER.TOOLS_OF_THE_TRADE_POWER": {
+   "class": "ToolsOfTheTradePower",
+   "hooks": [
+    "AfterPlayerTurnStart",
+    "ModifyHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.TORIC_TOUGHNESS_POWER": {
+   "class": "ToricToughnessPower",
+   "hooks": [
+    "AfterBlockCleared"
+   ],
+   "monster": false
+  },
+  "POWER.TRACKING_POWER": {
+   "class": "TrackingPower",
+   "hooks": [
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.TRASH_TO_TREASURE_POWER": {
+   "class": "TrashToTreasurePower",
+   "hooks": [
+    "AfterCardGeneratedForCombat"
+   ],
+   "monster": false
+  },
+  "POWER.TYRANNY_POWER": {
+   "class": "TyrannyPower",
+   "hooks": [
+    "AfterPlayerTurnStart",
+    "ModifyHandDraw"
+   ],
+   "monster": false
+  },
+  "POWER.UNDERWORLD_POWER": {
+   "class": "UnderworldPower",
+   "hooks": [
+    "AfterDamageGiven",
+    "AfterSideTurnEnd"
+   ],
+   "monster": false
+  },
+  "POWER.UNMOVABLE_POWER": {
+   "class": "UnmovablePower",
+   "hooks": [
+    "ModifyBlockMultiplicative"
+   ],
+   "monster": false
+  },
+  "POWER.VEILPIERCER_POWER": {
+   "class": "VeilpiercerPower",
+   "hooks": [
+    "BeforeCardPlayed",
+    "TryModifyEnergyCostInCombatLate"
+   ],
+   "monster": false
+  },
+  "POWER.VICIOUS_POWER": {
+   "class": "ViciousPower",
+   "hooks": [
+    "AfterPowerAmountChanged"
+   ],
+   "monster": false
+  },
+  "POWER.VIGOR_POWER": {
+   "class": "VigorPower",
+   "hooks": [
+    "AfterAttack",
+    "BeforeAttack",
+    "ModifyDamageAdditive"
+   ],
+   "monster": true
+  },
+  "POWER.VITAL_SPARK_POWER": {
+   "class": "VitalSparkPower",
+   "hooks": [
+    "AfterCardEnteredCombat",
+    "AfterCardPlayed",
+    "AfterPowerAmountChanged",
+    "AfterRemoved",
+    "BeforeCombatStart"
+   ],
+   "monster": true
+  },
+  "POWER.VOID_FORM_POWER": {
+   "class": "VoidFormPower",
+   "hooks": [
+    "AfterApplied",
+    "AfterCardPlayed",
+    "AfterRemoved",
+    "BeforeApplied",
+    "BeforePowerAmountChanged",
+    "BeforeSideTurnStart",
+    "TryModifyEnergyCostInCombatLate",
+    "TryModifyStarCost"
+   ],
+   "monster": false
+  },
+  "POWER.VULNERABLE_POWER": {
+   "class": "VulnerablePower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.WASTE_AWAY_POWER": {
+   "class": "WasteAwayPower",
+   "hooks": [
+    "ModifyMaxEnergy"
+   ],
+   "monster": false
+  },
+  "POWER.WEAK_POWER": {
+   "class": "WeakPower",
+   "hooks": [
+    "AfterSideTurnEnd",
+    "ModifyDamageMultiplicative"
+   ],
+   "monster": true
+  },
+  "POWER.WELL_LAID_PLANS_POWER": {
+   "class": "WellLaidPlansPower",
+   "hooks": [
+    "ShouldFlush"
+   ],
+   "monster": false
+  },
+  "POWER.WITHERING_PRESENCE_POWER": {
+   "class": "WitheringPresencePower",
+   "hooks": [
+    "AfterCardPlayed"
+   ],
+   "monster": true
+  },
+  "POWER.WRAITH_FORM_POWER": {
+   "class": "WraithFormPower",
+   "hooks": [
+    "AfterSideTurnStart"
+   ],
+   "monster": false
+  }
+ }
+}

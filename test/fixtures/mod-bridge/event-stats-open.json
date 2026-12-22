@@ -1,0 +1,169 @@
+{
+  "schema": "sts-hud-bridge/0.3.3",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.3.3"
+  },
+  "affects_gameplay": false,
+  "ts": 1797700000000,
+  "seq": 1,
+  "inRun": true,
+  "screen": "NEventRoom",
+  "screenType": "event",
+  "event": {
+    "id": "EVENT.SELF_HELP_BOOK",
+    "name": "loc:Self-Help Book",
+    "finished": false,
+    "options": [
+      {
+        "index": 0,
+        "key": "SELF_HELP_BOOK.pages.INITIAL.options.READ_THE_BACK",
+        "title": "loc:Read The Back",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": null,
+        "wouldKill": false
+      },
+      {
+        "index": 1,
+        "key": "SELF_HELP_BOOK.pages.INITIAL.options.READ_PASSAGE",
+        "title": "loc:Read Passage",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": null,
+        "wouldKill": false
+      },
+      {
+        "index": 2,
+        "key": "SELF_HELP_BOOK.pages.INITIAL.options.READ_ENTIRE_BOOK",
+        "title": "loc:Read Entire Book",
+        "description": "",
+        "locked": false,
+        "proceed": false,
+        "relic": null,
+        "wouldKill": false
+      }
+    ]
+  },
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": "loc:Ironclad",
+    "act": 1,
+    "floor": 4,
+    "totalFloor": 4,
+    "ascension": 0,
+    "room": "Event",
+    "hp": 62,
+    "maxHp": 80,
+    "gold": 99,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "Strike_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "Defend_Ironclad",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "Bash",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD",
+        "name": "loc:Burning Blood"
+      }
+    ],
+    "potions": [
+      {
+        "id": "POTION.FIRE_POTION",
+        "name": "loc:Fire Potion"
+      }
+    ],
+    "potionSlots": 3
+  },
+  "debug": []
+}

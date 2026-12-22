@@ -1,0 +1,232 @@
+{
+  "schema": "sts-hud-bridge/0.3.4",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.3.4"
+  },
+  "affects_gameplay": false,
+  "inRun": true,
+  "screen": "NCardRewardSelectionScreen",
+  "cardReward": {
+    "cards": [
+      {
+        "id": "CARD.INFERNO",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Power",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.SPITE",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.POMMEL_STRIKE",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      }
+    ],
+    "canSkip": true,
+    "canReroll": false,
+    "alternatives": [
+      "Skip"
+    ]
+  },
+  "screenType": "card_reward",
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": null,
+    "act": 2,
+    "floor": 2,
+    "totalFloor": 19,
+    "ascension": 6,
+    "room": "Monster",
+    "hp": 68,
+    "maxHp": 73,
+    "gold": 160,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.ASCENDERS_BANE",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.TAUNT",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Skill",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.TAUNT",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.FLAME_BARRIER",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Uncommon",
+        "enchantment": "ENCHANTMENT.NIMBLE"
+      },
+      {
+        "id": "CARD.POMMEL_STRIKE",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.SECOND_WIND",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Uncommon",
+        "enchantment": "ENCHANTMENT.NIMBLE"
+      },
+      {
+        "id": "CARD.OFFERING",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Rare",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD"
+      },
+      {
+        "id": "RELIC.NEOWS_TALISMAN"
+      },
+      {
+        "id": "RELIC.FRESNEL_LENS"
+      },
+      {
+        "id": "RELIC.CHOSEN_CHEESE"
+      },
+      {
+        "id": "RELIC.BOOK_OF_FIVE_RINGS"
+      },
+      {
+        "id": "RELIC.STRIKE_DUMMY"
+      },
+      {
+        "id": "RELIC.STONE_CRACKER"
+      },
+      {
+        "id": "RELIC.GHOST_SEED"
+      },
+      {
+        "id": "RELIC.REGAL_PILLOW"
+      },
+      {
+        "id": "RELIC.PAELS_LEGION"
+      }
+    ],
+    "potions": [],
+    "potionSlots": 2
+  },
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 0
+}

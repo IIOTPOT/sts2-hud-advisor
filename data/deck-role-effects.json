@@ -1,0 +1,566 @@
+{
+ "generatedAt": "2026-12-20T06:43:16.347Z",
+ "tier": "a10",
+ "runs": 105319,
+ "effectPriorOffers": 2000,
+ "effects": {
+  "aoe": {
+   "0": {
+    "act1": {
+     "offered": 155931,
+     "picked": 43480,
+     "expected": 39493.3,
+     "delta": 0.129
+    },
+    "act2": {
+     "offered": 38819,
+     "picked": 4906,
+     "expected": 4868.2,
+     "delta": 0.008
+    },
+    "act3": {
+     "offered": 14086,
+     "picked": 645,
+     "expected": 926.8,
+     "delta": -0.336
+    },
+    "all": {
+     "offered": 208836,
+     "picked": 49031,
+     "expected": 45288.3,
+     "delta": 0.102
+    }
+   },
+   "1": {
+    "act1": {
+     "offered": 72113,
+     "picked": 14450,
+     "expected": 17236.3,
+     "delta": -0.22
+    },
+    "act2": {
+     "offered": 48899,
+     "picked": 5668,
+     "expected": 5997.3,
+     "delta": -0.062
+    },
+    "act3": {
+     "offered": 21849,
+     "picked": 1059,
+     "expected": 1361.3,
+     "delta": -0.243
+    },
+    "all": {
+     "offered": 142861,
+     "picked": 21177,
+     "expected": 24594.9,
+     "delta": -0.176
+    }
+   },
+   "2+": {
+    "act1": {
+     "offered": 19370,
+     "picked": 3560,
+     "expected": 4439.6,
+     "delta": -0.252
+    },
+    "act2": {
+     "offered": 39679,
+     "picked": 4719,
+     "expected": 4895,
+     "delta": -0.04
+    },
+    "act3": {
+     "offered": 26904,
+     "picked": 1784,
+     "expected": 1643.4,
+     "delta": 0.082
+    },
+    "all": {
+     "offered": 85953,
+     "picked": 10063,
+     "expected": 10978,
+     "delta": -0.097
+    }
+   }
+  },
+  "block": {
+   "25–33%": {
+    "act1": {
+     "offered": 47201,
+     "picked": 15906,
+     "expected": 17049.5,
+     "delta": -0.102
+    },
+    "act2": {
+     "offered": 69579,
+     "picked": 19262,
+     "expected": 19959.6,
+     "delta": -0.048
+    },
+    "act3": {
+     "offered": 48180,
+     "picked": 11137,
+     "expected": 11333.3,
+     "delta": -0.022
+    },
+    "all": {
+     "offered": 164960,
+     "picked": 46305,
+     "expected": 48342.4,
+     "delta": -0.06
+    }
+   },
+   "33–40%": {
+    "act1": {
+     "offered": 25744,
+     "picked": 8485,
+     "expected": 8739.9,
+     "delta": -0.041
+    },
+    "act2": {
+     "offered": 42593,
+     "picked": 11713,
+     "expected": 11982.7,
+     "delta": -0.03
+    },
+    "act3": {
+     "offered": 30948,
+     "picked": 7083,
+     "expected": 7218,
+     "delta": -0.023
+    },
+    "all": {
+     "offered": 99285,
+     "picked": 27281,
+     "expected": 27940.6,
+     "delta": -0.032
+    }
+   },
+   "40%+": {
+    "act1": {
+     "offered": 130255,
+     "picked": 38025,
+     "expected": 38555.3,
+     "delta": -0.019
+    },
+    "act2": {
+     "offered": 55717,
+     "picked": 14571,
+     "expected": 15072.6,
+     "delta": -0.045
+    },
+    "act3": {
+     "offered": 25432,
+     "picked": 5698,
+     "expected": 5880.4,
+     "delta": -0.038
+    },
+    "all": {
+     "offered": 211404,
+     "picked": 58294,
+     "expected": 59508.3,
+     "delta": -0.028
+    }
+   },
+   "<25%": {
+    "act1": {
+     "offered": 426472,
+     "picked": 154644,
+     "expected": 152386.2,
+     "delta": 0.023
+    },
+    "act2": {
+     "offered": 154578,
+     "picked": 44876,
+     "expected": 43808.4,
+     "delta": 0.033
+    },
+    "act3": {
+     "offered": 60191,
+     "picked": 13850,
+     "expected": 14169.1,
+     "delta": -0.029
+    },
+    "all": {
+     "offered": 641241,
+     "picked": 213370,
+     "expected": 210363.8,
+     "delta": 0.021
+    }
+   }
+  },
+  "draw": {
+   "3–4": {
+    "act1": {
+     "offered": 110437,
+     "picked": 35406,
+     "expected": 35489.2,
+     "delta": -0.003
+    },
+    "act2": {
+     "offered": 55824,
+     "picked": 15675,
+     "expected": 15568.6,
+     "delta": 0.009
+    },
+    "act3": {
+     "offered": 5919,
+     "picked": 1265,
+     "expected": 1334.4,
+     "delta": -0.051
+    },
+    "all": {
+     "offered": 172180,
+     "picked": 52346,
+     "expected": 52392.1,
+     "delta": -0.001
+    }
+   },
+   "4–5": {
+    "act1": {
+     "offered": 11011,
+     "picked": 3908,
+     "expected": 3963.9,
+     "delta": -0.019
+    },
+    "act2": {
+     "offered": 69955,
+     "picked": 20838,
+     "expected": 20821.6,
+     "delta": 0.001
+    },
+    "act3": {
+     "offered": 25715,
+     "picked": 6042,
+     "expected": 6248.4,
+     "delta": -0.041
+    },
+    "all": {
+     "offered": 106681,
+     "picked": 30788,
+     "expected": 31033.9,
+     "delta": -0.011
+    }
+   },
+   "5+": {
+    "act1": {
+     "offered": 108,
+     "picked": 42,
+     "expected": 44.3,
+     "delta": -0.005
+    },
+    "act2": {
+     "offered": 20410,
+     "picked": 6761,
+     "expected": 6758,
+     "delta": 0.001
+    },
+    "act3": {
+     "offered": 46602,
+     "picked": 12132,
+     "expected": 11938.2,
+     "delta": 0.021
+    },
+    "all": {
+     "offered": 67120,
+     "picked": 18935,
+     "expected": 18740.5,
+     "delta": 0.014
+    }
+   },
+   "<3": {
+    "act1": {
+     "offered": 180780,
+     "picked": 53448,
+     "expected": 53378.9,
+     "delta": 0.002
+    },
+    "act2": {
+     "offered": 9547,
+     "picked": 2553,
+     "expected": 2586.2,
+     "delta": -0.015
+    },
+    "act3": {
+     "offered": 558,
+     "picked": 104,
+     "expected": 132,
+     "delta": -0.066
+    },
+    "all": {
+     "offered": 190885,
+     "picked": 56105,
+     "expected": 56097,
+     "delta": 0
+    }
+   }
+  },
+  "frontDamage": {
+   "0": {
+    "act1": {
+     "offered": 49383,
+     "picked": 13924,
+     "expected": 12615.1,
+     "delta": 0.13
+    },
+    "act2": {
+     "offered": 1602,
+     "picked": 154,
+     "expected": 230.8,
+     "delta": -0.204
+    },
+    "act3": {
+     "offered": 220,
+     "picked": 7,
+     "expected": 24.8,
+     "delta": -0.134
+    },
+    "all": {
+     "offered": 51205,
+     "picked": 14085,
+     "expected": 12870.6,
+     "delta": 0.118
+    }
+   },
+   "1": {
+    "act1": {
+     "offered": 197983,
+     "picked": 55256,
+     "expected": 49386.2,
+     "delta": 0.151
+    },
+    "act2": {
+     "offered": 8633,
+     "picked": 901,
+     "expected": 1130.3,
+     "delta": -0.209
+    },
+    "act3": {
+     "offered": 1371,
+     "picked": 73,
+     "expected": 147.9,
+     "delta": -0.311
+    },
+    "all": {
+     "offered": 207987,
+     "picked": 56230,
+     "expected": 50664.4,
+     "delta": 0.139
+    }
+   },
+   "2": {
+    "act1": {
+     "offered": 216894,
+     "picked": 52111,
+     "expected": 52010.4,
+     "delta": 0.003
+    },
+    "act2": {
+     "offered": 25019,
+     "picked": 2710,
+     "expected": 3202.5,
+     "delta": -0.175
+    },
+    "act3": {
+     "offered": 4455,
+     "picked": 290,
+     "expected": 429.3,
+     "delta": -0.294
+    },
+    "all": {
+     "offered": 246368,
+     "picked": 55111,
+     "expected": 55642.1,
+     "delta": -0.012
+    }
+   },
+   "3": {
+    "act1": {
+     "offered": 187675,
+     "picked": 41331,
+     "expected": 43494.2,
+     "delta": -0.065
+    },
+    "act2": {
+     "offered": 46154,
+     "picked": 5163,
+     "expected": 5843.5,
+     "delta": -0.135
+    },
+    "act3": {
+     "offered": 9712,
+     "picked": 651,
+     "expected": 913,
+     "delta": -0.305
+    },
+    "all": {
+     "offered": 243541,
+     "picked": 47145,
+     "expected": 50250.7,
+     "delta": -0.079
+    }
+   },
+   "4+": {
+    "act1": {
+     "offered": 292364,
+     "picked": 62899,
+     "expected": 67168.3,
+     "delta": -0.084
+    },
+    "act2": {
+     "offered": 402284,
+     "picked": 55190,
+     "expected": 55021.6,
+     "delta": 0.004
+    },
+    "act3": {
+     "offered": 233544,
+     "picked": 22862,
+     "expected": 23639,
+     "delta": -0.037
+    },
+    "all": {
+     "offered": 928192,
+     "picked": 140951,
+     "expected": 145828.9,
+     "delta": -0.04
+    }
+   }
+  },
+  "scaling": {
+   "0": {
+    "act1": {
+     "offered": 106491,
+     "picked": 31169,
+     "expected": 30463.7,
+     "delta": 0.032
+    },
+    "act2": {
+     "offered": 27137,
+     "picked": 7078,
+     "expected": 7011.7,
+     "delta": 0.012
+    },
+    "act3": {
+     "offered": 6567,
+     "picked": 1392,
+     "expected": 1485.9,
+     "delta": -0.064
+    },
+    "all": {
+     "offered": 140195,
+     "picked": 39639,
+     "expected": 38961.3,
+     "delta": 0.024
+    }
+   },
+   "1": {
+    "act1": {
+     "offered": 31277,
+     "picked": 8872,
+     "expected": 9364.7,
+     "delta": -0.072
+    },
+    "act2": {
+     "offered": 27788,
+     "picked": 7038,
+     "expected": 7098.4,
+     "delta": -0.011
+    },
+    "act3": {
+     "offered": 10740,
+     "picked": 2330,
+     "expected": 2387,
+     "delta": -0.026
+    },
+    "all": {
+     "offered": 69805,
+     "picked": 18240,
+     "expected": 18850,
+     "delta": -0.044
+    }
+   },
+   "2+": {
+    "act1": {
+     "offered": 6703,
+     "picked": 1959,
+     "expected": 2097.2,
+     "delta": -0.075
+    },
+    "act2": {
+     "offered": 22116,
+     "picked": 5543,
+     "expected": 5654.4,
+     "delta": -0.024
+    },
+    "act3": {
+     "offered": 17761,
+     "picked": 3712,
+     "expected": 3617.5,
+     "delta": 0.029
+    },
+    "all": {
+     "offered": 46580,
+     "picked": 11214,
+     "expected": 11369.1,
+     "delta": -0.017
+    }
+   }
+  },
+  "upgraded": {
+   "base": {
+    "act1": {
+     "offered": 2271070,
+     "picked": 647233,
+     "expected": 650285.4,
+     "delta": -0.007
+    },
+    "act2": {
+     "offered": 1041236,
+     "picked": 202767,
+     "expected": 227994.5,
+     "delta": -0.148
+    },
+    "act3": {
+     "offered": 426218,
+     "picked": 57581,
+     "expected": 75124.6,
+     "delta": -0.313
+    },
+    "all": {
+     "offered": 3738524,
+     "picked": 907581,
+     "expected": 953404.5,
+     "delta": -0.066
+    }
+   },
+   "upgraded": {
+    "act1": {
+     "offered": 82819,
+     "picked": 28746,
+     "expected": 24215.5,
+     "delta": 0.246
+    },
+    "act2": {
+     "offered": 171942,
+     "picked": 59119,
+     "expected": 35992.7,
+     "delta": 0.675
+    },
+    "act3": {
+     "offered": 173133,
+     "picked": 45347,
+     "expected": 30430.4,
+     "delta": 0.503
+    },
+    "all": {
+     "offered": 427894,
+     "picked": 133212,
+     "expected": 90638.5,
+     "delta": 0.518
+    }
+   }
+  }
+ }
+}

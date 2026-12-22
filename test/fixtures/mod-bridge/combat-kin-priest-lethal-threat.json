@@ -1,0 +1,456 @@
+{
+  "schema": "sts-hud-bridge/0.3",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.3.0"
+  },
+  "affects_gameplay": false,
+  "inRun": true,
+  "screen": "NCombatRoom",
+  "combat": {
+    "turn": 5,
+    "round": 5,
+    "side": "Player",
+    "phase": "Play",
+    "energy": 3,
+    "maxEnergy": 3,
+    "stars": 0,
+    "player": {
+      "hp": 7,
+      "maxHp": 80,
+      "block": 0,
+      "powers": [
+        {
+          "id": "POWER.STRENGTH_POWER",
+          "name": "loc:Strength",
+          "amount": 3,
+          "type": "Buff"
+        }
+      ]
+    },
+    "drawPile": 1,
+    "discardPile": 5,
+    "exhaustPile": 3,
+    "hand": [
+      {
+        "id": "CARD.TWIN_STRIKE",
+        "name": "loc:Twin Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null,
+        "cost": 1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 5,
+            "preview": 8,
+            "value": 8,
+            "vs": [
+              8,
+              8,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null,
+        "cost": 1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 6,
+            "preview": 9,
+            "value": 9,
+            "vs": [
+              9,
+              9,
+              9
+            ]
+          }
+        }
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null,
+        "cost": 1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 6,
+            "preview": 9,
+            "value": 9,
+            "vs": [
+              9,
+              9,
+              9
+            ]
+          }
+        }
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null,
+        "cost": 1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 6,
+            "preview": 9,
+            "value": 9,
+            "vs": [
+              9,
+              9,
+              9
+            ]
+          }
+        }
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "loc:Bash",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null,
+        "cost": 2,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 8,
+            "preview": 11,
+            "value": 11,
+            "vs": [
+              11,
+              11,
+              11
+            ]
+          },
+          "VulnerablePower": {
+            "base": 2,
+            "preview": 2
+          }
+        }
+      }
+    ],
+    "enemies": [
+      {
+        "index": 0,
+        "combatId": 1,
+        "id": "MONSTER.KIN_FOLLOWER",
+        "name": "loc:Kin Follower",
+        "hp": 59,
+        "maxHp": 59,
+        "block": 0,
+        "hittable": true,
+        "move": "QUICK_SLASH_MOVE",
+        "powers": [
+          {
+            "id": "POWER.MINION_POWER",
+            "name": "loc:Minion",
+            "amount": 1,
+            "type": "Buff"
+          },
+          {
+            "id": "POWER.STRENGTH_POWER",
+            "name": "loc:Strength",
+            "amount": 4,
+            "type": "Buff"
+          }
+        ],
+        "intents": [
+          {
+            "type": "Attack",
+            "kind": "SingleAttackIntent",
+            "damage": 9,
+            "hits": 1,
+            "total": 9
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "combatId": 2,
+        "id": "MONSTER.KIN_FOLLOWER",
+        "name": "loc:Kin Follower",
+        "hp": 58,
+        "maxHp": 58,
+        "block": 0,
+        "hittable": true,
+        "move": "BOOMERANG_MOVE",
+        "powers": [
+          {
+            "id": "POWER.MINION_POWER",
+            "name": "loc:Minion",
+            "amount": 1,
+            "type": "Buff"
+          },
+          {
+            "id": "POWER.STRENGTH_POWER",
+            "name": "loc:Strength",
+            "amount": 2,
+            "type": "Buff"
+          }
+        ],
+        "intents": [
+          {
+            "type": "Attack",
+            "kind": "MultiAttackIntent",
+            "damage": 4,
+            "hits": 2,
+            "total": 8
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "combatId": 3,
+        "id": "MONSTER.KIN_PRIEST",
+        "name": "loc:Kin Priest",
+        "hp": 37,
+        "maxHp": 190,
+        "block": 0,
+        "hittable": true,
+        "move": "ORB_OF_FRAILTY_MOVE",
+        "powers": [
+          {
+            "id": "POWER.STRENGTH_POWER",
+            "name": "loc:Strength",
+            "amount": 2,
+            "type": "Buff"
+          }
+        ],
+        "intents": [
+          {
+            "type": "Attack",
+            "kind": "SingleAttackIntent",
+            "damage": 10,
+            "hits": 1,
+            "total": 10
+          },
+          {
+            "type": "Debuff",
+            "kind": "DebuffIntent"
+          }
+        ]
+      }
+    ]
+  },
+  "screenType": "combat",
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": "loc:Ironclad",
+    "act": 1,
+    "floor": 17,
+    "totalFloor": 17,
+    "ascension": 6,
+    "room": "Boss",
+    "hp": 7,
+    "maxHp": 80,
+    "gold": 184,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "loc:Bash",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.ASCENDERS_BANE",
+        "name": "loc:Ascender's Bane",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.TWIN_STRIKE",
+        "name": "loc:Twin Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.PERFECTED_STRIKE",
+        "name": "loc:Perfected Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.FLAME_BARRIER",
+        "name": "loc:Flame Barrier",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Skill",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.TREMBLE",
+        "name": "loc:Tremble",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.OFFERING",
+        "name": "loc:Offering",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Skill",
+        "rarity": "Rare",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.INFLAME",
+        "name": "loc:Inflame",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Power",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.PERFECTED_STRIKE",
+        "name": "loc:Perfected Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.GUILTY",
+        "name": "loc:Guilty",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD",
+        "name": "loc:Burning Blood"
+      },
+      {
+        "id": "RELIC.NEW_LEAF",
+        "name": "loc:New Leaf"
+      },
+      {
+        "id": "RELIC.SWORD_OF_STONE",
+        "name": "loc:Sword of Stone"
+      },
+      {
+        "id": "RELIC.ART_OF_WAR",
+        "name": "loc:Art of War"
+      },
+      {
+        "id": "RELIC.NUNCHAKU",
+        "name": "loc:Nunchaku"
+      }
+    ],
+    "potions": [],
+    "potionSlots": 2
+  },
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 1
+}

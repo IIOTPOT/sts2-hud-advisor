@@ -1,0 +1,25 @@
+{
+  "note": "Synthetic card texts for OCR tests, written for this project. They are not the texts of the game.",
+  "cards": {
+    "ANGER": "Deal {Damage:diff()} damage.\nAdd another copy of the same card to your discards.",
+    "BLOOD_WALL": "Lose {HpLoss:diff()} HP.\nGain {Block:diff()} Block.",
+    "BLUDGEON": "Deal {Damage:diff()} damage.",
+    "BREAKTHROUGH": "Lose {HpLoss:diff()} HP.\nDeal {Damage:diff()} damage to ALL enemies.",
+    "BURST": "The following Skill happens twice.",
+    "CLOAK_OF_STARS": "Gain {Block:diff()} Block.",
+    "COLLISION_COURSE": "Deal {Damage:diff()} damage.\nPuts one Debris among the held cards.",
+    "DAGGER_THROW": "Deal {Damage:diff()} damage.\nDraw {Cards:diff()}, then discard {Cards:diff()}.",
+    "DEVASTATE": "Deal {Damage:diff()} damage.",
+    "EVIL_EYE": "Gain {Block:diff()} Block.\nAfter an Exhausted card the same Block comes twice.",
+    "FOOTWORK": "Gain {DexterityPower:diff()} Dexterity.",
+    "INFLAME": "Gain {StrengthPower:diff()} Strength.",
+    "PREDATOR": "Deal {Damage:diff()} damage.\nBrings {Cards:diff()} cards the turn after.",
+    "PREPARED": "Draw {Cards:diff()}, then discard {Cards:diff()}.",
+    "PYRE": "Every turn begins with extra {Energy:energyIcons()}.",
+    "RAGE": "This turn each Attack also gives {Power:diff()} Block.",
+    "RESONANCE": "Gain {StrengthPower:diff()} Strength.\nEvery enemy has {StrengthPower:diff()} Strength less.",
+    "SETUP_STRIKE": "Deal {Damage:diff()} damage.\nGain {StrengthPower:diff()} Strength this turn.",
+    "THUNDERCLAP": "Hits ALL enemies for {Damage:diff()} damage and adds {VulnerablePower:diff()} Vulnerable.",
+    "TREMBLE": "Apply {VulnerablePower:diff()} Vulnerable."
+  }
+}

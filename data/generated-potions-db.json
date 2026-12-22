@@ -1,0 +1,726 @@
+{
+  "generatedAt": "2026-12-22T09:12:18.828Z",
+  "source": {
+    "gameVersion": "v0.111.1",
+    "potions": 65,
+    "extractedStringsAt": "2026-12-22T09:12:18.790Z",
+    "assemblyExtractedAt": "2026-12-19T13:11:32Z",
+    "release": {
+      "commit": "cc1f9462",
+      "version": "v0.111.1",
+      "date": "2026-11-13T12:26:17-08:00",
+      "branch": "v0.111.1",
+      "main_assembly_hash": 491555337
+    }
+  },
+  "potions": [
+    {
+      "id": "POTION.AMBERGRIS",
+      "key": "AMBERGRIS",
+      "name": "Ambergris",
+      "tags": [
+        "heal",
+        "hp"
+      ],
+      "textSignals": [
+        "heal",
+        "maxhp"
+      ],
+      "assemblyType": "Ambergris"
+    },
+    {
+      "id": "POTION.ASHWATER",
+      "key": "ASHWATER",
+      "name": "Ashwater",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "Ashwater"
+    },
+    {
+      "id": "POTION.ATTACK_POTION",
+      "key": "ATTACK_POTION",
+      "name": "Attack Potion",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "AttackPotion"
+    },
+    {
+      "id": "POTION.BEETLE_JUICE",
+      "key": "BEETLE_JUICE",
+      "name": "Beetle Juice",
+      "tags": [
+        "damage"
+      ],
+      "textSignals": [],
+      "assemblyType": "BeetleJuice"
+    },
+    {
+      "id": "POTION.BLESSING_OF_THE_FORGE",
+      "key": "BLESSING_OF_THE_FORGE",
+      "name": "Blessing of the Forge",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "BlessingOfTheForge"
+    },
+    {
+      "id": "POTION.BLOCK_POTION",
+      "key": "BLOCK_POTION",
+      "name": "Block Potion",
+      "tags": [
+        "block"
+      ],
+      "textSignals": [
+        "block"
+      ],
+      "assemblyType": "BlockPotion"
+    },
+    {
+      "id": "POTION.BLOOD_POTION",
+      "key": "BLOOD_POTION",
+      "name": "Blood Potion",
+      "tags": [
+        "heal",
+        "hp"
+      ],
+      "textSignals": [
+        "heal",
+        "maxhp"
+      ],
+      "assemblyType": "BloodPotion"
+    },
+    {
+      "id": "POTION.BONE_BREW",
+      "key": "BONE_BREW",
+      "name": "Bone Brew",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "BoneBrew"
+    },
+    {
+      "id": "POTION.BOTTLED_POTENTIAL",
+      "key": "BOTTLED_POTENTIAL",
+      "name": "Bottled Potential",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "BottledPotential"
+    },
+    {
+      "id": "POTION.CLARITY",
+      "key": "CLARITY",
+      "name": "Clarity Extract",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "Clarity"
+    },
+    {
+      "id": "POTION.COLORLESS_POTION",
+      "key": "COLORLESS_POTION",
+      "name": "Colorless Potion",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "ColorlessPotion"
+    },
+    {
+      "id": "POTION.COSMIC_CONCOCTION",
+      "key": "COSMIC_CONCOCTION",
+      "name": "Cosmic Concoction",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "CosmicConcoction"
+    },
+    {
+      "id": "POTION.CUNNING_POTION",
+      "key": "CUNNING_POTION",
+      "name": "Cunning Potion",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "CunningPotion"
+    },
+    {
+      "id": "POTION.CURE_ALL",
+      "key": "CURE_ALL",
+      "name": "Cure All",
+      "tags": [
+        "energy",
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "CureAll"
+    },
+    {
+      "id": "POTION.DEPRECATED_POTION",
+      "key": "DEPRECATED_POTION",
+      "name": "Deprecated Potion",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "DeprecatedPotion"
+    },
+    {
+      "id": "POTION.DEXTERITY_POTION",
+      "key": "DEXTERITY_POTION",
+      "name": "Dexterity Potion",
+      "tags": [
+        "dexterity"
+      ],
+      "textSignals": [
+        "buff"
+      ],
+      "assemblyType": "DexterityPotion"
+    },
+    {
+      "id": "POTION.DISTILLED_CHAOS",
+      "key": "DISTILLED_CHAOS",
+      "name": "Distilled Chaos",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "DistilledChaos"
+    },
+    {
+      "id": "POTION.DROPLET_OF_PRECOGNITION",
+      "key": "DROPLET_OF_PRECOGNITION",
+      "name": "Droplet of Precognition",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "DropletOfPrecognition"
+    },
+    {
+      "id": "POTION.DUPLICATOR",
+      "key": "DUPLICATOR",
+      "name": "Duplicator",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "Duplicator"
+    },
+    {
+      "id": "POTION.ENERGY_POTION",
+      "key": "ENERGY_POTION",
+      "name": "Energy Potion",
+      "tags": [
+        "energy"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "EnergyPotion"
+    },
+    {
+      "id": "POTION.ENTROPIC_BREW",
+      "key": "ENTROPIC_BREW",
+      "name": "Entropic Brew",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "EntropicBrew"
+    },
+    {
+      "id": "POTION.ESSENCE_OF_DARKNESS",
+      "key": "ESSENCE_OF_DARKNESS",
+      "name": "Essence of Darkness",
+      "tags": [],
+      "textSignals": [
+        "buff"
+      ],
+      "assemblyType": "EssenceOfDarkness"
+    },
+    {
+      "id": "POTION.EXPLOSIVE_AMPOULE",
+      "key": "EXPLOSIVE_AMPOULE",
+      "name": "Explosive Ampoule",
+      "tags": [
+        "damage"
+      ],
+      "textSignals": [
+        "damage"
+      ],
+      "assemblyType": "ExplosiveAmpoule"
+    },
+    {
+      "id": "POTION.FAIRY_IN_A_BOTTLE",
+      "key": "FAIRY_IN_A_BOTTLE",
+      "name": "Fairy in a Bottle",
+      "tags": [
+        "heal",
+        "hp"
+      ],
+      "textSignals": [
+        "heal",
+        "maxhp"
+      ],
+      "assemblyType": "FairyInABottle"
+    },
+    {
+      "id": "POTION.FIRE_POTION",
+      "key": "FIRE_POTION",
+      "name": "Fire Potion",
+      "tags": [
+        "damage"
+      ],
+      "textSignals": [
+        "damage"
+      ],
+      "assemblyType": "FirePotion"
+    },
+    {
+      "id": "POTION.FLEX_POTION",
+      "key": "FLEX_POTION",
+      "name": "Flex Potion",
+      "tags": [
+        "strength"
+      ],
+      "textSignals": [
+        "debuff",
+        "buff",
+        "weakensAttack"
+      ],
+      "assemblyType": "FlexPotion"
+    },
+    {
+      "id": "POTION.FOCUS_POTION",
+      "key": "FOCUS_POTION",
+      "name": "Focus Potion",
+      "tags": [],
+      "textSignals": [
+        "buff"
+      ],
+      "assemblyType": "FocusPotion"
+    },
+    {
+      "id": "POTION.FORTIFIER",
+      "key": "FORTIFIER",
+      "name": "Fortifier",
+      "tags": [
+        "block"
+      ],
+      "textSignals": [
+        "block"
+      ],
+      "assemblyType": "Fortifier"
+    },
+    {
+      "id": "POTION.FOUL_POTION",
+      "key": "FOUL_POTION",
+      "name": "Foul Potion",
+      "tags": [
+        "damage"
+      ],
+      "textSignals": [
+        "damage",
+        "tempo"
+      ],
+      "assemblyType": "FoulPotion"
+    },
+    {
+      "id": "POTION.FRUIT_JUICE",
+      "key": "FRUIT_JUICE",
+      "name": "Fruit Juice",
+      "tags": [
+        "hp"
+      ],
+      "textSignals": [
+        "maxhp"
+      ],
+      "assemblyType": "FruitJuice"
+    },
+    {
+      "id": "POTION.FYSH_OIL",
+      "key": "FYSH_OIL",
+      "name": "Fysh Oil",
+      "tags": [
+        "strength",
+        "dexterity"
+      ],
+      "textSignals": [
+        "buff"
+      ],
+      "assemblyType": "FyshOil"
+    },
+    {
+      "id": "POTION.GAMBLERS_BREW",
+      "key": "GAMBLERS_BREW",
+      "name": "Gambler's Brew",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "GamblersBrew"
+    },
+    {
+      "id": "POTION.GHOST_IN_A_JAR",
+      "key": "GHOST_IN_A_JAR",
+      "name": "Ghost in a Jar",
+      "tags": [],
+      "textSignals": [
+        "block"
+      ],
+      "assemblyType": "GhostInAJar"
+    },
+    {
+      "id": "POTION.GIGANTIFICATION_POTION",
+      "key": "GIGANTIFICATION_POTION",
+      "name": "Gigantification Potion",
+      "tags": [
+        "damage"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "GigantificationPotion"
+    },
+    {
+      "id": "POTION.GLOWWATER_POTION",
+      "key": "GLOWWATER_POTION",
+      "name": "Glowwater Potion",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "GlowwaterPotion"
+    },
+    {
+      "id": "POTION.HEART_OF_IRON",
+      "key": "HEART_OF_IRON",
+      "name": "Heart of Iron",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "HeartOfIron"
+    },
+    {
+      "id": "POTION.KINGS_COURAGE",
+      "key": "KINGS_COURAGE",
+      "name": "King's Courage",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "KingsCourage"
+    },
+    {
+      "id": "POTION.LIQUID_BRONZE",
+      "key": "LIQUID_BRONZE",
+      "name": "Liquid Bronze",
+      "tags": [],
+      "textSignals": [
+        "block"
+      ],
+      "assemblyType": "LiquidBronze"
+    },
+    {
+      "id": "POTION.LIQUID_MEMORIES",
+      "key": "LIQUID_MEMORIES",
+      "name": "Liquid Memories",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "LiquidMemories"
+    },
+    {
+      "id": "POTION.LUCKY_TONIC",
+      "key": "LUCKY_TONIC",
+      "name": "Lucky Tonic",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "LuckyTonic"
+    },
+    {
+      "id": "POTION.MAZALETHS_GIFT",
+      "key": "MAZALETHS_GIFT",
+      "name": "Mazaleth's Gift",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "MazalethsGift"
+    },
+    {
+      "id": "POTION.OROBIC_ACID",
+      "key": "OROBIC_ACID",
+      "name": "Orobic Acid",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "OrobicAcid"
+    },
+    {
+      "id": "POTION.POISON_POTION",
+      "key": "POISON_POTION",
+      "name": "Poison Potion",
+      "tags": [
+        "poison"
+      ],
+      "textSignals": [
+        "damage"
+      ],
+      "assemblyType": "PoisonPotion"
+    },
+    {
+      "id": "POTION.POT_OF_GHOULS",
+      "key": "POT_OF_GHOULS",
+      "name": "Pot of Ghouls",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "PotOfGhouls"
+    },
+    {
+      "id": "POTION.POTION_OF_BINDING",
+      "key": "POTION_OF_BINDING",
+      "name": "Potion of Binding",
+      "tags": [
+        "vulnerable",
+        "weak"
+      ],
+      "textSignals": [
+        "debuff",
+        "weakensAttack"
+      ],
+      "assemblyType": "PotionOfBinding"
+    },
+    {
+      "id": "POTION.POTION_OF_CAPACITY",
+      "key": "POTION_OF_CAPACITY",
+      "name": "Potion of Capacity",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "PotionOfCapacity"
+    },
+    {
+      "id": "POTION.POTION_OF_DOOM",
+      "key": "POTION_OF_DOOM",
+      "name": "Potion of Doom",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "PotionOfDoom"
+    },
+    {
+      "id": "POTION.POTION_SHAPED_ROCK",
+      "key": "POTION_SHAPED_ROCK",
+      "name": "Potion-Shaped Rock",
+      "tags": [
+        "damage"
+      ],
+      "textSignals": [
+        "damage"
+      ],
+      "assemblyType": "PotionShapedRock"
+    },
+    {
+      "id": "POTION.POWDERED_DEMISE",
+      "key": "POWDERED_DEMISE",
+      "name": "Powdered Demise",
+      "tags": [
+        "hp"
+      ],
+      "textSignals": [],
+      "assemblyType": "PowderedDemise"
+    },
+    {
+      "id": "POTION.POWER_POTION",
+      "key": "POWER_POTION",
+      "name": "Power Potion",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "PowerPotion"
+    },
+    {
+      "id": "POTION.RADIANT_TINCTURE",
+      "key": "RADIANT_TINCTURE",
+      "name": "Radiant Tincture",
+      "tags": [
+        "energy"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "RadiantTincture"
+    },
+    {
+      "id": "POTION.REGEN_POTION",
+      "key": "REGEN_POTION",
+      "name": "Regen Potion",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "RegenPotion"
+    },
+    {
+      "id": "POTION.SHACKLING_POTION",
+      "key": "SHACKLING_POTION",
+      "name": "Shackling Potion",
+      "tags": [
+        "strength"
+      ],
+      "textSignals": [
+        "debuff",
+        "buff",
+        "weakensAttack"
+      ],
+      "assemblyType": "ShacklingPotion"
+    },
+    {
+      "id": "POTION.SHIP_IN_A_BOTTLE",
+      "key": "SHIP_IN_A_BOTTLE",
+      "name": "Ship in a Bottle",
+      "tags": [
+        "block"
+      ],
+      "textSignals": [
+        "block"
+      ],
+      "assemblyType": "ShipInABottle"
+    },
+    {
+      "id": "POTION.SKILL_POTION",
+      "key": "SKILL_POTION",
+      "name": "Skill Potion",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "SkillPotion"
+    },
+    {
+      "id": "POTION.SNECKO_OIL",
+      "key": "SNECKO_OIL",
+      "name": "Snecko Oil",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "SneckoOil"
+    },
+    {
+      "id": "POTION.SOLDIERS_STEW",
+      "key": "SOLDIERS_STEW",
+      "name": "Soldier's Stew",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "SoldiersStew"
+    },
+    {
+      "id": "POTION.SPEED_POTION",
+      "key": "SPEED_POTION",
+      "name": "Speed Potion",
+      "tags": [
+        "dexterity"
+      ],
+      "textSignals": [
+        "buff"
+      ],
+      "assemblyType": "SpeedPotion"
+    },
+    {
+      "id": "POTION.STABLE_SERUM",
+      "key": "STABLE_SERUM",
+      "name": "Stable Serum",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "StableSerum"
+    },
+    {
+      "id": "POTION.STAR_POTION",
+      "key": "STAR_POTION",
+      "name": "Star Potion",
+      "tags": [],
+      "textSignals": [],
+      "assemblyType": "StarPotion"
+    },
+    {
+      "id": "POTION.STRENGTH_POTION",
+      "key": "STRENGTH_POTION",
+      "name": "Strength Potion",
+      "tags": [
+        "strength"
+      ],
+      "textSignals": [
+        "buff"
+      ],
+      "assemblyType": "StrengthPotion"
+    },
+    {
+      "id": "POTION.SWIFT_POTION",
+      "key": "SWIFT_POTION",
+      "name": "Swift Potion",
+      "tags": [
+        "draw"
+      ],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "SwiftPotion"
+    },
+    {
+      "id": "POTION.TOUCH_OF_INSANITY",
+      "key": "TOUCH_OF_INSANITY",
+      "name": "Touch of Insanity",
+      "tags": [],
+      "textSignals": [
+        "tempo"
+      ],
+      "assemblyType": "TouchOfInsanity"
+    },
+    {
+      "id": "POTION.VULNERABLE_POTION",
+      "key": "VULNERABLE_POTION",
+      "name": "Vulnerable Potion",
+      "tags": [
+        "vulnerable"
+      ],
+      "textSignals": [
+        "debuff"
+      ],
+      "assemblyType": "VulnerablePotion"
+    },
+    {
+      "id": "POTION.WEAK_POTION",
+      "key": "WEAK_POTION",
+      "name": "Weak Potion",
+      "tags": [
+        "weak"
+      ],
+      "textSignals": [
+        "debuff",
+        "weakensAttack"
+      ],
+      "assemblyType": "WeakPotion"
+    }
+  ]
+}

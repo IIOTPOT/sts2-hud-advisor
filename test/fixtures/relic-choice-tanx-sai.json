@@ -1,0 +1,202 @@
+{
+  "notes": "P0 relic_choice: Tanx ancient screen → scoreRelicChoice → «Возьми Sai (block:low)»",
+  "ocrInput": {
+    "fullOcr": {
+      "text": "\n      Khimera King\n      GROW STRONGER\n      USE THIS WEAPON\n      Sai\n      Claws\n      Throwing Axe\n    ",
+      "confidence": 90,
+      "lines": [
+        {
+          "text": "",
+          "conf": 90,
+          "top": 0,
+          "left": 0
+        },
+        {
+          "text": "      Khimera King",
+          "conf": 90,
+          "top": 24,
+          "left": 0
+        },
+        {
+          "text": "      GROW STRONGER",
+          "conf": 90,
+          "top": 48,
+          "left": 0
+        },
+        {
+          "text": "      USE THIS WEAPON",
+          "conf": 90,
+          "top": 72,
+          "left": 0
+        },
+        {
+          "text": "      Sai",
+          "conf": 90,
+          "top": 96,
+          "left": 0
+        },
+        {
+          "text": "      Claws",
+          "conf": 90,
+          "top": 120,
+          "left": 0
+        },
+        {
+          "text": "      Throwing Axe",
+          "conf": 90,
+          "top": 144,
+          "left": 0
+        },
+        {
+          "text": "    ",
+          "conf": 90,
+          "top": 168,
+          "left": 0
+        }
+      ],
+      "words": []
+    },
+    "state": {
+      "character": "Ironclad",
+      "act": 1,
+      "deck": [
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Strike",
+        "Bash",
+        "Anger",
+        "Thunderclap"
+      ],
+      "relics": [
+        "Burning Blood"
+      ]
+    }
+  },
+  "expected": {
+    "screenType": "relic_choice",
+    "confidence": 64,
+    "advice": {
+      "recommendation": "Возьми Sai",
+      "detail": "Sai: тир S. Sai: подходит под текущий забег (block:low).",
+      "pick": "Sai",
+      "ranked": [
+        {
+          "relic": {
+            "name": "Sai",
+            "key": "SAI"
+          },
+          "name": "Sai",
+          "score": 9.2,
+          "tier": "S",
+          "reasons": [
+            "Sai: подходит под текущий забег (block:low)"
+          ]
+        },
+        {
+          "relic": {
+            "name": "Throwing Axe",
+            "key": "THROWING_AXE"
+          },
+          "name": "Throwing Axe",
+          "score": 8,
+          "tier": "A",
+          "reasons": [
+            "Throwing Axe: первая карта каждого боя играется дважды, мощно при сильном опенере."
+          ]
+        },
+        {
+          "relic": {
+            "name": "Claws",
+            "key": "CLAWS"
+          },
+          "name": "Claws",
+          "score": 6,
+          "tier": "B",
+          "reasons": [
+            "Claws: подходит под текущий забег (char:Ironclad)",
+            "Claws: слабее в текущем забеге (deck:lean)"
+          ]
+        }
+      ],
+      "skipReasons": [],
+      "confidence": 78
+    },
+    "detectedCards": [
+      {
+        "id": "CARD.CLAW",
+        "name": "Claw",
+        "type": "Attack",
+        "class": "Unknown",
+        "confidence": 80,
+        "source": {
+          "gameVersion": "v0.111.1",
+          "extractedAt": "2026-12-22T09:12:18.790Z",
+          "assemblyExtractedAt": "2026-12-19T13:11:38Z"
+        },
+        "slotIndex": null,
+        "matchedText": null
+      }
+    ],
+    "detectedEvent": null,
+    "observed": {
+      "hp": null,
+      "maxHp": null,
+      "gold": null,
+      "floor": null
+    },
+    "ocrText": "\n      Khimera King\n      GROW STRONGER\n      USE THIS WEAPON\n      Sai\n      Claws\n      Throwing Axe\n    ",
+    "ocrLines": [
+      {
+        "text": "",
+        "conf": 90,
+        "top": 0,
+        "left": 0
+      },
+      {
+        "text": "      Khimera King",
+        "conf": 90,
+        "top": 24,
+        "left": 0
+      },
+      {
+        "text": "      GROW STRONGER",
+        "conf": 90,
+        "top": 48,
+        "left": 0
+      },
+      {
+        "text": "      USE THIS WEAPON",
+        "conf": 90,
+        "top": 72,
+        "left": 0
+      },
+      {
+        "text": "      Sai",
+        "conf": 90,
+        "top": 96,
+        "left": 0
+      },
+      {
+        "text": "      Claws",
+        "conf": 90,
+        "top": 120,
+        "left": 0
+      },
+      {
+        "text": "      Throwing Axe",
+        "conf": 90,
+        "top": 144,
+        "left": 0
+      },
+      {
+        "text": "    ",
+        "conf": 90,
+        "top": 168,
+        "left": 0
+      }
+    ],
+    "rewardOcr": null
+  }
+}

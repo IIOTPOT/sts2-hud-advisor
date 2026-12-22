@@ -1,0 +1,90 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- User-specific paths (game install, godot bin). Copy local.props.example -> local.props. -->
+  <Import Project="local.props" Condition="Exists('local.props')" />
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+
+    <ModName>StsHudBridge</ModName>
+    <ModDisplayName>STS2 HUD Bridge</ModDisplayName>
+    <ModAuthor>STS2 Local HUD Advisor</ModAuthor>
+    <ModVersion>0.3.17</ModVersion>
+    <MinGameVersion>0.111.1</MinGameVersion>
+    <AssemblyName>$(ModName)</AssemblyName>
+    <Version>$(ModVersion)</Version>
+
+    <!-- macOS Apple Silicon defaults; override in local.props if needed. -->
+    <STS2GamePath Condition="'$(STS2GamePath)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents</STS2GamePath>
+    <GameDataDir Condition="'$(GameDataDir)' == ''">$(STS2GamePath)/Resources/data_sts2_macos_arm64</GameDataDir>
+    <ModsOutputDir Condition="'$(ModsOutputDir)' == ''">$(STS2GamePath)/MacOS/mods/$(ModName)</ModsOutputDir>
+    <GodotExePath Condition="'$(GodotExePath)' == ''">$(MSBuildProjectDirectory)/../tools/Godot_mono.app/Contents/MacOS/Godot</GodotExePath>
+    <PackProject>$(MSBuildProjectDirectory)/pack</PackProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="GodotSharp"><HintPath>$(GameDataDir)/GodotSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="sts2"><HintPath>$(GameDataDir)/sts2.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- pack/project.godot for the .pck export -->
+  <Target Name="GenProjectGodot" BeforeTargets="BeforeBuild">
+    <MakeDir Directories="$(PackProject)" />
+    <PropertyGroup>
+      <ProjectGodot>config_version=5
+
+[application]
+config/name=&quot;$(ModName)&quot;
+config/features=PackedStringArray(&quot;4.5&quot;, &quot;Forward Plus&quot;)
+
+[dotnet]
+project/assembly_name=&quot;$(ModName)&quot;
+</ProjectGodot>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(PackProject)/project.godot" Lines="$(ProjectGodot)" Overwrite="true" Encoding="UTF-8" />
+  </Target>
+
+  <!-- mod_manifest.json packed into the .pck -->
+  <Target Name="GenPackManifest" BeforeTargets="BeforeBuild">
+    <PropertyGroup>
+      <PackManifest>{ &quot;pck_name&quot;: &quot;$(ModName)&quot;, &quot;name&quot;: &quot;$(ModDisplayName)&quot;, &quot;author&quot;: &quot;$(ModAuthor)&quot;, &quot;version&quot;: &quot;$(ModVersion)&quot; }</PackManifest>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(PackProject)/mod_manifest.json" Lines="$(PackManifest)" Overwrite="true" Encoding="UTF-8" />
+  </Target>
+
+  <!-- loader manifest (json next to dll/pck in /mods) -->
+  <Target Name="GenLoaderManifest" BeforeTargets="BeforeBuild">
+    <PropertyGroup>
+      <LoaderManifest>{
+  &quot;id&quot;: &quot;$(ModName)&quot;,
+  &quot;name&quot;: &quot;$(ModDisplayName)&quot;,
+  &quot;author&quot;: &quot;$(ModAuthor)&quot;,
+  &quot;description&quot;: &quot;Read-only state exporter for the local HUD advisor (no game control / no save writes).&quot;,
+  &quot;version&quot;: &quot;$(ModVersion)&quot;,
+  &quot;has_pck&quot;: false,
+  &quot;has_dll&quot;: true,
+  &quot;dependencies&quot;: [],
+  &quot;affects_gameplay&quot;: false,
+  &quot;min_game_version&quot;: &quot;$(MinGameVersion)&quot;
+}</LoaderManifest>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(MSBuildProjectDirectory)/$(ModName).json" Lines="$(LoaderManifest)" Overwrite="true" Encoding="us-ascii" />
+  </Target>
+
+  <!-- install: copy dll + loader manifest to mods/ (code-only mod: has_pck=false, no Godot needed).
+       If the loader turns out to require a .pck, set BuildPck=true and provide pack/export_presets.cfg. -->
+  <Target Name="InstallMod" AfterTargets="Build" Condition="'$(SkipInstall)' != 'true'">
+    <MakeDir Directories="$(ModsOutputDir)" />
+    <!-- Atomic replace: write a temp file next to the target, then rename over it. A running game keeps
+         its already-loaded dll (the old inode); the new one is picked up on the next game start. -->
+    <Copy SourceFiles="$(TargetDir)$(ModName).dll" DestinationFiles="$(ModsOutputDir)/.$(ModName).dll.tmp" />
+    <Exec Command="mv -f &quot;$(ModsOutputDir)/.$(ModName).dll.tmp&quot; &quot;$(ModsOutputDir)/$(ModName).dll&quot;" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/$(ModName).json" DestinationFiles="$(ModsOutputDir)/.$(ModName).json.tmp" />
+    <Exec Command="mv -f &quot;$(ModsOutputDir)/.$(ModName).json.tmp&quot; &quot;$(ModsOutputDir)/$(ModName).json&quot;" />
+    <Exec Condition="'$(BuildPck)' == 'true'"
+          Command="&quot;$(GodotExePath)&quot; --headless --path &quot;$(PackProject)&quot; --export-pack &quot;macOS&quot; &quot;$(ModsOutputDir)/$(ModName).pck&quot;"
+          ContinueOnError="true" />
+  </Target>
+</Project>

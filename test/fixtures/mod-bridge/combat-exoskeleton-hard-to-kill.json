@@ -1,0 +1,404 @@
+{
+  "schema": "sts-hud-bridge/0.3",
+  "mod": {
+    "id": "StsHudBridge",
+    "version": "0.3.0"
+  },
+  "affects_gameplay": false,
+  "inRun": true,
+  "screen": "NCombatRoom",
+  "combat": {
+    "turn": 3,
+    "round": 3,
+    "side": "Player",
+    "phase": "Play",
+    "energy": 3,
+    "maxEnergy": 3,
+    "stars": 0,
+    "player": {
+      "hp": 53,
+      "maxHp": 80,
+      "block": 0,
+      "powers": [
+        {
+          "id": "POWER.STRENGTH_POWER",
+          "name": "loc:Strength",
+          "amount": 3,
+          "type": "Buff"
+        }
+      ]
+    },
+    "drawPile": 9,
+    "discardPile": 0,
+    "exhaustPile": 3,
+    "hand": [
+      {
+        "id": "CARD.PERFECTED_STRIKE",
+        "name": "loc:Perfected Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null,
+        "cost": 2,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "CalculationBase": {
+            "base": 6,
+            "preview": 6
+          },
+          "ExtraDamage": {
+            "base": 2,
+            "preview": 2
+          },
+          "CalculatedDamage": {
+            "base": 6,
+            "preview": 23
+          }
+        }
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null,
+        "cost": 1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 6,
+            "preview": 9,
+            "value": 9,
+            "vs": [
+              9
+            ]
+          }
+        }
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null,
+        "cost": 1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "Damage": {
+            "base": 6,
+            "preview": 9,
+            "value": 9,
+            "vs": [
+              9
+            ]
+          }
+        }
+      },
+      {
+        "id": "CARD.GUILTY",
+        "name": "loc:Guilty",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null,
+        "cost": -1,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": false,
+        "target": "None",
+        "keywords": [
+          "Unplayable"
+        ],
+        "vars": {
+          "Combats": {
+            "base": 3,
+            "preview": 3
+          }
+        }
+      },
+      {
+        "id": "CARD.PERFECTED_STRIKE",
+        "name": "loc:Perfected Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null,
+        "cost": 2,
+        "costsX": false,
+        "starCost": null,
+        "canPlay": true,
+        "target": "AnyEnemy",
+        "keywords": [],
+        "vars": {
+          "CalculationBase": {
+            "base": 6,
+            "preview": 6
+          },
+          "ExtraDamage": {
+            "base": 2,
+            "preview": 2
+          },
+          "CalculatedDamage": {
+            "base": 6,
+            "preview": 23
+          }
+        }
+      }
+    ],
+    "enemies": [
+      {
+        "index": 0,
+        "combatId": 1,
+        "id": "MONSTER.EXOSKELETON",
+        "name": "loc:Exoskeleton",
+        "hp": 22,
+        "maxHp": 28,
+        "block": 0,
+        "hittable": true,
+        "move": "ENRAGE_MOVE",
+        "powers": [
+          {
+            "id": "POWER.HARD_TO_KILL_POWER",
+            "name": "loc:Hard to Kill",
+            "amount": 9,
+            "type": "Buff"
+          }
+        ],
+        "intents": [
+          {
+            "type": "Buff",
+            "kind": "BuffIntent"
+          }
+        ]
+      }
+    ]
+  },
+  "screenType": "combat",
+  "run": {
+    "characterId": "CHARACTER.IRONCLAD",
+    "character": "loc:Ironclad",
+    "act": 2,
+    "floor": 3,
+    "totalFloor": 20,
+    "ascension": 6,
+    "room": "Monster",
+    "hp": 53,
+    "maxHp": 80,
+    "gold": 271,
+    "maxEnergy": 3,
+    "deck": [
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STRIKE_IRONCLAD",
+        "name": "loc:Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.DEFEND_IRONCLAD",
+        "name": "loc:Defend",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.BASH",
+        "name": "loc:Bash",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Basic",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.ASCENDERS_BANE",
+        "name": "loc:Ascender's Bane",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.TWIN_STRIKE",
+        "name": "loc:Twin Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.PERFECTED_STRIKE",
+        "name": "loc:Perfected Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.FLAME_BARRIER",
+        "name": "loc:Flame Barrier",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Skill",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.TREMBLE",
+        "name": "loc:Tremble",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.OFFERING",
+        "name": "loc:Offering",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Skill",
+        "rarity": "Rare",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.INFLAME",
+        "name": "loc:Inflame",
+        "upgraded": true,
+        "upgrades": 1,
+        "type": "Power",
+        "rarity": "Uncommon",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.PERFECTED_STRIKE",
+        "name": "loc:Perfected Strike",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Attack",
+        "rarity": "Common",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.GUILTY",
+        "name": "loc:Guilty",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Curse",
+        "rarity": "Curse",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.STOKE",
+        "name": "loc:Stoke",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Skill",
+        "rarity": "Rare",
+        "enchantment": null
+      },
+      {
+        "id": "CARD.CRUELTY",
+        "name": "loc:Cruelty",
+        "upgraded": false,
+        "upgrades": 0,
+        "type": "Power",
+        "rarity": "Uncommon",
+        "enchantment": null
+      }
+    ],
+    "relics": [
+      {
+        "id": "RELIC.BURNING_BLOOD",
+        "name": "loc:Burning Blood"
+      },
+      {
+        "id": "RELIC.NEW_LEAF",
+        "name": "loc:New Leaf"
+      },
+      {
+        "id": "RELIC.SWORD_OF_STONE",
+        "name": "loc:Sword of Stone"
+      },
+      {
+        "id": "RELIC.ART_OF_WAR",
+        "name": "loc:Art of War"
+      },
+      {
+        "id": "RELIC.NUNCHAKU",
+        "name": "loc:Nunchaku"
+      },
+      {
+        "id": "RELIC.RADIANT_PEARL",
+        "name": "loc:Radiant Pearl"
+      }
+    ],
+    "potions": [
+      {
+        "id": "POTION.EXPLOSIVE_AMPOULE",
+        "name": "loc:Explosive Ampoule"
+      },
+      {
+        "id": "POTION.ASHWATER",
+        "name": "loc:Ashwater"
+      }
+    ],
+    "potionSlots": 2
+  },
+  "debug": [],
+  "ts": 1797700000000,
+  "seq": 1
+}
