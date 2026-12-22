@@ -1100,7 +1100,12 @@ function buildEnemyInit(e) {
     };
 }
 
+// Сколько раз считали simulate — мера объёма перебора: одна на любой машине, в отличие от времени (для тестов).
+let simulationRuns = 0;
+const simulationCount = () => simulationRuns;
+
 function simulate(cards, enemies, player, priorityOrder, startTarget, hand = []) {
+  simulationRuns += 1;
   const st = enemies.map((e) => ({ ...enemyInit(e) }));
   // Surrounded: куда смотрит игрок; краб за спиной бьёт ×1,5, цель карты разворачивает.
   const surround = asArray(player.powers).find((p) => /SURROUNDED/i.test(String(p.id || "")));
@@ -5643,4 +5648,4 @@ function buildCombatAdvice(combat, state = {}) {
   };
 }
 
-module.exports = { adviseModCombat, parseHandCard, intentDamage };
+module.exports = { adviseModCombat, parseHandCard, intentDamage, simulationCount };

@@ -8,6 +8,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { interpretSnapshot, buildModAnalysis } = require("../src/advisor/mod-bridge");
 const { sourceRule } = require("../src/advisor/advice/combat-select");
+const { simulationCount } = require("../src/advisor/advice/mod-combat");
 
 const FIXTURES = path.join(__dirname, "fixtures", "mod-bridge");
 const TS = 1797700000000;
@@ -63,15 +64,10 @@ const picks = (advice) => advice.combatSelect.picks.map((p) => p.name);
 
 test("combat-select/screenshot (Foregone Conclusion, pick 2 of the draw pile before the hand draw): two useful cards, never the curse", () => {
   const snap = JSON.parse(fs.readFileSync(path.join(FIXTURES, "combat-card-select-foregone.json"), "utf8"));
-  // Время процессора, а не часов: при параллельных тестах и запущенной игре часы врут в разы.
-  // На медленном ядре (все ядра заняты тестами) и оно врёт в 3–4 раза — берём лучшую из трёх попыток.
-  let advice = null;
-  let ms = Infinity;
-  for (let k = 0; k < 3 && ms >= 5000; k += 1) {
-    const t0 = process.cpuUsage();
-    advice = advise(snap);
-    ms = Math.min(ms, process.cpuUsage(t0).user / 1000);
-  }
+  // Объём перебора — в расчётах хода, а не в секундах: секунды зависят от машины (медленный раннер CI).
+  const before = simulationCount();
+  const advice = advise(snap);
+  const runs = simulationCount() - before;
   assert.match(advice.recommendation, /^Возьми: .+ \+ .+/);
   assert.equal(advice.combatSelect.picks.length, 2);
   assert.ok(!picks(advice).includes("Ascender's Bane"), picks(advice).join(", "));
@@ -80,7 +76,7 @@ test("combat-select/screenshot (Foregone Conclusion, pick 2 of the draw pile bef
   assert.match(advice.detail, /по раздаче/);
   // Английские имена (перевод в скобках добавляет HUD по localNames).
   assert.doesNotMatch(advice.recommendation, /[А-Яа-я]{3,}\)/);
-  assert.ok(ms < 5000, `${ms} ms`);
+  assert.ok(runs > 0 && runs <= 60000, `${runs} simulations`);
 });
 
 test("combat-select/lethal only with one card of the draw pile (Tutor): take The Hunt, reason «летал»", () => {
