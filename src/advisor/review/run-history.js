@@ -5,16 +5,18 @@
 // забегов — личные данные игрока, модуль их никуда не отправляет.
 
 const fs = require("node:fs");
-const os = require("node:os");
 const path = require("node:path");
-
+const { gameDataDirs } = require("../platform-paths");
 
 // historyDirs — default Godot history locations (mirror game-save.js path
 // knowledge). Both the SlayTheSpire2 support tree and the Steam userdata mirror
 // can hold the same runs; dedupe handles the overlap.
-function historyDirs(homeDir = os.homedir()) {
+function historyDirs(homeDir = null) {
+  return gameDataDirs(homeDir ? { home: homeDir } : {}).flatMap(historyDirsIn);
+}
+
+function historyDirsIn(gameSupport) {
   const dirs = [];
-  const gameSupport = path.join(homeDir, "Library", "Application Support", "SlayTheSpire2");
   // .../steam/<steamid>/profile<N>/saves/history
   // .../steam/<steamid>/modded/profile<N>/saves/history — с включёнными модами
   // (например StsHudBridge) игра ведёт отдельный профиль.

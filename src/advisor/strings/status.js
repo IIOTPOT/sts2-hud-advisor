@@ -73,11 +73,19 @@ module.exports = {
   },
   turnPlansNeedMod0: {
     ru: "План хода даёт мод 0.3: выполни ./mod/build.sh и перезапусти игру. Сейчас — Ctrl+Option+A (OCR).",
-    en: "Turn plans need mod 0.3: run ./mod/build.sh and restart the game. For now — Ctrl+Option+A (OCR)."
+    en: "Turn plans need mod 0.3: run ./mod/build.sh and restart the game. For now — Ctrl+Option+A (OCR).",
+    pc: {
+      ru: "План хода даёт мод 0.3: выполни ./mod/build.sh и перезапусти игру.",
+      en: "Turn plans need mod 0.3: run ./mod/build.sh and restart the game."
+    }
   },
   waitingForTheTurnTo: {
     ru: "Жду начала хода — план появится сам. Подсказка по OCR — Ctrl+Option+A.",
-    en: "Waiting for the turn to start — the plan will appear on its own. OCR hint — Ctrl+Option+A."
+    en: "Waiting for the turn to start — the plan will appear on its own. OCR hint — Ctrl+Option+A.",
+    pc: {
+      ru: "Жду начала хода — план появится сам.",
+      en: "Waiting for the turn to start — the plan will appear on its own."
+    }
   },
   cardChoiceThisEffectIsnt: {
     ru: "Выбор карт: этот эффект советник не считает — выбирай сам.",
@@ -161,7 +169,11 @@ module.exports = {
   },
   theGameIsRunningWithout: {
     ru: "Игра запущена без мода StsHudBridge. Закрой игру, выполни ./mod/build.sh и запусти игру через Steam. Пока — Ctrl+Option+A (OCR).",
-    en: "The game is running without the StsHudBridge mod. Close the game, run ./mod/build.sh and start it via Steam. Until then — Ctrl+Option+A (OCR)."
+    en: "The game is running without the StsHudBridge mod. Close the game, run ./mod/build.sh and start it via Steam. Until then — Ctrl+Option+A (OCR).",
+    pc: {
+      ru: "Игра запущена без мода StsHudBridge. Закрой игру, выполни ./mod/build.sh и запусти игру через Steam.",
+      en: "The game is running without the StsHudBridge mod. Close the game, run ./mod/build.sh and start it via Steam."
+    }
   },
   modNotFound: {
     ru: "Мод не найден",

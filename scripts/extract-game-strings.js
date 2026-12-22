@@ -6,6 +6,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { extractNames, extractTexts, openGame } = require("./lib/game-text");
+const { GAME_PATH_EXAMPLE } = require("./lib/game-paths");
 
 const OUTPUT_PATH = path.resolve(__dirname, "..", "data", "extracted-game-strings.json");
 const SECTIONS = ["cards", "relics", "potions", "events", "monsters", "encounters", "powers"];
@@ -18,7 +19,7 @@ function publicPath(filePath) {
 
 function main() {
   const game = openGame(process.argv[2]);
-  if (!game) throw new Error("The game was not found. Set STS2GamePath=<…>/SlayTheSpire2.app/Contents or pass the path of the .pck.");
+  if (!game) throw new Error(`The game was not found. Set STS2GamePath to ${GAME_PATH_EXAMPLE} or pass the path of the .pck.`);
   const names = extractNames(game, "eng");
   const sections = {};
   for (const section of SECTIONS) {

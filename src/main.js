@@ -14,6 +14,7 @@ const {
   screen,
   systemPreferences
 } = require("electron");
+require("./advisor/no-keychain").disableKeychain(app);
 
 const { ocrPngBuffer } = require("./advisor/ocr");
 const { analyzeScreen } = require("./advisor/analyzer");
@@ -51,6 +52,7 @@ const {
 } = require("./advisor/settings");
 const { boundsAtPoint, computeOverlayBounds, nextPosition, overlayPlaceFor, stepValue, POSITION_LABELS } = require("./advisor/hud-layout");
 const { createHudMover } = require("./advisor/hud-mover");
+const { GAME_PROCESS_NAME, gameProcessProbe } = require("./advisor/game-process");
 const { presentAnalysis } = require("./advisor/present");
 const { runDiagnostics } = require("./advisor/diagnostics");
 const { DEFAULT_LANGUAGE, localize, resolve, setLanguage, tr } = require("./advisor/i18n");
@@ -63,7 +65,9 @@ const CAPTURE_DIR = path.join(PROJECT_ROOT, "captures");
 setLanguage("both");
 let uiLanguage = DEFAULT_LANGUAGE;
 
-const GAME_PROCESS_NAME = "Slay the Spire 2";
+// Только на macOS: слежение за окном игры, захват окна и OCR, системное размытие, окно-панель.
+// На Windows и Linux HUD стоит на выбранном месте экрана, а совет даёт мод.
+const MAC = process.platform === "darwin";
 // Окно HUD click-through и точно по размеру карточки (размер сообщает рендерер, "hud:size"):
 // системное размытие (vibrancy) под ним, полупрозрачную тонировку рисует карточка.
 // Место, масштаб, плотность — settings.json (overlay.*) и горячие клавиши; см. hud-layout.js.
@@ -139,6 +143,7 @@ let lastAutoKeyAt = 0;
 let lastAutoSettleMs = SETTLE_MS;
 let autoTimer = null;
 let modWatcher = null;
+let modWatchedPath = null;
 let lastBoundsAt = 0;
 let lastGameProbeAt = 0;
 
@@ -171,29 +176,21 @@ function safeAppendTelemetry(analysis, runState, options) {
   });
 }
 
-// Process-alive probe via pgrep (STAB-03/D-01/D-04). pgrep -x = exact comm-name
-// match (verified live: `pgrep -x "Slay the Spire 2"` → PID of the running game).
-// exit 0 → alive; error.code === 1 → not found (dead). Any other outcome
-// (timeout/ENOENT/permission) is treated as alive (fail-safe): never close the
-// HUD on uncertainty (D-04). Injectable via setProcessAliveProbe for tests.
-async function pgrepProcessAlive(processName = GAME_PROCESS_NAME) {
+// Is the game running (STAB-03/D-01/D-04): pgrep on macOS, a process list elsewhere (game-process.js).
+// Any unclear outcome (timeout/ENOENT/permission) is treated as alive (fail-safe): never close the
+// HUD on uncertainty (D-04).
+async function isGameProcessAlive() {
+  const probe = gameProcessProbe();
+  let result;
   try {
-    await execFile("pgrep", ["-x", processName], { timeout: 1500 });
-    return true;
+    const { stdout } = await execFile(probe.command, probe.args, {
+      timeout: MAC ? 1500 : 5000, windowsHide: true, maxBuffer: 16 * 1024 * 1024
+    });
+    result = { code: 0, stdout };
   } catch (error) {
-    if (error && error.code === 1) return false;
-    return true;
+    result = { code: error?.code, stdout: "" };
   }
-}
-
-let processAliveProbe = pgrepProcessAlive;
-
-function setProcessAliveProbe(probe) {
-  processAliveProbe = typeof probe === "function" ? probe : pgrepProcessAlive;
-}
-
-async function isGameProcessAlive(processName = GAME_PROCESS_NAME) {
-  return processAliveProbe(processName);
+  return probe.isRunning(result) !== false;
 }
 
 async function handleMissingGameWindow(error) {
@@ -249,22 +246,28 @@ async function getSystemEventsGameBounds() {
   return null;
 }
 
+// Без слежения за окном (не macOS) место HUD считается от рабочей области монитора: его выбирают
+// перетаскиванием (overlay.displayId), по умолчанию — основной.
+function screenArea() {
+  const chosen = screen.getAllDisplays().find((display) => display.id === overlaySettings.displayId);
+  return { ...(chosen || screen.getPrimaryDisplay()).workArea, source: "screen" };
+}
+
 async function getGameBounds() {
+  if (!MAC) return screenArea();
   let nativeBoundsError = null;
-  if (process.platform === "darwin") {
-    try {
-      const bounds = await getMacWindowBounds(GAME_PROCESS_NAME);
-      gameWindowLifecycle.recordVisible();
-      return bounds;
-    } catch (error) {
-      nativeBoundsError = error;
-      debugLog(`native game bounds failed: ${error.message}`);
-    }
+  try {
+    const bounds = await getMacWindowBounds(GAME_PROCESS_NAME);
+    gameWindowLifecycle.recordVisible();
+    return bounds;
+  } catch (error) {
+    nativeBoundsError = error;
+    debugLog(`native game bounds failed: ${error.message}`);
   }
 
   // System Events (osascript, ~0,5 млрд инструкций и до секунд ожидания) — только если родной
   // путь сломан (нет swift и т. п.), а не когда окна игры просто нет.
-  if (!nativeBoundsError || !isGameWindowMissingError(nativeBoundsError)) {
+  if (!isGameWindowMissingError(nativeBoundsError)) {
     try {
       const bounds = await getSystemEventsGameBounds();
       if (bounds) {
@@ -280,7 +283,7 @@ async function getGameBounds() {
     }
   }
 
-  const missingError = nativeBoundsError && isGameWindowMissingError(nativeBoundsError)
+  const missingError = isGameWindowMissingError(nativeBoundsError)
     ? nativeBoundsError
     : new Error(`Could not find a visible ${GAME_PROCESS_NAME} window.`);
   await handleMissingGameWindow(missingError);
@@ -352,6 +355,11 @@ function moveReference() {
 }
 
 function placeOverlayAt(point) {
+  if (!MAC) {
+    // Без окна игры карточку можно унести на любой монитор: край — у того, где курсор (или точка возврата).
+    const at = hudMover.isDragging() ? screen.getCursorScreenPoint() : point;
+    lastGameBounds = { ...screen.getDisplayNearestPoint(at).workArea, source: "screen" };
+  }
   const game = moveReference();
   setOverlayBounds(boundsAtPoint(game, overlayContentSize, overlaySettings, point, displayOf(game)));
 }
@@ -368,7 +376,10 @@ const hudMover = createHudMover({
   getBounds: () => overlayWindow.getBounds(),
   getScale: () => overlaySettings.scale,
   place: placeOverlayAt,
-  save: () => updateOverlaySettings(overlayPlaceFor(moveReference(), overlayWindow.getBounds())),
+  save: () => updateOverlaySettings({
+    ...overlayPlaceFor(moveReference(), overlayWindow.getBounds()),
+    ...(MAC ? {} : { displayId: screen.getDisplayMatching(overlayWindow.getBounds()).id })
+  }),
   onMode(on) {
     if (on) globalShortcut.register("Escape", () => hudMover.escape());
     else globalShortcut.unregister("Escape");
@@ -391,8 +402,8 @@ function resetHudPlace() {
 }
 
 ipcMain.on("hud:hover", (_event, on) => hudMover.setHover(on));
-ipcMain.on("hud:drag", (_event, phase) => {
-  if (phase === "start") hudMover.startDrag();
+ipcMain.on("hud:drag", (_event, phase, press) => {
+  if (phase === "start") hudMover.startDrag(press);
   else if (phase === "move") hudMover.moveDrag();
   else if (phase === "end") hudMover.endDrag();
   else if (phase === "reset") resetHudPlace();
@@ -405,7 +416,8 @@ function sendHudConfig(extra = {}) {
     opacity: overlaySettings.opacity,
     compact: overlaySettings.compact,
     scale: overlaySettings.scale,
-    eco: ecoActive,
+    // Без системного размытия (не macOS) фон карточки такой же плотный, как в экономном режиме.
+    eco: ecoActive || !MAC,
     language: uiLanguage,
     ...extra
   });
@@ -477,8 +489,8 @@ function createOverlayWindow() {
     frame: false,
     transparent: true,
     // Настоящее размытие игры под карточкой (CSS backdrop-filter в прозрачном окне не работает).
-    vibrancy: "hud",
-    visualEffectState: "active",
+    // type "panel" не активирует приложение: клик по ручке не забирает фокус у игры.
+    ...(MAC ? { vibrancy: "hud", visualEffectState: "active", type: "panel" } : {}),
     roundedCorners: true,
     resizable: false,
     movable: false,
@@ -488,8 +500,6 @@ function createOverlayWindow() {
     hasShadow: true,
     skipTaskbar: true,
     focusable: false,
-    // Панель не активирует приложение: клик по ручке не забирает фокус у игры.
-    type: "panel",
     // Первый же щелчок по ручке — уже перетаскивание, а не «разбудить окно».
     acceptFirstMouse: true,
     show: false,
@@ -640,12 +650,10 @@ async function findGameWindowSource() {
 
 async function captureGameWindow() {
   await positionOverlay();
-  if (process.platform === "darwin") {
-    try {
-      return await captureMacWindow(GAME_PROCESS_NAME, CAPTURE_DIR);
-    } catch (error) {
-      sendStatus(tr("hud.nativeCaptureFailed", { message: error.message }), "warn");
-    }
+  try {
+    return await captureMacWindow(GAME_PROCESS_NAME, CAPTURE_DIR);
+  } catch (error) {
+    sendStatus(tr("hud.nativeCaptureFailed", { message: error.message }), "warn");
   }
 
   let source;
@@ -825,8 +833,10 @@ function runAutoLoop() {
 
 // Следим за папкой (мод пишет tmp + rename, файл каждый раз новый) и реагируем только на свой файл.
 function ensureModWatcher() {
-  if (modWatcher) return;
   const statePath = resolveStatePath(MOD_STATE_PATH_OVERRIDE || undefined);
+  if (modWatcher && modWatchedPath === statePath) return;
+  modWatcher?.close(); // снимок теперь в другой папке (Linux: игра для Linux или под Proton)
+  modWatchedPath = statePath;
   const base = path.basename(statePath);
   try {
     modWatcher = fs.watch(path.dirname(statePath), { persistent: false }, (_event, name) => {
@@ -881,6 +891,11 @@ async function analyzeCurrentScreen() {
     if (modAnalysis) {
       publishAnalysis(modAnalysis, { runState, gameSave, modState, trustObserved: true });
       sendStatus(tr("hud.statusModUpdated"), "success");
+      return;
+    }
+    if (!MAC) {
+      // Захват окна и OCR есть только на macOS; строку состояния по снимку мода покажет авто-HUD.
+      sendToOverlay("status", { message: tr("hud.ocrOnlyOnMac"), level: "warn", flash: true, at: new Date().toISOString() });
       return;
     }
     const capture = await captureGameWindow();
@@ -1030,9 +1045,7 @@ if (!hasSingleInstanceLock) {
 
 app.whenReady().then(async () => {
   if (!hasSingleInstanceLock) return;
-  if (process.platform === "darwin") {
-    app.dock?.hide();
-  }
+  if (MAC) app.dock?.hide();
 
   await probeGameProcess();
   uiLanguage = loadSettings().language;
@@ -1047,6 +1060,9 @@ app.whenReady().then(async () => {
     screen.on(event, () => refreshGameBounds(event).catch(() => {}));
   }
   setupEcoMode();
+  if (process.platform === "linux" && process.env.WAYLAND_DISPLAY && app.commandLine.getSwitchValue("ozone-platform") !== "x11") {
+    console.warn("Wayland: the HUD cannot place its window or register hotkeys. Start it with ./start-hud.sh (X11 mode).");
+  }
   debugLog(`auto-HUD started: watch + ${AUTO_POLL_MS}/${AUTO_IDLE_MS}/${AUTO_NO_GAME_MS} ms ticks`);
 });
 
@@ -1055,7 +1071,7 @@ app.on("will-quit", () => {
 });
 
 app.on("window-all-closed", () => {
-  if (process.platform !== "darwin") app.quit();
+  if (!MAC) app.quit();
 });
 
 process.on("uncaughtException", (error) => {

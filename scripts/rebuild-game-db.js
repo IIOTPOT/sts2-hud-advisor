@@ -2,6 +2,7 @@ const childProcess = require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
 const { promisify } = require("node:util");
+const { findGame, resourcesDir } = require("./lib/game-paths");
 
 const execFile = promisify(childProcess.execFile);
 
@@ -10,33 +11,14 @@ const DATA_DIR = path.join(PROJECT_ROOT, "data");
 const CARD_DB_PATH = path.join(DATA_DIR, "generated-card-db.json");
 const RELEASE_INFO_RELATIVE = "release_info.json";
 
-const GAME_RESOURCE_CANDIDATES = [
-  path.join(
-    process.env.HOME || "",
-    "Library/Application Support/Steam/steamapps/common",
-    "Slay the Spire 2/SlayTheSpire2.app/Contents/Resources"
-  ),
-  path.join(
-    process.env.HOME || "",
-    "Library/Application Support/Steam/steamapps/common",
-    "SlayTheSpire2/SlayTheSpire2.app/Contents/Resources"
-  ),
-  "/Applications/Slay the Spire 2.app/Contents/Resources",
-  process.env.STS2_RESOURCES_PATH || null
-].filter(Boolean);
-
 function readJson(filePath) {
   try { return JSON.parse(fs.readFileSync(filePath, "utf8")); } catch { return null; }
 }
 
 function findGameResources() {
-  for (const candidate of GAME_RESOURCE_CANDIDATES) {
-    const releasePath = path.join(candidate, RELEASE_INFO_RELATIVE);
-    if (fs.existsSync(releasePath)) {
-      return candidate;
-    }
-  }
-  return null;
+  if (process.env.STS2_RESOURCES_PATH) return process.env.STS2_RESOURCES_PATH;
+  const game = findGame();
+  return game && resourcesDir(game);
 }
 
 function readInstalledGameVersion(gameResourcesPath) {

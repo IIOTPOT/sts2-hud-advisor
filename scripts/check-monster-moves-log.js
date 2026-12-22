@@ -4,7 +4,7 @@
 // Логи только читаются; в вывод идут только сводные числа и id ходов (без содержимого логов).
 //
 // Запуск: node scripts/check-monster-moves-log.js [<папка логов>]
-//   по умолчанию ~/Library/Application Support/SlayTheSpire2/logs (godot*.log)
+//   по умолчанию папка logs в данных игры (godot*.log)
 //
 // Разбор: бой — от «Creating NCombatRoom with mode=ActiveCombat encounter=…»; ход врагов — подряд идущие
 // «Monster X performing move Y» до действия игрока; одинаковые монстры в ходе нумеруются по порядку.
@@ -14,8 +14,8 @@
 // после них игра возвращается к прерванному ходу.
 
 const fs = require("fs");
-const os = require("os");
 const path = require("path");
+const { gameDataDirs } = require("../src/advisor/platform-paths");
 const { machineOf, resolveState, START_SLEEP, envAfter } = require("../src/advisor/enemy-script");
 
 const SYNTHETIC = new Set(["STUNNED", "REVIVE_MOVE"]);
@@ -115,7 +115,7 @@ function check(dir) {
 }
 
 function main() {
-  const dir = process.argv[2] || path.join(os.homedir(), "Library", "Application Support", "SlayTheSpire2", "logs");
+  const dir = process.argv[2] || path.join(gameDataDirs()[0], "logs");
   if (!fs.existsSync(dir)) {
     console.log(`нет папки логов: ${dir}`);
     return;

@@ -6,12 +6,13 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { extractNames, openGame } = require("./lib/game-text");
+const { GAME_PATH_EXAMPLE } = require("./lib/game-paths");
 
 const OUTPUT_PATH = path.resolve(__dirname, "..", "data", "localized-names.json");
 
 function main() {
   const game = openGame(process.argv[2]);
-  if (!game) throw new Error("The game was not found. Set STS2GamePath=<…>/SlayTheSpire2.app/Contents or pass the path of the .pck.");
+  if (!game) throw new Error(`The game was not found. Set STS2GamePath to ${GAME_PATH_EXAMPLE} or pass the path of the .pck.`);
   const eng = extractNames(game, "eng");
   game.close();
   if (!Object.keys(eng.cards || {}).length) throw new Error("No English card names in the .pck: the format has changed.");

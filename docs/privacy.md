@@ -1,6 +1,6 @@
 # Privacy
 
-Everything stays on your Mac. The HUD and the mod make no network requests, and there is no account, analytics or crash reporting.
+Everything stays on your computer. The HUD and the mod make no network requests, and there is no account, analytics or crash reporting.
 
 ## What is read
 
@@ -8,8 +8,8 @@ Everything stays on your Mac. The HUD and the mod make no network requests, and 
 |---|---|
 | `sts-hud-state.json`, written by the mod | The current screen and run |
 | `current_run.save` and run history of the game, read only | Context for OCR mode; run review |
-| Names and card texts in the files of the game, read only, when you run `./install.sh` or `npm run data:local` | Translated names; better OCR |
-| A picture of the **game window** only, not of the whole screen | OCR on `Ctrl+Option+A` |
+| Names and card texts in the files of the game, read only, when you run the installer or `npm run data:local` | Translated names; better OCR |
+| A picture of the **game window** only, not of the whole screen | OCR on `Ctrl+Option+A`, macOS only |
 
 ## What is stored
 
@@ -24,13 +24,15 @@ In the project folder, and all of it is ignored by git:
 | `data/local/` | Card texts and translated names from your copy of the game; nothing about you |
 | `calibration/`, `save-backups/` | Results of developer scripts |
 
-Outside it: `~/Library/Caches/sts2-local-hud-advisor` (a compiled helper that finds the game window), the mod in the game folder and its `sts-hud-state.json`.
+Outside it: `~/Library/Caches/sts2-local-hud-advisor` (macOS: a compiled helper that finds the game window), the mod in the game folder and its `sts-hud-state.json`.
+
+The HUD does not use the keychain of the system: it has no passwords or keys to store. (Versions before 22 December 2026 created an unused entry "sts2-hud-advisor Safe Storage" there; you can delete it.)
 
 You can delete any of these at any time.
 
 ## When the network is used
 
-Only when you run it yourself: `npm ci`, Homebrew, and the data scripts `npm run fetch:codex` and `npm run fetch:codex-extra`. The data scripts only download public statistics and send nothing about you.
+Only when you run it yourself: `npm ci`, the build of the mod (.NET may download its packages), Homebrew, and the data scripts `npm run fetch:codex` and `npm run fetch:codex-extra`. The data scripts only download public statistics and send nothing about you.
 
 ## Reporting a bug
 

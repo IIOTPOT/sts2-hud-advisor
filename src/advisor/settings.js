@@ -15,6 +15,7 @@ const DEFAULT_SETTINGS = {
   // HUD: opacity — плотность тёмной подложки карточки (под ней системное размытие), scale —
   // масштаб всего HUD, position — место относительно окна игры, offsetX/offsetY — сдвиг от
   // этого места в точках, compact — короткая карточка (подробная — Ctrl+Option+C).
+  // displayId — монитор HUD там, где слежения за окном игры нет (не macOS); null — основной.
   // width/height — потолок окна (сама карточка по содержимому).
   // eco — экономный режим без системного размытия (фон карточки плотнее): "off" — никогда,
   // "on" — всегда, "battery" — только при работе от батареи (переключается сам).
@@ -26,6 +27,7 @@ const DEFAULT_SETTINGS = {
     position: "left",
     offsetX: 0,
     offsetY: 0,
+    displayId: null,
     compact: true,
     eco: "off"
   },
@@ -73,6 +75,7 @@ function clampGeometry(overlay = {}) {
     position: OVERLAY_POSITIONS.includes(overlay.position) ? overlay.position : defaults.position,
     offsetX: Math.round(clampNumber(overlay.offsetX, -MAX_OFFSET, MAX_OFFSET, defaults.offsetX)),
     offsetY: Math.round(clampNumber(overlay.offsetY, -MAX_OFFSET, MAX_OFFSET, defaults.offsetY)),
+    displayId: Number.isSafeInteger(overlay.displayId) ? overlay.displayId : defaults.displayId,
     compact: typeof overlay.compact === "boolean" ? overlay.compact : defaults.compact,
     eco: ECO_MODES.includes(overlay.eco) ? overlay.eco : defaults.eco
   };

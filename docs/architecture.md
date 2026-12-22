@@ -20,7 +20,7 @@ game process                                   HUD process (Electron)
 3. `src/advisor/mod-bridge.js` checks the schema and age (10 seconds at most) and calls the module for this screen.
 4. The result goes to `src/renderer/`, which draws the card. The window is transparent and click-through.
 
-`Ctrl+Option+A` on a screen without mod data captures the game window and runs Apple Vision and Tesseract locally (`window-capture.js`, `ocr.js`, `analyzer.js`).
+On macOS, `Ctrl+Option+A` on a screen without mod data captures the game window and runs Apple Vision and Tesseract locally (`window-capture.js`, `ocr.js`, `analyzer.js`).
 
 ## Main modules in `src/advisor/`
 
@@ -32,8 +32,23 @@ game process                                   HUD process (Electron)
 | `enemy-script.js`, `encounter-scripts.js`, `fight-plans.js` | Enemy move patterns and special fights |
 | `reward-scorer.js`, `relic-scorer.js`, `synergy.js`, `deck-needs.js` | Value of a card or relic for this deck |
 | `advice/shop.js`, `event.js`, `rest.js`, `route.js`, `deck-select.js`, `crystal-sphere.js` | Advice for one screen |
+| `platform-paths.js`, `game-process.js` | What differs between macOS, Windows and Linux |
 | `game-save.js`, `run-state.js`, `settings.js` | Saves (read only), local state, settings |
 | `review/` | Run review, `npm run review` |
+
+## What depends on the system
+
+| Layer | macOS | Windows, Linux |
+|---|---|---|
+| Folders of Steam and the game | `platform-paths.js` | `platform-paths.js` (registry, Flatpak, Proton) |
+| Mod | the same code; Godot gives it the data folder | the same code |
+| Game window | `window-capture.js`: the HUD follows it | not tracked; the HUD keeps its place on the chosen screen (`overlay.displayId`) |
+| OCR | Apple Vision, Tesseract | off |
+| Is the game running | `pgrep` | `tasklist`, `ps` (`game-process.js`) |
+| HUD window | panel with system blur | plain window without blur; Linux in X11 mode |
+| Keys and commands in texts | as written | replaced by `platformEntry` in `i18n.js` |
+
+In `main.js` everything that exists only on macOS is behind the constant `MAC`.
 
 ## Principles
 

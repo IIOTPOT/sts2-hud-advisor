@@ -1,10 +1,8 @@
 const fs = require("node:fs");
-const os = require("node:os");
 const path = require("node:path");
 const { readJsonSafe } = require("./safe-json");
 const { englishTitles } = require("./localized-names");
-
-const STEAM_APP_ID = "2868840";
+const { STEAM_APP_ID, gameDataDirs, steamRoots } = require("./platform-paths");
 
 function readJson(filePath) {
   return readJsonSafe(filePath, { fallback: null, label: "game-save", once: true });
@@ -131,16 +129,23 @@ function addProfileCandidates(profileRoot, candidates) {
 }
 
 function listCurrentRunSaveCandidates(options = {}) {
-  const homeDir = options.homeDir || os.homedir();
+  const where = options.homeDir ? { home: options.homeDir } : {};
   const candidates = [];
 
-  const steamUserdata = path.join(homeDir, "Library", "Application Support", "Steam", "userdata");
-  for (const account of safeReadDir(steamUserdata, { withFileTypes: true })) {
-    if (!account.isDirectory()) continue;
-    addProfileCandidates(path.join(steamUserdata, account.name, STEAM_APP_ID, "remote"), candidates);
+  for (const steamRoot of steamRoots(where)) {
+    const steamUserdata = path.join(steamRoot, "userdata");
+    for (const account of safeReadDir(steamUserdata, { withFileTypes: true })) {
+      if (!account.isDirectory()) continue;
+      addProfileCandidates(path.join(steamUserdata, account.name, STEAM_APP_ID, "remote"), candidates);
+    }
   }
 
-  const gameSupport = path.join(homeDir, "Library", "Application Support", "SlayTheSpire2");
+  for (const gameSupport of gameDataDirs(where)) addGameDataCandidates(gameSupport, candidates);
+
+  return candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
+}
+
+function addGameDataCandidates(gameSupport, candidates) {
   const gameSupportSteam = path.join(gameSupport, "steam");
   for (const steamId of safeReadDir(gameSupportSteam, { withFileTypes: true })) {
     if (!steamId.isDirectory()) continue;
@@ -155,8 +160,6 @@ function listCurrentRunSaveCandidates(options = {}) {
     if (!profileGroup.isDirectory()) continue;
     addProfileCandidates(path.join(gameSupportDefault, profileGroup.name), candidates);
   }
-
-  return candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
 }
 
 function readLatestGameSaveState(options = {}) {

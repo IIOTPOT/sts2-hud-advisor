@@ -41,7 +41,7 @@
   снимка, среднее и максимум за 1–2 минуты), `jsonMsAvg` (сериализация), `bytes`, `uptimeS`. Счётчики
   почти ничего не стоят: две отметки времени на опрос. HUD блок не читает, его выводит `npm run perf`.
 - `StateWriter.cs` пишет атомарно (`.tmp` + rename) в фоновом потоке. Файл:
-  `~/Library/Application Support/SlayTheSpire2/sts-hud-state.json`.
+  `~/Library/Application Support/SlayTheSpire2/sts-hud-state.json` (macOS; другие системы — [docs/mod.md](../docs/mod.md)).
 
 ## Схема `sts-hud-bridge/0.3`
 

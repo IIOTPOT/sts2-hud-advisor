@@ -80,10 +80,16 @@ function createHudMover(deps, options = {}) {
     stallTimer = drag ? timers.setTimeout(endDrag, dragStallMs) : null;
   }
 
-  function startDrag() {
+  // press — точка нажатия внутри страницы (CSS-пиксели). Пока сообщение о нажатии идёт сюда, курсор
+  // успевает уехать, и карточка отставала бы от него до конца перетаскивания.
+  function startDrag(press) {
     if (!mode && !hover) return;
     const bounds = deps.getBounds();
-    drag = { cursor: deps.getCursor(), from: { x: bounds.x, y: bounds.y }, moved: false };
+    const scale = deps.getScale();
+    const cursor = Number.isFinite(press?.x) && Number.isFinite(press?.y)
+      ? { x: bounds.x + press.x * scale, y: bounds.y + press.y * scale }
+      : deps.getCursor();
+    drag = { cursor, from: { x: bounds.x, y: bounds.y }, moved: false };
     timers.clearTimeout(modeTimer);
     armStallTimer();
     sync();
@@ -98,7 +104,7 @@ function createHudMover(deps, options = {}) {
     if (!drag.moved && Math.hypot(dx, dy) < DRAG_THRESHOLD) return;
     drag.moved = true;
     armStallTimer();
-    deps.place({ x: drag.from.x + dx, y: drag.from.y + dy });
+    deps.place({ x: Math.round(drag.from.x + dx), y: Math.round(drag.from.y + dy) });
   }
 
   function finishDrag(keep) {

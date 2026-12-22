@@ -10,6 +10,7 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
+const { GAME_PATH_EXAMPLE } = require("./lib/game-paths");
 const { extractNames, extractTexts, gameLanguages, openGame } = require("./lib/game-text");
 const { FORMAT, localDataDir } = require("../src/advisor/local-data");
 
@@ -26,7 +27,7 @@ function buildLocalData({ pckPath = null, outDir = localDataDir() } = {}) {
   if (!game) {
     throw new Error(pckPath
       ? "There is no .pck file at this path."
-      : "Slay the Spire 2 was not found. Install it through Steam, or set STS2GamePath=<…>/SlayTheSpire2.app/Contents.");
+      : `Slay the Spire 2 was not found. Install it through Steam, or set STS2GamePath to ${GAME_PATH_EXAMPLE}`);
   }
   let cards;
   let names;

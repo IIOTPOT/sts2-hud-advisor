@@ -1,36 +1,77 @@
 // Finds the game, its mods folder and its settings. Read-only, no personal paths:
-// everything starts from $HOME and Steam's own library list.
+// everything starts from the home folder and Steam's own library list (src/advisor/platform-paths.js).
 //
-//   node scripts/lib/game-paths.js     prints <…>/SlayTheSpire2.app/Contents, exit code 1 if not found
+//   node scripts/lib/game-paths.js            prints the game folder, exit code 1 if not found
+//   node scripts/lib/game-paths.js --dll      prints the folder with sts2.dll for this computer
 //
-// Override: STS2GamePath=<…>/SlayTheSpire2.app/Contents (the same variable mod/build.sh uses).
+// The "game folder" is
+//   macOS            <…>/Slay the Spire 2/SlayTheSpire2.app/Contents
+//   Windows, Linux   <…>/steamapps/common/Slay the Spire 2
+// Override: STS2GamePath=<game folder>.
 
 const fs = require("node:fs");
-const os = require("node:os");
 const path = require("node:path");
+const { gameDataDirs, newestFile, parseLibraryFolders, steamLibraries } = require("../../src/advisor/platform-paths");
 
-const GAME_RELATIVE = path.join("steamapps", "common", "Slay the Spire 2", "SlayTheSpire2.app", "Contents");
+const GAME_RELATIVE = path.join("steamapps", "common", "Slay the Spire 2");
+const MAC_RELATIVE = path.join("SlayTheSpire2.app", "Contents");
 const MOD_ID = "StsHudBridge";
 
-// Steam keeps every library folder (external drives too) in libraryfolders.vdf: "path"  "/Volumes/…"
-function parseLibraryFolders(text) {
-  return [...String(text || "").matchAll(/"path"\s+"((?:[^"\\]|\\.)*)"/g)].map((m) => m[1].replace(/\\(.)/g, "$1"));
-}
+// What to put into STS2GamePath, for hints.
+const GAME_PATH_EXAMPLE = {
+  darwin: "<…>/SlayTheSpire2.app/Contents",
+  win32: "D:\\SteamLibrary\\steamapps\\common\\Slay the Spire 2"
+}[process.platform] || "<…>/steamapps/common/Slay the Spire 2";
 
-function steamLibraries(home = os.homedir()) {
-  const main = path.join(home, "Library", "Application Support", "Steam");
-  let extra = [];
+function list(dir) {
   try {
-    extra = parseLibraryFolders(fs.readFileSync(path.join(main, "steamapps", "libraryfolders.vdf"), "utf8"));
+    return fs.readdirSync(dir);
   } catch {
-    // No Steam, or a single library.
+    return [];
   }
-  return [...new Set([main, ...extra])];
 }
 
-function findGameContents({ home = os.homedir(), env = process.env } = {}) {
-  const candidates = env.STS2GamePath ? [env.STS2GamePath] : steamLibraries(home).map((lib) => path.join(lib, GAME_RELATIVE));
-  return candidates.find((dir) => fs.existsSync(path.join(dir, "Resources"))) || null;
+function isMacBundle(gameDir) {
+  return fs.existsSync(path.join(gameDir, "Resources"));
+}
+
+function hasGame(gameDir) {
+  return isMacBundle(gameDir) || list(gameDir).some((name) => /^data_sts2_/.test(name) || /\.pck$/i.test(name));
+}
+
+function findGame(options = {}) {
+  const env = options.env || (options.home ? {} : process.env);
+  const candidates = env.STS2GamePath
+    ? [env.STS2GamePath]
+    : steamLibraries(options).map((library) => path.join(library, GAME_RELATIVE));
+  // The game's own code decides this layout: "mods" is next to the executable everywhere,
+  // on macOS the resources are in ../Resources, elsewhere next to the executable too.
+  return candidates.flatMap((dir) => [path.join(dir, MAC_RELATIVE), dir]).find(hasGame) || null;
+}
+
+function resourcesDir(gameDir) {
+  return isMacBundle(gameDir) ? path.join(gameDir, "Resources") : gameDir;
+}
+
+function modDir(gameDir) {
+  return path.join(gameDir, ...(isMacBundle(gameDir) ? ["MacOS"] : []), "mods", MOD_ID);
+}
+
+// The archive with the game's data: "Slay the Spire 2.pck" on macOS, the name elsewhere may differ.
+function findPck(resources) {
+  const names = list(resources).filter((name) => /\.pck$/i.test(name));
+  const name = names.find((n) => /slay\s*the\s*spire/i.test(n)) || names[0];
+  return name ? path.join(resources, name) : null;
+}
+
+// Folders with sts2.dll, data_sts2_<system>_<processor>; the one for this processor first.
+function assemblyDirs(gameDir, arch = process.arch) {
+  const wanted = arch === "arm64" ? "_arm64" : "_x86_64";
+  const resources = resourcesDir(gameDir);
+  return list(resources)
+    .filter((name) => /^data_sts2_/.test(name) && fs.existsSync(path.join(resources, name, "sts2.dll")))
+    .sort((a, b) => Number(b.endsWith(wanted)) - Number(a.endsWith(wanted)) || a.localeCompare(b))
+    .map((name) => path.join(resources, name));
 }
 
 function readJson(file) {
@@ -41,56 +82,48 @@ function readJson(file) {
   }
 }
 
-function gameVersion(contents) {
-  return contents ? readJson(path.join(contents, "Resources", "release_info.json"))?.version || null : null;
+function gameVersion(gameDir) {
+  return gameDir ? readJson(path.join(resourcesDir(gameDir), "release_info.json"))?.version || null : null;
 }
 
-function installedMod(contents) {
-  if (!contents) return null;
-  const dir = path.join(contents, "MacOS", "mods", MOD_ID);
+function installedMod(gameDir) {
+  if (!gameDir) return null;
+  const dir = modDir(gameDir);
   const manifest = readJson(path.join(dir, `${MOD_ID}.json`));
   if (!manifest || !fs.existsSync(path.join(dir, `${MOD_ID}.dll`))) return null;
   return { dir, version: manifest.version || null, minGameVersion: manifest.min_game_version || null };
 }
 
-function gameDataDir(home = os.homedir()) {
-  return path.join(home, "Library", "Application Support", "SlayTheSpire2");
-}
-
 // Whether mods (and this mod) are switched on in the game: true / false / null = unknown.
-function modsEnabled(home = os.homedir()) {
-  const root = path.join(gameDataDir(home), "steam");
-  let newest = null;
-  try {
-    for (const account of fs.readdirSync(root)) {
-      const file = path.join(root, account, "settings.save");
-      if (!fs.existsSync(file)) continue;
-      const mtime = fs.statSync(file).mtimeMs;
-      if (!newest || mtime > newest.mtime) newest = { file, mtime };
-    }
-  } catch {
-    return null;
-  }
-  const settings = newest && readJson(newest.file)?.mod_settings;
+function modsEnabled(options = {}) {
+  const newest = newestFile(gameDataDirs(options).flatMap((dir) => {
+    const root = path.join(dir, "steam");
+    return list(root).map((account) => path.join(root, account, "settings.save"));
+  }));
+  const settings = newest && readJson(newest)?.mod_settings;
   if (!settings) return null;
   const own = (settings.mod_list || []).find((m) => m.id === MOD_ID);
   return settings.mods_enabled === true && own?.is_enabled !== false;
 }
 
 module.exports = {
+  GAME_PATH_EXAMPLE,
   MOD_ID,
-  findGameContents,
-  gameDataDir,
+  assemblyDirs,
+  findGame,
+  findPck,
   gameVersion,
   installedMod,
+  modDir,
   modsEnabled,
   parseLibraryFolders,
   readJson,
-  steamLibraries
+  resourcesDir
 };
 
 if (require.main === module) {
-  const found = findGameContents();
+  const game = findGame();
+  const found = process.argv.includes("--dll") ? game && assemblyDirs(game)[0] : game;
   if (found) console.log(found);
   else process.exitCode = 1;
 }

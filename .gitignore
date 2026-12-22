@@ -28,7 +28,7 @@ sts-hud-state.json
 *.run
 *.log
 
-# Texts and translations of the game: built on your Mac by "npm run data:local"
+# Texts and translations of the game: built on your computer by "npm run data:local"
 data/local/
 
 # Large or intermediate data (see docs/development.md for the scripts that build it)

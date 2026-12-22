@@ -1,0 +1,39 @@
+name: Windows or Linux report
+description: You tried the HUD on Windows or Linux. Useful also when everything works
+labels: [platform]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Russian, as you like. **Please do not attach save files, run history or game logs**: they can contain your Steam ID.
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: On Linux also say if the game is native or runs under Proton, and X11 or Wayland.
+      placeholder: Windows 11 / Ubuntu 24.04, Proton, Wayland
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      options:
+        - label: The installer found the game and installed the mod
+        - label: The game loads the mod (its mod menu shows "STS2 HUD Bridge")
+        - label: Advice appears by itself
+        - label: The card is visible above the game, with no black background
+        - label: Clicks go through the card to the game
+        - label: Hotkeys work (Ctrl+Alt+H hides the card)
+        - label: Ctrl+Alt+G moves the card, and it stays there after a restart
+  - type: textarea
+    id: problems
+    attributes:
+      label: What does not work
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `npm run doctor`
+      render: text
+    validations:
+      required: true

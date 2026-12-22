@@ -16,11 +16,20 @@ const SEP = "\uE001";
 const CLOSE = "\uE002";
 const DUAL = /\uE000([^\uE000-\uE002]*)\uE001([^\uE000-\uE002]*)\uE002/g;
 
+// Тексты написаны для macOS. На других системах — их клавиши и команда сборки мода, а где там иначе
+// по сути (нет OCR), у строки есть отдельный вариант pc: { ru, en }.
+function platformEntry(entry, platform = process.platform) {
+  if (platform === "darwin") return entry;
+  const adapt = (text) => text.replaceAll("Ctrl+Option", "Ctrl+Alt").replaceAll("./mod/build.sh", "npm run mod");
+  const { ru, en } = entry.pc || entry;
+  return { ru: adapt(ru), en: adapt(en) };
+}
+
 const STRINGS_DIR = path.join(__dirname, "strings");
 const STRINGS = {};
 for (const file of fs.readdirSync(STRINGS_DIR).filter((f) => f.endsWith(".js")).sort()) {
   const area = path.basename(file, ".js");
-  for (const [name, entry] of Object.entries(require(path.join(STRINGS_DIR, file)))) STRINGS[`${area}.${name}`] = entry;
+  for (const [name, entry] of Object.entries(require(path.join(STRINGS_DIR, file)))) STRINGS[`${area}.${name}`] = platformEntry(entry);
 }
 
 let mode = DEFAULT_LANGUAGE;
@@ -163,6 +172,7 @@ function localize(value, lang) {
 }
 
 module.exports = {
+  platformEntry,
   DEFAULT_LANGUAGE,
   LANGUAGES,
   STRINGS,

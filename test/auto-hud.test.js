@@ -32,6 +32,10 @@ function withScreen(screenType, extra = {}) {
   return { ...base, screenType, screen: `N${screenType}`, ...extra };
 }
 
+// The HUD names the keys and the commands of the system it runs on.
+const MAC = process.platform === "darwin";
+const MOD_COMMAND = MAC ? /\.\/mod\/build\.sh/ : /npm run mod/;
+
 test("auto-hud/key: ts, seq and age do not count as a change", () => {
   const snap = fixture("card-reward.json");
   const a = autoKey(modFrom(snap));
@@ -133,7 +137,7 @@ test("auto-hud/status: map, combat and rest show what the HUD sees and what it w
 
   const combat = status(modFrom(withScreen("combat")), { gameRunning: true });
   assert.match(combat.advice.recommendation, /^Бой · /);
-  assert.match(combat.advice.detail, /Ctrl\+Option\+A/);
+  assert.match(combat.advice.detail, MAC ? /Ctrl\+Option\+A/ : MOD_COMMAND);
 
   const lowHp = withScreen("rest");
   lowHp.run = { ...lowHp.run, hp: 20, maxHp: 80 };
@@ -154,17 +158,17 @@ test("auto-hud/status: no mod file / stale / wrong schema say plainly what to do
 
   const noMod = status({ status: "missing", errors: [] }, { gameRunning: true });
   assert.equal(noMod.advice.recommendation, "Мод не загружен");
-  assert.match(noMod.advice.detail, /\.\/mod\/build\.sh/);
+  assert.match(noMod.advice.detail, MOD_COMMAND);
   assert.match(noMod.advice.detail, /Steam/);
 
   const staleMod = modFrom(fixture("card-reward.json"), TS + 60000);
   const stuck = status(staleMod, { gameRunning: true });
   assert.equal(stuck.advice.recommendation, "Мод не отвечает");
-  assert.match(stuck.advice.detail, /\.\/mod\/build\.sh/);
+  assert.match(stuck.advice.detail, MOD_COMMAND);
   assert.equal(status(staleMod, { gameRunning: false }).advice.recommendation, "Жду игру");
 
   const invalid = status({ status: "invalid", errors: ["unsupported schema version: 0.9"] }, { gameRunning: true });
-  assert.match(invalid.advice.detail, /\.\/mod\/build\.sh/);
+  assert.match(invalid.advice.detail, MOD_COMMAND);
 
   // Статус процесса неизвестен — всё равно понятный текст.
   status({ status: "missing", errors: [] }, {});

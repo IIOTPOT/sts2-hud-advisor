@@ -1,0 +1,4 @@
+# The same line endings on every system. Without this, git on Windows writes CRLF.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary

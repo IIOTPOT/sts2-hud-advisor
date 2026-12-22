@@ -2,12 +2,10 @@
 // (user://sts-hud-state.json, схема sts-hud-bridge/0.2 или 0.3; 0.3 добавляет блок combat), валидирует схему и свежесть по `ts`
 // и превращает снимок в точный вход для советника вместо OCR.
 //
-// Мод пишет через Godot user://, на macOS это каталог игры:
-//   ~/Library/Application Support/SlayTheSpire2/sts-hud-state.json
+// Мод пишет через Godot user://, это папка данных игры (где она на каждой системе — platform-paths.js).
 // Мы только читаем этот файл; мод ничего не меняет в игре и сейве.
 
 const fs = require("node:fs");
-const os = require("node:os");
 const path = require("node:path");
 const { titleFromGameId } = require("./game-save");
 const { getAllCards, findCardByName } = require("./card-db");
@@ -25,6 +23,7 @@ const { adviseCrystalSphere } = require("./advice/crystal-sphere");
 const { adviseDeckSelect } = require("./advice/deck-select");
 const { pair, tr } = require("./i18n");
 const { englishTitle } = require("./localized-names");
+const { STATE_FILE, gameDataDirs, newestFile } = require("./platform-paths");
 
 const SCHEMA_PREFIX = "sts-hud-bridge/";
 // 0.3 совместима с 0.2: те же поля плюс блок combat на экране боя. 0.3.3 добавляет блоки
@@ -39,20 +38,13 @@ const DEFAULT_MAX_AGE_MS = 10000;
 // rest и rewards — только со схемы 0.3.3, map — с 0.3.4 (без их блоков совета нет — строка состояния).
 const MOD_ADVICE_SCREENS = new Set(["card_reward", "card_choice", "relic_choice", "shop", "event", "combat", "rest", "rewards", "map", "crystal_sphere", "deck_select", "combat_card_select"]);
 
-const DEFAULT_STATE_PATHS = [
-  path.join(os.homedir(), "Library", "Application Support", "SlayTheSpire2", "sts-hud-state.json")
-];
+const DEFAULT_STATE_PATHS = gameDataDirs().map((dir) => path.join(dir, STATE_FILE));
 
 function resolveStatePath(explicit) {
   if (explicit) return explicit;
-  for (const candidate of DEFAULT_STATE_PATHS) {
-    try {
-      if (fs.existsSync(candidate)) return candidate;
-    } catch {
-      // Try the next candidate.
-    }
-  }
-  return DEFAULT_STATE_PATHS[0];
+  // Несколько папок бывает только на Linux (игра для Linux и под Proton): живая — самая свежая.
+  if (DEFAULT_STATE_PATHS.length === 1) return DEFAULT_STATE_PATHS[0];
+  return newestFile(DEFAULT_STATE_PATHS) || DEFAULT_STATE_PATHS[0];
 }
 
 function asArray(value) {

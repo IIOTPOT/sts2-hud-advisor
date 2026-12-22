@@ -5,6 +5,7 @@ Versions of the mod are listed because the HUD and the mod are updated together.
 ## Unreleased: first public version
 
 - One-step setup (`./install.sh`), environment check (`npm run doctor`), search in all Steam libraries.
+- Early support for Windows and Linux: installer, mod, `doctor` and the HUD with a fixed place on the screen. Tested automatically, not yet with the game.
 - English and Russian documentation, MIT license.
 - No texts or translations of the game in the repository: `npm run data:local`, a step of the installer, builds them from your copy of the game.
 

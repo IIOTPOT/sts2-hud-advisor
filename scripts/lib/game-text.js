@@ -5,9 +5,7 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
-const { findGameContents, readJson } = require("./game-paths");
-
-const PCK_NAME = "Slay the Spire 2.pck";
+const { findGame, findPck, readJson, resourcesDir } = require("./game-paths");
 
 // Localization file → section and the key to take (ID.<suffix>).
 const SOURCES = [
@@ -119,9 +117,9 @@ function extractTexts(pck, lang, file, suffix = "description") {
 
 // Finds and opens the .pck: a path, STS2_RESOURCES_PATH, or the Steam library. null: no game.
 function openGame(pckPath = null) {
-  const contents = findGameContents();
-  const resources = process.env.STS2_RESOURCES_PATH || (contents && path.join(contents, "Resources"));
-  const file = pckPath || (resources && path.join(resources, PCK_NAME));
+  const game = findGame();
+  const resources = process.env.STS2_RESOURCES_PATH || (game && resourcesDir(game));
+  const file = pckPath || (resources && findPck(resources));
   if (!file || !fs.existsSync(file)) return null;
   const pck = openPck(file);
   return { ...pck, path: file, release: readJson(path.join(path.dirname(file), "release_info.json")) };

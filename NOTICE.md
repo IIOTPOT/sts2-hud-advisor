@@ -8,7 +8,7 @@ Slay the Spire 2, its names, texts and numbers belong to Mega Crit.
 
 **In this repository:** ids, English names, numbers (cost, damage, HP) and facts about mechanics, such as "this card gives Block" or the order of enemy moves. The advisor cannot recognize and calculate cards without them. Files: `data/generated-*.json`, `data/auto-card-priors.json`, `data/localized-names.json`, `data/cards.json`, `data/events.json`, names in other files of `data/` and `test/fixtures/`. Card summaries and notes in `data/cards.json` and `data/*-priors.json` are written for this project.
 
-**Not in this repository:** descriptions, dialogue and translations of the game, its code, binaries, art, sound and music. Card texts and translated names are built on your Mac from your own copy of the game (`npm run data:local`) into `data/local/`, which git ignores. A test (`test/game-text-guard.test.js`) keeps them out.
+**Not in this repository:** descriptions, dialogue and translations of the game, its code, binaries, art, sound and music. Card texts and translated names are built on your computer from your own copy of the game (`npm run data:local`) into `data/local/`, which git ignores. A test (`test/game-text-guard.test.js`) keeps them out.
 
 If you represent Mega Crit and want something changed or removed, please open an issue.
 

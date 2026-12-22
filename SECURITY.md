@@ -6,7 +6,7 @@ Report a vulnerability privately: the **Security** tab of this repository, then 
 
 ## What the app can do
 
-- The HUD reads files of the game (state file, saves, run history) and can capture the game window for OCR. It writes only to its own folder and a small cache in `~/Library/Caches/sts2-local-hud-advisor`.
+- The HUD reads files of the game (state file, saves, run history) and can capture the game window for OCR. It writes only to its own folder and on macOS, a small cache in `~/Library/Caches/sts2-local-hud-advisor`.
 - The mod runs inside the game process. It reads the game state and writes one file, `sts-hud-state.json`.
 - Neither opens network connections or sends input to the game.
 - Setup downloads npm packages, Electron included, and builds the mod from the source in this repository.

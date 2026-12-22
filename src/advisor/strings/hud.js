@@ -103,6 +103,10 @@ module.exports = {
     ru: "STS2 HUD уже запущен — второй экземпляр не нужен.",
     en: "STS2 HUD is already running — no second instance needed."
   },
+  ocrOnlyOnMac: {
+    ru: "Чтение экрана (OCR) есть только на macOS. Здесь совет даёт мод: npm run doctor проверит его.",
+    en: "Screen reading (OCR) works on macOS only. Here the advice comes from the mod: npm run doctor checks it."
+  },
   nativeCaptureFailed: {
     ru: "Захват окна не удался, пробую через Electron: {message}",
     en: "Native window capture failed, trying Electron window source: {message}"

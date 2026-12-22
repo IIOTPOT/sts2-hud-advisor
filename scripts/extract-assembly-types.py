@@ -23,6 +23,8 @@ GAME_RESOURCES = Path(
 DEFAULT_DLL_PATHS = [
     GAME_RESOURCES / "data_sts2_macos_arm64" / "sts2.dll",
     GAME_RESOURCES / "data_sts2_macos_x86_64" / "sts2.dll",
+    # Windows, Linux: set STS2_RESOURCES_PATH to the game folder.
+    *sorted(GAME_RESOURCES.glob("data_sts2_*/sts2.dll")),
 ]
 RELEASE_INFO_PATH = GAME_RESOURCES / "release_info.json"
 OUTPUT_PATH = PROJECT_ROOT / "data" / "assembly-game-types.json"

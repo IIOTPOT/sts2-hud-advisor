@@ -599,7 +599,7 @@ function renderDebug(payload) {
     return;
   }
   const keys = str(payload.keysHint);
-  $("keys-hint").textContent = `${tx("keysHint")}${keys && !keys.startsWith("Ctrl+Option+A") ? ` · ${keys}` : ""}`;
+  $("keys-hint").textContent = `${tx("keysHint")}${keys && !/^Ctrl\+(Option|Alt)\+A/.test(keys) ? ` · ${keys}` : ""}`;
   let text = "";
   try {
     text = JSON.stringify({
@@ -865,7 +865,7 @@ document.addEventListener("pointerdown", (event) => {
   if (event.button !== 0 || !(moveMode || overGrip)) return;
   dragging = true;
   document.documentElement.setPointerCapture(event.pointerId);
-  window.sts2Hud?.drag?.("start");
+  window.sts2Hud?.drag?.("start", { x: event.clientX, y: event.clientY });
 });
 document.addEventListener("pointerup", endDrag);
 document.addEventListener("pointercancel", endDrag);

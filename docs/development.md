@@ -1,7 +1,7 @@
 # Development
 
 ```bash
-./install.sh --skip-mod
+node scripts/install.js --skip-mod
 ```
 ```bash
 npm run check
@@ -17,22 +17,31 @@ Tests need neither the game nor Tesseract. The combat tests use snapshots of the
 | Command | What it does |
 |---|---|
 | `npm run test:clean` | All tests in a copy with committed files only; run it before a pull request |
+| `npm run smoke:hud` | Starts the real HUD window with a synthetic state and checks that it shows advice |
 | `npm run doctor` | Checks the environment |
 | `STS2_HUD_DEBUG=1 npm start` | HUD with a log |
 | `npx electron scripts/hud-preview.js --only=combat` | Pictures of the HUD in many states, in `captures/hud-preview/` |
 | `npx electron scripts/readme-images.js --lang=en` | Pictures for the README |
 | `npm run combat:coverage` | What the combat model covers |
 | `npm run review` | Review of your last run |
-| `npm run perf` | Load of the mod and the HUD |
-| `npm run dist` | Unsigned app and DMG |
+| `npm run perf` | Load of the mod and the HUD (macOS) |
+| `npm run dist` | Unsigned app and DMG (macOS) |
 
 If you change a scoring rule on purpose, the golden tests will fail. Check the difference, then run `node scripts/generate-golden-fixtures.js`.
+
+## Windows and Linux
+
+CI runs `check`, `test:clean`, a dry run of the installer and `smoke:hud` on Linux, Windows and macOS. Linux and Windows must pass; macOS is optional, because GitHub does not always have a free runner. `smoke:hud` does not fail the run yet.
+
+Never start Electron with a replaced `HOME`: macOS would tell the user that the keychain is missing and offer to reset it. Tests with an empty home folder are plain Node only. A script with its own Electron main process calls `disableKeychain(app)` from `src/advisor/no-keychain.js` first; `smoke:hud` checks on macOS that no keychain entry appears.
+
+Tests of paths take `{ platform, home, env }`, so each system is checked on every system. The data rebuild below is done on macOS. Elsewhere set `STS2_RESOURCES_PATH` to the game folder; `npm run build:game-db` needs a command named `python3`.
 
 ## Data
 
 Everything the advice needs is in `data/`, so none of these steps is necessary to use the project.
 
-**No texts of the game in git.** The repository holds ids, English names, numbers and facts. Descriptions and translations stay on each Mac:
+**No texts of the game in git.** The repository holds ids, English names, numbers and facts. Descriptions and translations stay on each computer:
 
 - `npm run data:local` builds `data/local/` (git-ignored) from the installed game: `descriptions.json` with English card texts for OCR matching, `names.<language>.json` for the names next to the English ones. The reader is `src/advisor/local-data.js`.
 - The advice must not depend on these files. If a rule needs something from a text, add a signal to `src/advisor/text-signals.js` and rebuild: the build scripts store the signals in `generated-card-db` and `generated-potions-db` (`textSignals`, `textNumbers`, `effectTags`).
@@ -62,7 +71,7 @@ Please respect the [terms](https://spire-codex.com/terms) and rate limits of Spi
 
 ## After a game patch
 
-1. `./mod/build.sh`. A compile error or `api-drift` in the `debug` field shows what the game renamed.
+1. `npm run mod`. A compile error or `api-drift` in the `debug` field shows what the game renamed.
 2. `python3 -m pip install --user dnfile`, then `npm run build:all` and `npm run audit:cards`.
 3. `node scripts/extract-localized-names.js` and `npm run data:local`.
 4. Decompile the game for the mechanics. Keep the result outside the repository and never commit it:
@@ -70,7 +79,7 @@ Please respect the [terms](https://spire-codex.com/terms) and rate limits of Spi
    dotnet tool install -g ilspycmd
    ```
    ```bash
-   ilspycmd -p -o ~/sts2-decompiled "$(node scripts/lib/game-paths.js)/Resources/data_sts2_macos_arm64/sts2.dll"
+   ilspycmd -p -o ~/sts2-decompiled "$(node scripts/lib/game-paths.js --dll)/sts2.dll"
    ```
    Then run `npm run build:monster-moves -- ~/sts2-decompiled` and, with the same folder as the argument, `python3` on `extract-monster-stats.py`, `extract-card-effects.py`, `extract-power-hooks.py`, `extract-relic-hooks.py` and `extract-elite-mechanics.py` from `scripts/`.
 5. Read the diff of `data/`, then run `npm run combat:coverage`, `npm run check` and `npm test`. The coverage test names every new card, relic and potion without a rule.

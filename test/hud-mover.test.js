@@ -68,6 +68,15 @@ test("перетаскивание: окно идёт за курсором, м�
   assert.equal(hud.caught, false);
 });
 
+test("курсор успел уехать, пока шло сообщение о нажатии: карточка не отстаёт", (t) => {
+  const hud = setup(t);
+  hud.mover.setHover(true);
+  hud.cursor = { x: 145, y: 250 };
+  hud.mover.startDrag({ x: 5, y: 20 }); // нажали в (105, 220)
+  hud.moveTo(405, 520);
+  assert.deepEqual([hud.bounds.x, hud.bounds.y], [400, 500]);
+});
+
 test("щелчок без движения место не меняет", (t) => {
   const hud = setup(t);
   hud.mover.setHover(true);

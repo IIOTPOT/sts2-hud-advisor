@@ -146,6 +146,8 @@
   };
 
   let lang = "en";
+  // Клавиши в текстах — как на Mac (⌃⌥); на остальных системах это Ctrl+Alt.
+  const MAC = /mac/i.test(root.navigator?.platform || "mac");
 
   const api = {
     STRINGS,
@@ -156,7 +158,8 @@
       if (next === "ru" || next === "en") lang = next;
     },
     tx(key, params = {}) {
-      return STRINGS[key][lang].replace(/\{(\w+)\}/g, (_m, name) => String(params[name]));
+      const text = STRINGS[key][lang].replace(/\{(\w+)\}/g, (_m, name) => String(params[name]));
+      return MAC ? text : text.replaceAll("⌃⌥", "Ctrl+Alt+");
     },
     pattern: (key) => PATTERNS[key][lang]
   };

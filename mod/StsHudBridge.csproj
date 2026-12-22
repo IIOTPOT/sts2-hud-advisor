@@ -16,7 +16,7 @@
     <AssemblyName>$(ModName)</AssemblyName>
     <Version>$(ModVersion)</Version>
 
-    <!-- macOS Apple Silicon defaults; override in local.props if needed. -->
+    <!-- Defaults for a direct "dotnet build" on Apple Silicon. "npm run mod" passes the paths of this computer. -->
     <STS2GamePath Condition="'$(STS2GamePath)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents</STS2GamePath>
     <GameDataDir Condition="'$(GameDataDir)' == ''">$(STS2GamePath)/Resources/data_sts2_macos_arm64</GameDataDir>
     <ModsOutputDir Condition="'$(ModsOutputDir)' == ''">$(STS2GamePath)/MacOS/mods/$(ModName)</ModsOutputDir>

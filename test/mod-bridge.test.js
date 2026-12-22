@@ -4,6 +4,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
+const { gameDataDirs } = require("../src/advisor/platform-paths");
 const {
   DEFAULT_MAX_AGE_MS,
   buildModAnalysis,
@@ -199,7 +200,7 @@ test("mod-bridge/readModState: missing, corrupt, BOM and valid files", () => {
 test("game-save/modded: current_run.save from <steamId>/modded/profileN is a candidate", () => {
   const { listCurrentRunSaveCandidates } = require("../src/advisor/game-save");
   const home = fs.mkdtempSync(path.join(os.tmpdir(), "mod-bridge-home-"));
-  const base = path.join(home, "Library", "Application Support", "SlayTheSpire2", "steam", "76561198000000000");
+  const base = path.join(gameDataDirs({ home })[0], "steam", "76561198000000000");
   const plain = path.join(base, "profile1", "saves");
   const modded = path.join(base, "modded", "profile1", "saves");
   fs.mkdirSync(plain, { recursive: true });
@@ -216,7 +217,7 @@ test("game-save/modded: current_run.save from <steamId>/modded/profileN is a can
 test("run-history/modded: history from <steamId>/modded/profileN is scanned too", () => {
   const { historyDirs } = require("../src/advisor/review/run-history");
   const home = fs.mkdtempSync(path.join(os.tmpdir(), "mod-bridge-history-"));
-  const base = path.join(home, "Library", "Application Support", "SlayTheSpire2", "steam", "76561198000000000");
+  const base = path.join(gameDataDirs({ home })[0], "steam", "76561198000000000");
   fs.mkdirSync(path.join(base, "profile1", "saves", "history"), { recursive: true });
   fs.mkdirSync(path.join(base, "modded", "profile2", "saves", "history"), { recursive: true });
   const dirs = historyDirs(home);

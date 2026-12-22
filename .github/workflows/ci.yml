@@ -10,8 +10,20 @@ permissions:
   contents: read
 
 jobs:
-  check:
-    runs-on: macos-latest
+  test:
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, name: Linux, optional: false }
+          - { os: windows-latest, name: Windows, optional: false }
+          # Optional: GitHub sometimes has no free macOS runner, and that must not turn the run red.
+          # The project is developed on macOS, so the same commands are run there before each release.
+          - { os: macos-latest, name: macOS (optional), optional: true }
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.optional }}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -22,3 +34,18 @@ jobs:
       - run: npm run check
       # Only committed files and an empty home folder.
       - run: npm run test:clean
+      # The installer through its wrapper; it changes nothing.
+      - if: runner.os != 'Windows'
+        run: ./install.sh --dry-run --skip-mod
+      - if: runner.os == 'Windows'
+        shell: cmd
+        run: install.cmd --dry-run --skip-mod
+      # The real HUD window with a synthetic game state. Informative for now: runners have no real screen.
+      - name: HUD starts (informative)
+        if: runner.os == 'Linux'
+        continue-on-error: true
+        run: xvfb-run -a npm run smoke:hud
+      - name: HUD starts (informative)
+        if: runner.os != 'Linux'
+        continue-on-error: true
+        run: npm run smoke:hud

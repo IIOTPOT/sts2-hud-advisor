@@ -19,6 +19,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { app, BrowserWindow } = require("electron");
+require("../src/advisor/no-keychain").disableKeychain(app);
 
 const ROOT = path.resolve(__dirname, "..");
 const UI = process.argv.includes("--ui=ru") ? "ru" : "en";

@@ -42,6 +42,8 @@ async function probeStatus(probe, okValue, missingValue) {
 async function runDiagnostics(deps) {
   const d = deps || makeDefaultDeps();
   const out = {};
+  // OCR, окно игры и разрешения есть только на macOS: на других системах важен лишь сейв.
+  const macOnly = !deps && process.platform !== "darwin";
 
   out.tesseract = await probeStatus(d.findTesseract, "ok", "missing");
   out.swift = await probeStatus(d.findSwift, "ok", "missing");
@@ -84,6 +86,9 @@ async function runDiagnostics(deps) {
     out.savePath = error?.message ? `missing: ${error.message}` : "missing";
   }
 
+  if (macOnly) {
+    for (const key of ["tesseract", "swift", "gameWindow", "screenRecording", "accessibility"]) out[key] = "macOS only";
+  }
   return out;
 }
 

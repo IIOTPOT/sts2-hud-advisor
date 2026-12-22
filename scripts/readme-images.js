@@ -7,6 +7,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { app, BrowserWindow } = require("electron");
+require("../src/advisor/no-keychain").disableKeychain(app);
 
 const ROOT = path.resolve(__dirname, "..");
 const FIXTURES = path.join(ROOT, "test", "fixtures", "mod-bridge");

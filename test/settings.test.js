@@ -152,7 +152,7 @@ test("настройки: форма панели не сбрасывает ме
   try {
     const settingsPath = path.join(dir, "settings.json");
     const { saveSettings, updateSettings, loadSettings } = require("../src/advisor/settings");
-    const kept = { scale: 1.3, position: "top-right", offsetX: 40, offsetY: -10, compact: false, eco: "battery" };
+    const kept = { scale: 1.3, position: "top-right", offsetX: 40, offsetY: -10, displayId: 3, compact: false, eco: "battery" };
     saveSettings({ overlay: kept, language: "ru", toolPaths: { swift: "/x/swift" } }, { settingsPath });
     // Ровно те поля, которые шлёт src/renderer/panel.js.
     updateSettings({ overlay: { width: 500, height: 640, opacity: 0.8 }, language: "en", toolPaths: { tesseract: null, swift: null }, telemetry: { enabled: false } }, { settingsPath });

@@ -73,7 +73,7 @@ function tick() {
     return;
   }
   if (mod.status === "invalid") {
-    console.log(`файл не подходит (${mod.errors.join("; ")}) — пересобери и переустанови мод: ./mod/build.sh`);
+    console.log(`файл не подходит (${mod.errors.join("; ")}) — пересобери и переустанови мод: npm run mod`);
     return;
   }
   if (mod.status === "stale") {

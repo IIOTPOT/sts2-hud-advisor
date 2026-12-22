@@ -22,8 +22,8 @@ contextBridge.exposeInMainWorld("sts2Hud", {
   reportHover(on) {
     ipcRenderer.send("hud:hover", on === true);
   },
-  drag(phase) {
-    ipcRenderer.send("hud:drag", phase);
+  drag(phase, press) {
+    ipcRenderer.send("hud:drag", phase, press);
   }
 });
 

@@ -17,10 +17,11 @@ const childProcess = require("node:child_process");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
+const { STATE_FILE, gameDataDirs } = require("../src/advisor/platform-paths");
 
 const ROOT = path.resolve(__dirname, "..");
 const GAME_PROCESS = "Slay the Spire 2";
-const STATE_PATH = path.join(os.homedir(), "Library", "Application Support", "SlayTheSpire2", "sts-hud-state.json");
+const STATE_PATH = path.join(gameDataDirs()[0], STATE_FILE);
 
 function arg(name, fallback = null) {
   const i = process.argv.indexOf(name);

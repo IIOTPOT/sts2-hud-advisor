@@ -2,7 +2,7 @@
   "name": "sts2-hud-advisor",
   "version": "0.1.0",
   "private": true,
-  "description": "Read-only advisor overlay for Slay the Spire 2 on macOS: card, combat, shop, event and route advice in a click-through HUD.",
+  "description": "Read-only advisor overlay for Slay the Spire 2: card, combat, shop, event and route advice in a click-through HUD.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/IIOTPOT/sts2-hud-advisor.git"
@@ -11,17 +11,16 @@
   "engines": {
     "node": ">=22.12.0"
   },
-  "os": [
-    "darwin"
-  ],
   "scripts": {
     "start": "electron .",
-    "setup": "./install.sh",
+    "setup": "node scripts/install.js",
+    "mod": "node scripts/build-mod.js",
     "data:local": "node scripts/build-local-data.js",
     "doctor": "node scripts/doctor.js",
     "check": "node scripts/check.js",
     "test": "node --test test/**/*.test.js",
     "test:clean": "node scripts/test-clean.js",
+    "smoke:hud": "node scripts/smoke-hud.js",
     "test:e2e": "node scripts/e2e-image-check.js",
     "capture:window": "node scripts/capture-game-window.js",
     "extract:strings": "node scripts/extract-game-strings.js",
@@ -76,6 +75,8 @@
     "advisor",
     "mod",
     "macos",
+    "windows",
+    "linux",
     "electron"
   ],
   "author": "IIOTPOT",

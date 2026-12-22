@@ -27,5 +27,6 @@ body:
   - type: input
     id: system
     attributes:
-      label: macOS version and Mac model
-      placeholder: macOS 15, M2
+      label: System
+      description: On Linux also say if the game is native or runs under Proton, and X11 or Wayland.
+      placeholder: macOS 15, M2 / Windows 11 / Ubuntu 24.04, Proton, Wayland

@@ -9,10 +9,10 @@
 // для свободного текста причин и планов, по известным английским названиям целыми словами.
 
 const fs = require("node:fs");
-const os = require("node:os");
 const path = require("node:path");
 
 const { localDataDir, localNames } = require("./local-data");
+const { gameDataDirs, newestFile } = require("./platform-paths");
 
 const DATA_PATH = path.resolve(__dirname, "..", "..", "data", "localized-names.json");
 // Порядок важен при совпадении английских имён в разных разделах.
@@ -52,29 +52,23 @@ function englishTitles(dataPath) {
 function detectGameLanguage(options = {}) {
   const now = Date.now();
   if (!options.noCache && languageCache.value && now - languageCache.at < 60000) return languageCache.value;
-  const root = options.root || path.join(os.homedir(), "Library", "Application Support", "SlayTheSpire2");
-  let best = null;
-  for (const group of ["steam", "default"]) {
-    let dirs = [];
-    try {
-      dirs = fs.readdirSync(path.join(root, group));
-    } catch {
-      continue;
-    }
-    for (const dir of dirs) {
-      const file = path.join(root, group, dir, "settings.save");
+  const files = [];
+  for (const root of options.root ? [options.root] : gameDataDirs()) {
+    for (const group of ["steam", "default"]) {
+      let dirs = [];
       try {
-        const stat = fs.statSync(file);
-        if (!best || stat.mtimeMs > best.mtime) best = { file, mtime: stat.mtimeMs };
+        dirs = fs.readdirSync(path.join(root, group));
       } catch {
-        // Нет файла — дальше.
+        continue;
       }
+      for (const dir of dirs) files.push(path.join(root, group, dir, "settings.save"));
     }
   }
+  const best = newestFile(files);
   let lang = "eng";
   if (best) {
     try {
-      const match = fs.readFileSync(best.file, "utf8").match(/"language"\s*:\s*"([a-z]{2,4})"/);
+      const match = fs.readFileSync(best, "utf8").match(/"language"\s*:\s*"([a-z]{2,4})"/);
       if (match) lang = match[1];
     } catch {
       // Не прочитали — английский.
