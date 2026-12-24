@@ -20,6 +20,10 @@ const HAND_LIMIT = 10;
 const TURN_DRAW = 5;
 const SAMPLES = 6;
 const SHORTLIST = 5;
+// Взять несколько карт: наборы — из стольких лучших одиночных, дальше замены по одной карте среди всех вариантов.
+const TAKE_START = 4;
+const QUICK_SAMPLES = 3;
+const SWAP_ROUNDS = 3;
 const MAX_HEADLINE = 70;
 const MAX_DETAIL = 230;
 
@@ -207,14 +211,22 @@ function runTurn(combat, state, hand, overrides = {}) {
 
 function planValue(plan) {
   if (!plan || plan.status === "waiting" || plan.status === "no_data") return -Infinity;
-  const base = Number.isFinite(plan.score) ? plan.score : -num(plan.hpLoss);
+  // «Сначала добор»: score плана — оценка до добора (сыграно только открытие). Сравниваем по ожидаемой — с ходом,
+  // доигранным новой рукой.
+  const expected = plan.draw?.expScore;
+  const base = Number.isFinite(expected) ? expected : Number.isFinite(plan.score) ? plan.score : -num(plan.hpLoss);
   return plan.lethal || plan.status === "lethal" ? base + 1e4 : base;
+}
+
+// Потеря HP хода: с добором — средняя по доборам, а не «если после добора ничего не сыграть».
+function planLoss(plan) {
+  return plan.status !== "lethal" && Number.isFinite(plan.draw?.expLoss) ? plan.draw.expLoss : num(plan.hpLoss);
 }
 
 function average(runs) {
   const score = runs.reduce((s, r) => s + r.score, 0) / runs.length;
   const lethalShare = runs.filter((r) => r.plan.status === "lethal").length / runs.length;
-  const hpLoss = runs.reduce((s, r) => s + num(r.plan.hpLoss), 0) / runs.length;
+  const hpLoss = runs.reduce((s, r) => s + planLoss(r.plan), 0) / runs.length;
   return { score, lethalShare, hpLoss, first: runs[0] };
 }
 
@@ -279,22 +291,23 @@ function adviseTake(combat, select, state, rule) {
     const room = Math.max(0, HAND_LIMIT - hand.length - taken.length);
     return sampleDraws(pileOf(taken), Math.min(TURN_DRAW, room), SAMPLES);
   };
-  const turnOf = (taken, drawn) => {
+  const turnOf = (taken, drawn, quick) => {
+    const turnState = quick ? { ...state, quickLook: true } : state;
     const takenHand = taken.map((c) => asHandCard(c, rule.free));
     if (!rule.beforeDraw) {
       const pile = pileOf(taken);
-      return runTurn(combat, state, [...hand, ...takenHand.slice(0, space)], { ...overrides, drawPileCards: pile, drawPile: pile.length });
+      return runTurn(combat, turnState, [...hand, ...takenHand.slice(0, space)], { ...overrides, drawPileCards: pile, drawPile: pile.length });
     }
     const left = removeOnce(pileOf(taken), drawn);
     // «Взяли A, вытянули B» и «взяли B, вытянули A» — одно и то же состояние: считаем один раз.
-    const key = `${cardsKey([...taken, ...drawn])}|${cardsKey(left)}`;
+    const key = `${quick ? "quick|" : ""}${cardsKey([...taken, ...drawn])}|${cardsKey(left)}`;
     if (!turns.has(key)) {
-      turns.set(key, runTurn(combat, state, [...hand, ...takenHand, ...drawn.map((c) => ({ ...c, canPlay: !isJunk(c) }))],
+      turns.set(key, runTurn(combat, turnState, [...hand, ...takenHand, ...drawn.map((c) => ({ ...c, canPlay: !isJunk(c) }))],
         { ...overrides, drawPileCards: left, drawPile: left.length }));
     }
     return turns.get(key);
   };
-  const evalSet = (taken) => average(drawsFor(taken).map((drawn) => turnOf(taken, drawn)));
+  const evalSet = (taken, quick = false) => average(drawsFor(taken).slice(0, quick ? QUICK_SAMPLES : SAMPLES).map((drawn) => turnOf(taken, drawn, quick)));
 
   // Рука полна (лимит 10): взятая карта уйдёт в сброс (CardPileCmd.Add при полной руке).
   if (!rule.beforeDraw && space === 0) {
@@ -302,24 +315,39 @@ function adviseTake(combat, select, state, rule) {
     if (min === 0) return result(select, rule, [], tr("select.skipHandIsFull"), tr("select.cardsInHandThePicked", { handCount: hand.length }), none, none, []);
   }
   const options = uniqueOptions(offered);
-  const singles = options.map((o) => ({ ...o, value: isJunk(o.card) ? null : evalSet([o.card]) }));
+  let k = Math.min(max, space || max);
+  if (k < min) k = min;
+  // Берём одну — точный расчёт; несколько — одиночные нужны только для отбора, хватает прикидки.
+  const singles = options.map((o) => ({ ...o, value: isJunk(o.card) ? null : evalSet([o.card], k > 1) }));
   const ranked = singles.filter((o) => o.value).sort((a, b) => b.value.score - a.value.score);
   const junkOnly = singles.filter((o) => !o.value);
   const base = evalSet([]);
-  let k = Math.min(max, space || max);
-  if (k < min) k = min;
   let best = null;
   if (k <= 0) best = { set: [], value: base };
   else if (k === 1) {
     const top = ranked[0] || null;
     best = top ? { set: [top.card], value: top.value } : null;
   } else {
-    const shortlist = ranked.slice(0, SHORTLIST);
+    const shortlist = ranked.slice(0, TAKE_START);
     // Не хватает полезных — добираем мусором (выбор обязателен).
     for (const j of junkOnly) if (shortlist.reduce((s, o) => s + o.count, 0) < k) shortlist.push(j);
-    for (const set of setsOf(shortlist, k)) {
+    const tried = new Set();
+    const attempt = (set) => {
+      const key = cardsKey(set);
+      if (tried.has(key)) return;
+      tried.add(key);
       const value = evalSet(set);
       if (!best || value.score > best.value.score) best = { set, value };
+    };
+    setsOf(shortlist, k).forEach(attempt);
+    // Карта, слабая в одиночку, бывает лучшей в паре: меняем по одной карте лучшего набора на каждую из остальных.
+    for (let round = 0; best && round < SWAP_ROUNDS; round += 1) {
+      const from = best.set;
+      from.forEach((_, i) => ranked.forEach((o) => {
+        const rest = from.filter((__, j) => j !== i);
+        if (rest.filter((c) => sameCard(c, o.card)).length < o.count) attempt([...rest, o.card]);
+      }));
+      if (best.set === from) break;
     }
   }
   if (!best && junkOnly.length && min > 0) best = { set: [junkOnly[0].card], value: base };

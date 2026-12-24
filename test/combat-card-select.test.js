@@ -91,6 +91,41 @@ test("combat-select/identical cards are counted once: five Strikes are 6 cases, 
   assert.ok(runs <= 24, `${runs} simulations`);
 });
 
+test("combat-select/«draw first» turns are compared by the expected result after the draw, not by the opening alone", () => {
+  // Смертельный удар, спасает только добор: блок в колоде. Второй добор (Soul) лучше, чем ещё одна атака.
+  const soul = () => card("CARD.SOUL", "loc:Soul", "Skill", 0, { Cards: { base: 2, value: 2 } }, { keywords: ["Exhaust"] });
+  const wall = () => card("CARD.DEFEND_SILENT", "loc:Defend", "Skill", 1, { Block: { base: 12, value: 12 } });
+  const pile = [strike(), soul(), wall(), wall(), strike(), strike()];
+  const take = (cards) => advise(scenario({
+    energy: 2, hp: 12, hand: [strike()], enemies: [foe(120, 20)], drawPileCards: pile,
+    select: { kind: "pile", pile: "Draw", purpose: "TUTOR.selectionScreenPrompt", cards }
+  }));
+  const a = take([strike(), soul()]);
+  // По оценке до добора Soul — «ничего не сделали» (хуже Strike, с которой игрок погибает); верно — Soul.
+  assert.deepEqual(picks(a), ["Soul"]);
+  assert.equal(a.plan.status, "draw_chance");
+  assert.ok(Number.isFinite(a.plan.draw.expScore));
+  // Потеря — после ожидаемого добора, а не 0 «до удара врага».
+  assert.equal(a.combatSelect.hpLoss, Math.round(a.plan.draw.expLoss));
+  assert.ok(a.combatSelect.hpLoss > 0);
+  assert.equal(a.combatSelect.ranked[0].score, Math.round(a.plan.draw.expScore * 10) / 10);
+});
+
+test("combat-select/take two: a card that is weak alone but best next to the top one is found (Neow's Fury)", () => {
+  // Энергии на одну атаку. Сила за 0 в одиночку слабее всех атак, но с ударом по пять раз она лучшая пара.
+  const small = (n) => card(`CARD.TEST_SMALL_${n}`, `loc:Small ${n}`, "Attack", 1, dmg(n));
+  const flurry = () => card("CARD.TEST_FLURRY", "loc:Flurry", "Attack", 1, { ...dmg(5), Repeat: { base: 5, value: 5 } });
+  const flex = () => card("CARD.TEST_FLEX", "loc:Flex", "Skill", 0, { StrengthPower: { base: 2, value: 2 } });
+  const cards = [small(19), small(20), small(21), small(22), small(23), small(24), flurry(), flex()];
+  const a = advise(scenario({
+    energy: 1, hand: [], enemies: [foe(200, 0)], discardPileCards: cards,
+    select: { kind: "pile", pile: "Discard", purpose: "NEOWS_FURY.selectionScreenPrompt", minSelect: 0, maxSelect: 2, cards }
+  }));
+  const ranked = a.combatSelect.ranked.map((r) => r.name);
+  assert.ok(!ranked.slice(0, 5).some((n) => /Flex/.test(n)), ranked.join());
+  assert.deepEqual(picks(a).map((n) => n.replace("Test ", "")).sort(), ["Flex", "Flurry"]);
+});
+
 test("combat-select/lethal only with one card of the draw pile (Tutor): take The Hunt, reason «летал»", () => {
   const advice = advise(scenario({
     energy: 2, hand: [strike()], enemies: [foe(21)],

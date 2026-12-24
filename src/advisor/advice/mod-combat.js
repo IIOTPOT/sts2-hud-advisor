@@ -75,12 +75,18 @@ function varNumber(v) {
   return null;
 }
 
+// База карт проверяет даты своих файлов при каждом поиске; за один совет она не меняется — ищем имя один раз.
+let DB_CARDS = null;
 function dbCard(card) {
+  if (DB_CARDS && DB_CARDS.has(card.name)) return DB_CARDS.get(card.name);
+  let found = null;
   try {
-    return findCardByName(card.name) || null;
+    found = findCardByName(card.name) || null;
   } catch {
-    return null;
+    // базы нет — карта без описания
   }
+  if (DB_CARDS) DB_CARDS.set(card.name, found);
+  return found;
 }
 
 // Карта руки → то, что нужно эвристике: стоимость, урон (по каждому врагу), удары, блок, дебаффы.
@@ -3261,7 +3267,10 @@ function twinBits(keys) {
     return i > 0 && prev >= 0 ? 1 << prev : 0;
   });
 }
-const skipsTwin = (mask, twins) => twins.some((bit, i) => bit && mask & (1 << i) && !(mask & bit));
+function skipsTwin(mask, twins) {
+  for (let i = 1; i < twins.length; i += 1) if (twins[i] && mask & (1 << i) && !(mask & twins[i])) return true;
+  return false;
+}
 
 // Для каждого возможного добора: вытянутые карты по убыванию пользы на энергию; карта входит в план, если на
 // неё хватает энергии и оценка от неё растёт (симуляция всего набора — блок сверх удара и лишний урон не в счёт).
@@ -4139,10 +4148,12 @@ function adviseModCombat(combat, state = {}) {
   } : null;
   const chemX = relics.find((r) => r.rule && r.rule.kind === "xBonus");
   PARSE_FX = { xBonus: chemX ? relicValue(chemX) : 0 };
+  DB_CARDS = new Map();
   let advice;
   try {
     advice = buildCombatAdvice(combat, { ...state, relicsParsed: relics });
   } finally {
+    DB_CARDS = null;
     WALK_FX = null;
     PARSE_FX = { xBonus: 0 };
   }
@@ -4951,7 +4962,9 @@ function buildCombatAdvice(combat, state = {}) {
   // средняя оценка, шанс выжить и средняя потеря HP. Самоурон, который убивает, не предлагаем.
   const LOOK_POOL = 8;
   // Бюджет симуляций взгляда вперёд на один совет (детерминированный: не по часам) — ~30 мс на тяжёлой руке.
-  const LOOK_SIM_BUDGET = 900;
+  // quickLook — прикидка для экрана выбора карт (combat-select.js: отбор одиночных карт); обычный ход — полный.
+  const LOOK_SIM_BUDGET = state.quickLook ? 100 : 900;
+  const LOOK_MIN_SETS = state.quickLook ? 1 : 4;
   let lookSims = 0;
   const bestAfter = (r, pool, handAfter, poolTwins) => {
     let top = null;
@@ -4980,10 +4993,10 @@ function buildCombatAdvice(combat, state = {}) {
     const allSets = drawSets(asArray(combat.drawPileCards), asArray(combat.discardPileCards), Math.min(r.draw.cards, r.draw.space));
     const rest = candidates.filter((c) => !r.subset.some((x) => x === c || x.index === c.index))
       .map((c) => (c.costsX && !c.potion && c.xAt(r.energyLeft)) || c);
-    // Бюджет исчерпан другими открытиями — равномерная часть доборов (не меньше 4).
+    // Бюджет исчерпан другими открытиями — равномерная часть доборов (не меньше LOOK_MIN_SETS).
     const perSet = 1 << Math.min(LOOK_POOL, rest.length + Math.min(r.draw.cards, r.draw.space));
     const left = Math.max(0, LOOK_SIM_BUDGET - lookSims);
-    const keep = Math.max(4, Math.min(allSets.length, Math.floor(left / perSet)));
+    const keep = Math.max(LOOK_MIN_SETS, Math.min(allSets.length, Math.floor(left / perSet)));
     const step = Math.max(1, Math.ceil(allSets.length / keep));
     const sets = allSets.filter((_, k) => k % step === 0);
     let ok = 0;
@@ -5381,7 +5394,7 @@ function buildCombatAdvice(combat, state = {}) {
         pick: null,
         plan: planOf(r, {
           status: "draw_chance", threatened: true, survives: chance.survival === 1,
-          hpLoss: r.lossBy.self, draw: { ...r.draw, survival: chance.survival, samples: chance.samples },
+          hpLoss: r.lossBy.self, draw: { ...r.draw, survival: chance.survival, expLoss: chance.expLoss, expScore: chance.expScore, samples: chance.samples },
           provisional: true
         })
       };
@@ -5414,7 +5427,7 @@ function buildCombatAdvice(combat, state = {}) {
         pick: null,
         plan: planOf(r, {
           status: threatened ? "danger" : "plan", hpLoss: Math.round(o.expLoss), survives: o.survival === 1,
-          draw: { ...r.draw, survival: o.survival, expLoss: o.expLoss, samples: o.samples }, provisional: true
+          draw: { ...r.draw, survival: o.survival, expLoss: o.expLoss, expScore: o.expScore, samples: o.samples }, provisional: true
         })
       };
     }
