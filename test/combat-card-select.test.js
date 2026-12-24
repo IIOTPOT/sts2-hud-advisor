@@ -76,7 +76,19 @@ test("combat-select/screenshot (Foregone Conclusion, pick 2 of the draw pile bef
   assert.match(advice.detail, /по раздаче/);
   // Английские имена (перевод в скобках добавляет HUD по localNames).
   assert.doesNotMatch(advice.recommendation, /[А-Яа-я]{3,}\)/);
-  assert.ok(runs > 0 && runs <= 60000, `${runs} simulations`);
+  assert.ok(runs > 0 && runs <= 32000, `${runs} simulations`);
+});
+
+test("combat-select/identical cards are counted once: five Strikes are 6 cases, not 32 subsets", () => {
+  const before = simulationCount();
+  const advice = advise(scenario({
+    energy: 5, hand: Array.from({ length: 5 }, strike), enemies: [foe(200)], drawPileCards: [hunt()],
+    select: { kind: "pile", pile: "Draw", purpose: "TUTOR.selectionScreenPrompt", cards: [hunt()] }
+  }));
+  const runs = simulationCount() - before;
+  assert.deepEqual(picks(advice), ["The Hunt"]);
+  // Без карты — 6 случаев, с The Hunt — 12 (минус невозможный по энергии); полный перебор — 32 + 63.
+  assert.ok(runs <= 24, `${runs} simulations`);
 });
 
 test("combat-select/lethal only with one card of the draw pile (Tutor): take The Hunt, reason «летал»", () => {

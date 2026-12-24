@@ -3245,6 +3245,24 @@ function chanceAny(good, size, n) {
   return 1 - none;
 }
 
+// Ключ добора: какие карты и в каком порядке. Одинаковые карты колоды дают одинаковые доборы — считаем один раз.
+const rawKeys = new WeakMap();
+function rawKey(card) {
+  if (!rawKeys.has(card)) rawKeys.set(card, JSON.stringify(card));
+  return rawKeys.get(card);
+}
+const setKey = (set) => set.map(rawKey).join(";");
+
+// Одинаковые карты набора взаимозаменяемы: наборы, где вторая копия взята без первой, повторяют уже посчитанный.
+// Возвращает для каждой карты бит её предыдущей копии (0 — копий раньше нет).
+function twinBits(keys) {
+  return keys.map((key, i) => {
+    const prev = key === null ? -1 : keys.lastIndexOf(key, i - 1);
+    return i > 0 && prev >= 0 ? 1 << prev : 0;
+  });
+}
+const skipsTwin = (mask, twins) => twins.some((bit, i) => bit && mask & (1 << i) && !(mask & bit));
+
 // Для каждого возможного добора: вытянутые карты по убыванию пользы на энергию; карта входит в план, если на
 // неё хватает энергии и оценка от неё растёт (симуляция всего набора — блок сверх удара и лишний урон не в счёт).
 function drawnPlay(r, subset, targetOrder, startTarget, energyLeft, dc, groups, gainOf, effective) {
@@ -3257,7 +3275,17 @@ function drawnPlay(r, subset, targetOrder, startTarget, energyLeft, dc, groups, 
   let lossSum = 0;
   let dealtSum = 0;
   let n = 0;
+  const seen = new Map();
   for (const set of sets) {
+    const key = setKey(set);
+    const known = seen.get(key);
+    if (known) {
+      gainSum += known.gain;
+      lossSum += known.loss;
+      dealtSum += known.dealt;
+      n += 1;
+      continue;
+    }
     const drawn = set
       .map((raw, k) => {
         const pc = byKey.get(`${raw.id}|${raw.upgraded ? 1 : 0}`);
@@ -3286,7 +3314,9 @@ function drawnPlay(r, subset, targetOrder, startTarget, energyLeft, dc, groups, 
     }
     // Добор с вытянутой карты ценен, только если на новые карты останется энергия.
     if (left <= 0) chain = 0;
-    gainSum += Math.min(curScore - r.score + chain, DRAW_GAIN_CAP * Math.max(1, effective));
+    const gain = Math.min(curScore - r.score + chain, DRAW_GAIN_CAP * Math.max(1, effective));
+    seen.set(key, { gain, loss: curLoss, dealt: curDealt });
+    gainSum += gain;
     lossSum += curLoss;
     dealtSum += curDealt;
     n += 1;
@@ -4674,7 +4704,10 @@ function buildCombatAdvice(combat, state = {}) {
   const results = [];
   const n = candidates.length;
   // mask = 0 — «ничего не играть» (бывает лучшим, например при смертельных шипах).
+  const handKeys = new Map(hand.map((c, i) => [c, rawKey(asArray(combat.hand)[i])]));
+  const twins = twinBits(candidates.map((c) => handKeys.get(c) || null));
   for (let mask = 0; mask < 1 << n; mask += 1) {
+    if (skipsTwin(mask, twins)) continue;
     const subset = [];
     let cost = 0;
     for (let i = 0; i < n; i += 1) {
@@ -4920,7 +4953,7 @@ function buildCombatAdvice(combat, state = {}) {
   // Бюджет симуляций взгляда вперёд на один совет (детерминированный: не по часам) — ~30 мс на тяжёлой руке.
   const LOOK_SIM_BUDGET = 900;
   let lookSims = 0;
-  const bestAfter = (r, pool, handAfter) => {
+  const bestAfter = (r, pool, handAfter, poolTwins) => {
     let top = null;
     // Наборы дороже энергии (с учётом энергии от карт набора) отсекаем до сортировки и симуляции.
     const budget = r.energyLeft + pool.reduce((sum, c) => sum + (c.energyGain || 0), 0);
@@ -4933,8 +4966,10 @@ function buildCombatAdvice(combat, state = {}) {
       if (costOf[mask] > budget) continue;
       const sub = pool.filter((_, i) => mask & (1 << i)).sort(cardOrder);
       if (!energyWalk(sub, r.energyLeft, Number.isFinite(r.starsLeft) ? r.starsLeft : stars)) continue;
-      const sim = simulate([...r.subset, ...sub], enemies, player, r.targetOrder, r.startTarget, handAfter);
+      // Бюджет считает и пропущенные повторы: выборка доборов от их пропуска не меняется.
       lookSims += 1;
+      if (skipsTwin(mask, poolTwins)) continue;
+      const sim = simulate([...r.subset, ...sub], enemies, player, r.targetOrder, r.startTarget, handAfter);
       sim.score = scorePlan(sim, ctx);
       if (!top || sim.score > top.score) top = sim;
     }
@@ -4954,10 +4989,18 @@ function buildCombatAdvice(combat, state = {}) {
     let ok = 0;
     let scoreSum = 0;
     let lossSum = 0;
+    const seen = new Map();
     for (const set of sets) {
-      const drawn = set.map((raw, k) => parseHandCard({ ...raw, canPlay: null }, 300 + k, r.energyLeft, enemies));
-      const pool = [...rest, ...drawn.filter((c) => c.playable)].slice(0, LOOK_POOL);
-      const top = bestAfter(r, pool, [...hand, ...drawn]);
+      const key = setKey(set);
+      if (!seen.has(key)) {
+        const drawn = set.map((raw, k) => parseHandCard({ ...raw, canPlay: null }, 300 + k, r.energyLeft, enemies));
+        const pool = [...rest, ...drawn.filter((c) => c.playable)].slice(0, LOOK_POOL);
+        const keys = pool.map((c) => (c.index >= 300 && c.index < 400 && drawn.includes(c) ? `drawn ${rawKey(set[c.index - 300])}` : handKeys.get(c) || null));
+        const before = lookSims;
+        const best = bestAfter(r, pool, [...hand, ...drawn], twinBits(keys));
+        seen.set(key, { best, sims: lookSims - before });
+      } else lookSims += seen.get(key).sims;
+      const top = seen.get(key).best;
       if (top.hpLoss < player.hp) ok += 1;
       scoreSum += top.score;
       lossSum += top.hpLoss;

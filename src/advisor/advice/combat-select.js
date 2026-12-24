@@ -132,6 +132,27 @@ function asHandCard(card, free) {
   };
 }
 
+// Состав набора без порядка — ключ состояния. Карта из окна выбора и та же карта в стопке приходят от мода с
+// разными пустыми полями и с уроном по целям (vs) или без него: если vs ничего не добавляет, это одна карта.
+const cardKeys = new WeakMap();
+function cardKey(card) {
+  if (!cardKeys.has(card)) cardKeys.set(card, buildCardKey(card));
+  return cardKeys.get(card);
+}
+
+function buildCardKey(card) {
+  return JSON.stringify(card, (name, v) => {
+    if (v === null || name === "canPlay" || name === "index") return undefined;
+    if (!v || typeof v !== "object" || Array.isArray(v)) return v;
+    const sameVs = Array.isArray(v.vs) && v.vs.every((x) => x === v.value);
+    return Object.fromEntries(Object.keys(v).sort().filter((k) => !(k === "vs" && sameVs)).map((k) => [k, v[k]]));
+  });
+}
+
+function cardsKey(cards) {
+  return cards.map(cardKey).sort().join(";");
+}
+
 function removeOnce(list, cards) {
   const out = list.slice();
   for (const c of cards) {
@@ -251,21 +272,29 @@ function adviseTake(combat, select, state, rule) {
   // Колода добора без выбранного; до раздачи — ещё TURN_DRAW карт из неё (выборка).
   const pileOf = (taken) => (select.pile === "Draw" || rule.beforeDraw
     ? removeOnce(asArray(combat.drawPileCards), taken) : asArray(combat.drawPileCards));
-  const evalSet = (taken) => {
+  const turns = new Map();
+  // Раздачи варианта (до раздачи — выборка; иначе состояние одно) и ход для раздачи номер k.
+  const drawsFor = (taken) => {
+    if (!rule.beforeDraw) return [null];
+    const room = Math.max(0, HAND_LIMIT - hand.length - taken.length);
+    return sampleDraws(pileOf(taken), Math.min(TURN_DRAW, room), SAMPLES);
+  };
+  const turnOf = (taken, drawn) => {
     const takenHand = taken.map((c) => asHandCard(c, rule.free));
     if (!rule.beforeDraw) {
-      const r = runTurn(combat, state, [...hand, ...takenHand.slice(0, space)], { ...overrides, drawPileCards: pileOf(taken), drawPile: pileOf(taken).length });
-      return average([r]);
+      const pile = pileOf(taken);
+      return runTurn(combat, state, [...hand, ...takenHand.slice(0, space)], { ...overrides, drawPileCards: pile, drawPile: pile.length });
     }
-    const rest = pileOf(taken);
-    const room = Math.max(0, HAND_LIMIT - hand.length - takenHand.length);
-    const draws = sampleDraws(rest.filter((c) => c), Math.min(TURN_DRAW, room), SAMPLES);
-    return average(draws.map((drawn) => {
-      const left = removeOnce(rest, drawn);
-      return runTurn(combat, state, [...hand, ...takenHand, ...drawn.map((c) => ({ ...c, canPlay: !isJunk(c) }))],
-        { ...overrides, drawPileCards: left, drawPile: left.length });
-    }));
+    const left = removeOnce(pileOf(taken), drawn);
+    // «Взяли A, вытянули B» и «взяли B, вытянули A» — одно и то же состояние: считаем один раз.
+    const key = `${cardsKey([...taken, ...drawn])}|${cardsKey(left)}`;
+    if (!turns.has(key)) {
+      turns.set(key, runTurn(combat, state, [...hand, ...takenHand, ...drawn.map((c) => ({ ...c, canPlay: !isJunk(c) }))],
+        { ...overrides, drawPileCards: left, drawPile: left.length }));
+    }
+    return turns.get(key);
   };
+  const evalSet = (taken) => average(drawsFor(taken).map((drawn) => turnOf(taken, drawn)));
 
   // Рука полна (лимит 10): взятая карта уйдёт в сброс (CardPileCmd.Add при полной руке).
   if (!rule.beforeDraw && space === 0) {
