@@ -4,17 +4,17 @@
 
 [![Release 0.1.0](https://img.shields.io/badge/release-v0.1.0-e2b85c)](https://github.com/IIOTPOT/sts2-hud-advisor/releases) [![Slay the Spire 2 v0.111.1](https://img.shields.io/badge/Slay%20the%20Spire%202-v0.111.1-8a4fff)](#requirements) [![macOS: played, Windows and Linux: tests only](https://img.shields.io/badge/macOS-played%20%C2%B7%20Windows%20%2F%20Linux%20tests%20only-2f6f4f)](#supported-systems) [![MIT license](https://img.shields.io/badge/license-MIT-4c78c8)](LICENSE)
 
-**A second brain for Slay the Spire 2.** It sees your hand, your deck and the enemy's next move, does the math, and puts the answer on top of the game: *play this, hit that one, you will be left with 56 HP.*
+STS2 HUD Advisor is an advisor that stays on top of Slay the Spire 2. It reads your hand, your deck and the next move of the enemy. Then it calculates your options and shows the result on top of the game. You see which card to play, which enemy to hit and how much HP you will have left.
 
-You still press every button and make every call. The arithmetic is on the house.
+You make every decision and press every button.
 
-<img src="docs/images/hud-combat.en.png" width="560" alt="Turn plan in combat: Inflame, then Strike the middle Nibbit, then Strike the right Fuzzy Wurm Crawler; 4 HP lost, 56 left">
+<img src="docs/images/hud-combat.en.png" width="560" alt="Turn plan in combat: Inflame, then Strike the middle Nibbit, then Strike the right Fuzzy Wurm Crawler. 4 HP lost, 56 left">
 
-- ⚔️ **Plays the turn in its head** before you play it for real: order, targets, lethal, HP after the enemy hits back.
-- 🃏 **Judges every offer against *your* deck**: a tier, a score and a reason you can argue with.
-- 📊 **Backed by 245,000 public runs** from [Spire Codex](https://spire-codex.com) in event and route advice.
-- 🔒 **Read-only and offline.** No clicks, no save edits, no network requests while you play.
-- 👻 **Shows up by itself**, and clicks go straight through it into the game.
+- In combat it calculates the turn before you play it: the order of cards, the targets, lethal, and your HP after the enemy attacks.
+- It judges each offer against your deck. You get a tier, a score and a reason.
+- Event and route advice uses 245,000 public runs from [Spire Codex](https://spire-codex.com).
+- It only reads. It sends no clicks, does not edit saves and makes no network requests while you play.
+- It appears by itself, and clicks go through it into the game.
 
 ## Quick start
 
@@ -30,92 +30,92 @@ git clone https://github.com/IIOTPOT/sts2-hud-advisor.git && cd sts2-hud-advisor
 npm start
 ```
 
-Start the game, accept its prompt about mods, and the first advice is waiting at Neow. Windows, Linux and details: [Installation](#installation).
+Start the game and accept its prompt about mods. The first advice appears at Neow. Windows, Linux and details: [Installation](#installation).
 
-## What you get, screen by screen
+## What it shows on each screen
 
-### ⚔️ Combat: the whole turn, worked out
+### Combat
 
-Energy, block, draw, powers, relics, potions, orbs, Osty, Doom, forging: the HUD simulates your options and shows the best line it found, card by card and target by target. It knows the move scripts of **120 monsters** and all **89 encounters** of the game version it is built for, so it plans for the hit that comes *next* turn too. If the turn is deadly, survival comes first. If nothing saves you, it says so.
+The HUD simulates your options and shows the best line that it found, with the order of cards and a target for each card. The simulation counts energy, block, draw, powers, relics, potions, orbs, Osty, Doom and forging. The HUD knows the move scripts of 120 monsters and all 89 encounters of the game version it is built for. So the plan also prepares for the attack of the next turn. If the turn can kill you, the HUD looks for survival first. If nothing saves you, it says so.
 
-### 🎯 Card choices inside combat: take the right one
+### Card choices in combat
 
-Pull a card from the discard pile, put one on top, discard, exhaust, upgrade: each option is put into the fight and the turn is calculated again.
+Some cards make you choose a card: take one from the discard pile, put one on top of the deck, discard, exhaust or upgrade. The HUD puts each option into the fight and calculates the turn again.
 
 <img src="docs/images/hud-choice.en.png" width="560" alt="Card choice in combat: take Backstab, it gives lethal">
 
-### 🃏 Card rewards: take, or walk away
+### Card rewards
 
-A tier, a score and one short reason. Your deck, relics, act and HP move the numbers, and **Skip** is a real option.
+The HUD gives each card a tier, a score and one short reason. Your deck, relics, act and HP change the numbers. Skip is one of the options.
 
 <img src="docs/images/hud-reward.en.png" width="560" alt="Card reward: Shrug It Off is tier A, Inflame and Anger are tier B, Skip is listed">
 
-### 🔮 Neow and events: gambling with statistics
+### Neow and events
 
-Options are ranked by how often real runs that took them went on to win, compared with the average pick, with curses, HP cost, locked and deadly options taken into account.
+The HUD ranks the options by how often the real runs that took them went on to win, compared with the average pick. It also counts curses, HP cost, locked options and deadly options.
 
 <img src="docs/images/hud-event.en.png" width="560" alt="Neow: Large Capsule is tier A with plus 3.0 points to win rate, Winged Boots is C, Hefty Tablet is D">
 
-### 💰 Shop: spend it like you mean it
+### Shop
 
-What to buy together for the gold you have, card removal included, and what is out of reach.
+The HUD shows what to buy together for the gold that you have, card removal included. It also shows what you cannot afford.
 
 <img src="docs/images/hud-shop.en.png" width="560" alt="Shop: buy Battle Trance and remove Strike, 18 gold left">
 
-### 🔥 Rest site and 🗺️ map: live to see the boss
+### Rest site and map
 
-Rest or upgrade, and which card. On the map: the route, the HP you can expect at the boss, elites and rests on the way.
+At a rest site the HUD says whether to rest or upgrade, and which card to upgrade. On the map it shows the route, the HP you can expect at the boss, and the elites and rest sites on the way.
 
 | Rest site | Map |
 |---|---|
 | ![Rest site: rest for 24 HP, the boss is 2 floors away](docs/images/hud-rest.en.png) | ![Map: go left, about 36 HP at the boss](docs/images/hud-map.en.png) |
 
-### And also
+### Other advice
 
-- **Potions**: when to drink one in combat, which to swap when the slots are full.
-- **Relics**: relic choices and chests.
-- **Cards from the deck**: what to remove, upgrade, transform or enchant.
-- **Crystal Sphere**: where to click ([how it is calculated](docs/CRYSTAL-SPHERE.md)).
-- **After the run**: `npm run review` finds the card choices where you and the numbers disagreed, and your habits.
+- Potions: when to drink one in combat, and which one to swap when the slots are full.
+- Relics: relic choices and chests.
+- Cards from the deck: what to remove, upgrade, transform or enchant.
+- Crystal Sphere: where to click ([how it is calculated](docs/CRYSTAL-SPHERE.md)).
+- After the run: `npm run review` finds the card choices where you and the numbers disagreed. It also finds your habits.
 
-### English or Russian, one key
+### English and Russian
 
-`Ctrl+Option+L` switches the HUD at any moment. Card names stay in English, so you can look them up. If your game runs in one of 15 other languages, the HUD adds the name you see in the game.
+`Ctrl+Option+L` switches the language of the HUD at any moment. Card names stay in English, so you can look them up. If your game runs in one of 15 other languages, the HUD adds the name that you see in the game.
 
 | English | Русский |
 |---|---|
 | ![The same turn plan in English](docs/images/hud-combat.en.png) | ![The same turn plan in Russian](docs/images/hud-combat.ru.png) |
 
-<sub>All pictures are the real HUD drawn from invented game states with `scripts/readme-images.js`, not screenshots of a run. They do not show translated names, because those belong to the game.</sub>
+<sub>All pictures show the real HUD. `scripts/readme-images.js` draws it from invented game states, so the pictures are not screenshots of a run. They do not show translated names, because those names belong to the game.</sub>
 
 ## What it can and cannot do
 
 **It can**
 
-- advise on card rewards, combat, card choices in combat, shops, events, Neow, rest sites, potions, relics, routes, cards from the deck and the Crystal Sphere;
-- show the order of cards, the target of each and the HP you will have left;
-- say when it is not sure: a plan built on an estimate is marked;
-- review your finished runs;
-- speak English and Russian, move wherever you drag it, get smaller, larger, more or less transparent.
+- It advises on card rewards, combat, card choices in combat, shops, events, Neow, rest sites, potions, relics, routes, cards from the deck and the Crystal Sphere.
+- It shows the order of cards, the target of each card and the HP you will have left.
+- It marks a plan that relies on an estimate.
+- It reviews your finished runs.
+- It works in English and Russian. You can drag it, change its size and change its transparency.
 
-**It cannot, and never will**
+**It cannot, and will not**
 
-- play for you: it sends no clicks and no keys to the game;
-- change your saves or the rules of the game;
-- go online while it runs.
+- It does not play for you. It sends no clicks and no keys to the game.
+- It does not change your saves or the rules of the game.
+- It does not go online while it runs.
 
 **Know before you install**
 
-- **macOS on Apple Silicon is the only system it has been played on.** On Windows and Linux the automatic tests and a trial run of the installer pass, but nobody has checked it with the game yet: see [Supported systems](#supported-systems).
-- **No ready-made app to download.** You need Node.js and the .NET SDK, because the mod is built on your computer.
-- **Mods use separate saves.** Your normal progress is safe, but it is not visible while mods are on: see [Mods and your saves](#mods-and-your-saves).
-- **Single player only.** Co-op is not supported.
-- **Game updates can break it.** The mod may need a rebuild, and new or changed cards can be judged wrong until the data is updated.
-- **It is an advisor, not an oracle.** The plan covers this turn and estimates the next ones. Random targets and draws are averaged.
-- **Big hands take longer.** The heaviest card choice in the tests takes under a second on Apple Silicon; an unusual deck can take longer.
-- **Statistics are not destiny.** They show what players pick and how often they win, not what is best for your exact run. For a rare option there may be no data.
-- **Event options keep the language of the game** when the HUD is in English and the game is not.
-- **OCR mode** (macOS, without the mod) is a fallback and makes mistakes.
+- macOS on Apple Silicon is the only system it has been played on. On Windows and Linux the automatic tests and a trial run of the installer pass. Nobody has checked it with the game there yet: see [Supported systems](#supported-systems).
+- There is no ready-made app to download. You need Node.js and the .NET SDK, because the installer builds the mod on your computer.
+- With mods on, the game uses separate saves. Your normal progress is safe, but you cannot see it while mods are on: see [Mods and your saves](#mods-and-your-saves).
+- It supports single player only. It does not support co-op.
+- A game update can break it. You may have to build the mod again. The HUD can judge new or changed cards wrong until the data is updated.
+- The plan calculates this turn and estimates the next turns. It averages random targets and random draws.
+- A big hand takes longer to calculate. The heaviest card choice in the tests takes less than a second on Apple Silicon. An unusual deck can take longer.
+- The statistics show what players pick and how often they win. They do not show what is best for your exact run. For a rare option there may be no data.
+- Event options stay in the language of the game when the HUD is in English and the game is not.
+- OCR mode (macOS, without the mod) is a fallback, and it makes mistakes.
 
 ## How it works
 
@@ -128,10 +128,10 @@ A small mod inside the game writes the visible state to a local JSON file. The H
 
 ## Safe and fair
 
-- **Not a bot.** The app sends no clicks or keys to the game. You make every decision.
-- **Nothing in the game changes.** The mod has no patches, declares `affects_gameplay: false` and does not write saves.
-- **No network while running.** No account, no analytics. The network is used only by `npm ci` during setup and by the scripts that refresh community statistics.
-- **Your data stays on your computer.** What is stored and where: [docs/privacy.md](docs/privacy.md).
+- This is not a bot. The app sends no clicks or keys to the game. You make every decision.
+- Nothing in the game changes. The mod has no patches, declares `affects_gameplay: false` and does not write saves.
+- The HUD uses no network while it runs. It has no account and no analytics. Only `npm ci` during setup and the scripts that refresh community statistics use the network.
+- Your data stays on your computer. What is stored and where: [docs/privacy.md](docs/privacy.md).
 
 ## Requirements
 
@@ -148,7 +148,7 @@ The mod is built on your computer against your own copy of the game, so this rep
 
 | | macOS | Windows | Linux |
 |---|---|---|---|
-| Status | **Played with it.** Apple Silicon; Intel is not tested | **Not tested with the game.** Automatic tests only | **Not tested with the game.** Automatic tests only |
+| Status | **Played with it.** Apple Silicon. Intel is not tested | **Not tested with the game.** Automatic tests only | **Not tested with the game.** Automatic tests only |
 | Advice from the mod | Yes | Should work | Should work, also with the game under Proton |
 | HUD position | Follows the game window | Stays where you put it on the screen | Stays where you put it on the screen |
 | Dragging by the left strip | Yes | Should work | No: use `Ctrl+Alt+G` |
@@ -156,7 +156,12 @@ The mod is built on your computer against your own copy of the game, so this rep
 | Blur behind the card | Yes | No, the background is more solid | No, the background is more solid |
 | Hotkeys | `Ctrl+Option` | `Ctrl+Alt` | `Ctrl+Alt`, X11 mode only |
 
-What may go wrong on Windows and Linux: the installer does not find the game or its files, the game does not load the mod, the card is hidden behind the game or has a black background, a hotkey is taken by another program.
+What can go wrong on Windows and Linux:
+
+- The installer does not find the game or its files.
+- The game does not load the mod.
+- The card is behind the game or has a black background.
+- Another program uses a hotkey.
 
 **If you try it on Windows or Linux, please [open an issue](https://github.com/IIOTPOT/sts2-hud-advisor/issues/new/choose) and say how it went, also when everything works.** Add the output of `npm run doctor`.
 
@@ -169,7 +174,7 @@ What may go wrong on Windows and Linux: the installer does not find the game or 
    ```bash
    cd sts2-hud-advisor
    ```
-2. Close the game and run the installer. It checks the tools, installs dependencies, finds the game in your Steam libraries, builds the mod, and builds card texts and translated names from your copy of the game. It does not use `sudo` and asks before it installs anything with Homebrew (macOS).
+2. Close the game and run the installer. The installer checks the tools, installs dependencies and finds the game in your Steam libraries. Then it builds the mod, and it builds card texts and translated names from your copy of the game. It does not use `sudo`. On macOS it asks before it installs anything with Homebrew.
 
    macOS, Linux:
    ```bash
@@ -213,12 +218,12 @@ All hotkeys are `Ctrl+Option` plus a key on macOS, `Ctrl+Alt` plus a key on Wind
 
 | Key | Action |
 |---|---|
-| `A` | Refresh; on a screen without mod data, read it by OCR (macOS) |
+| `A` | Refresh. On a screen without mod data, read it by OCR (macOS) |
 | `H` | Hide or show the HUD |
 | `C` | Compact or detailed card |
 | `L` | Language: English or Russian |
-| `M` | Move: left, top center, top right; also resets a position set by mouse |
-| `G` | Move by mouse: drag the whole card; `G` or `Esc` ends it |
+| `M` | Move: left, top center, top right. Also resets a position set by mouse |
+| `G` | Move by mouse: drag the whole card. `G` or `Esc` ends it |
 | `-` `=` | Smaller, larger |
 | `[` `]` | Background more transparent, more solid |
 | `S` | Remember the recommended card as taken (needed only without the mod) |
@@ -227,7 +232,7 @@ All hotkeys are `Ctrl+Option` plus a key on macOS, `Ctrl+Alt` plus a key on Wind
 | `D` | Technical details |
 | `Q` | Quit |
 
-You can also drag the HUD at any time by the strip on its left edge; a double-click there resets the position. Clicks on the rest of the card go to the game. On Linux the strip does not work: use `G`.
+You can also drag the HUD at any time by the strip on its left edge. A double-click there resets the position. Clicks on the rest of the card go to the game. On Linux the strip does not work: use `G`.
 
 ## Settings
 
@@ -238,7 +243,7 @@ Open them with `P` and the keys above, or edit `settings.json` in the project fo
 | `language` | `en`, `ru` | `en` |
 | `overlay.position` | `left`, `top-center`, `top-right` | `left` |
 | `overlay.scale` | 0.7 to 1.6 | 1 |
-| `overlay.opacity` | 0.1 to 1; below 0.86 it matters on macOS only | 0.6 |
+| `overlay.opacity` | 0.1 to 1. Below 0.86 it matters on macOS only | 0.6 |
 | `overlay.compact` | `true`, `false` | `true` |
 | `overlay.eco` | `off`, `on`, `battery`: no background blur, to save power | `off` |
 | `telemetry.enabled` | a local log of card choices, never sent anywhere | `false` |
@@ -318,7 +323,7 @@ Numbers for v0.111.1 from `npm run combat:coverage`:
 | Combat potions (63) | 82.5 % | 100 % |
 | Enemy powers (87) | 100 % | 100 % |
 
-Of 120 monsters, 96 have a fully known move pattern; the other 24 choose moves at random. Random targets and random moves are calculated by their odds. When a plan relies on an estimate, the HUD says so.
+Of 120 monsters, 96 have a fully known move pattern. The other 24 choose moves at random. The HUD calculates random targets and random moves by their odds. When a plan relies on an estimate, the HUD says so.
 
 ## After a game update
 
