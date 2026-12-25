@@ -16,13 +16,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: ubuntu-latest, name: Linux, optional: false }
-          - { os: windows-latest, name: Windows, optional: false }
-          # Optional: GitHub sometimes has no free macOS runner, and that must not turn the run red.
-          # The project is developed on macOS, so the same commands are run there before each release.
-          - { os: macos-latest, name: macOS (optional), optional: true }
+          # macOS is in ci-macos.yml, started by hand: when GitHub has no free macOS runner it cancels the
+          # job, and that turns the whole run red even with continue-on-error.
+          - { os: ubuntu-latest, name: Linux }
+          - { os: windows-latest, name: Windows }
     runs-on: ${{ matrix.os }}
-    continue-on-error: ${{ matrix.optional }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +33,7 @@ jobs:
       # Only committed files and an empty home folder.
       - run: npm run test:clean
       # The installer through its wrapper; it changes nothing.
-      - if: runner.os != 'Windows'
+      - if: runner.os == 'Linux'
         run: ./install.sh --dry-run --skip-mod
       - if: runner.os == 'Windows'
         shell: cmd
@@ -46,6 +44,6 @@ jobs:
         continue-on-error: true
         run: xvfb-run -a npm run smoke:hud
       - name: HUD starts (informative)
-        if: runner.os != 'Linux'
+        if: runner.os == 'Windows'
         continue-on-error: true
         run: npm run smoke:hud

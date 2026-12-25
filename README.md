@@ -2,37 +2,120 @@
 
 **English** · [Русский](README.ru.md)
 
-A small overlay for **Slay the Spire 2** on macOS, with early support for Windows and Linux. It reads what is on the screen and tells you which card to take, how to play the turn, what to buy and where to go, with a short reason.
+[![Release 0.1.0](https://img.shields.io/badge/release-v0.1.0-e2b85c)](https://github.com/IIOTPOT/sts2-hud-advisor/releases) [![Slay the Spire 2 v0.111.1](https://img.shields.io/badge/Slay%20the%20Spire%202-v0.111.1-8a4fff)](#requirements) [![macOS: played, Windows and Linux: tests only](https://img.shields.io/badge/macOS-played%20%C2%B7%20Windows%20%2F%20Linux%20tests%20only-2f6f4f)](#supported-systems) [![MIT license](https://img.shields.io/badge/license-MIT-4c78c8)](LICENSE)
 
-- **Appears by itself** on card rewards, in combat, in shops, at events, rest sites, relic choices and on the map.
-- **Calculates the turn**: energy, block, enemy intents, powers, relics and potions, and shows the HP you will have left.
-- **Explains itself**: a tier, a score and one short reason for each option, based on your deck and on community statistics.
-- **Read-only and offline**: it never plays for you, never changes a save file and makes no network requests while it runs.
-- **Click-through**: the card never blocks a click in the game.
+**A second brain for Slay the Spire 2.** It sees your hand, your deck and the enemy's next move, does the math, and puts the answer on top of the game: *play this, hit that one, you will be left with 56 HP.*
 
-| Combat | Card reward |
+You still press every button and make every call. The arithmetic is on the house.
+
+<img src="docs/images/hud-combat.en.png" width="560" alt="Turn plan in combat: Inflame, then Strike the middle Nibbit, then Strike the right Fuzzy Wurm Crawler; 4 HP lost, 56 left">
+
+- ⚔️ **Plays the turn in its head** before you play it for real: order, targets, lethal, HP after the enemy hits back.
+- 🃏 **Judges every offer against *your* deck**: a tier, a score and a reason you can argue with.
+- 📊 **Backed by 245,000 public runs** from [Spire Codex](https://spire-codex.com) in event and route advice.
+- 🔒 **Read-only and offline.** No clicks, no save edits, no network requests while you play.
+- 👻 **Shows up by itself**, and clicks go straight through it into the game.
+
+## Quick start
+
+With [Node.js](https://nodejs.org) and the [.NET SDK](https://dotnet.microsoft.com/download) installed ([full list](#requirements)) and the game closed:
+
+```bash
+git clone https://github.com/IIOTPOT/sts2-hud-advisor.git && cd sts2-hud-advisor
+```
+```bash
+./install.sh
+```
+```bash
+npm start
+```
+
+Start the game, accept its prompt about mods, and the first advice is waiting at Neow. Windows, Linux and details: [Installation](#installation).
+
+## What you get, screen by screen
+
+### ⚔️ Combat: the whole turn, worked out
+
+Energy, block, draw, powers, relics, potions, orbs, Osty, Doom, forging: the HUD simulates your options and shows the best line it found, card by card and target by target. It knows the move scripts of **120 monsters** and all **89 encounters** of the game version it is built for, so it plans for the hit that comes *next* turn too. If the turn is deadly, survival comes first. If nothing saves you, it says so.
+
+### 🎯 Card choices inside combat: take the right one
+
+Pull a card from the discard pile, put one on top, discard, exhaust, upgrade: each option is put into the fight and the turn is calculated again.
+
+<img src="docs/images/hud-choice.en.png" width="560" alt="Card choice in combat: take Backstab, it gives lethal">
+
+### 🃏 Card rewards: take, or walk away
+
+A tier, a score and one short reason. Your deck, relics, act and HP move the numbers, and **Skip** is a real option.
+
+<img src="docs/images/hud-reward.en.png" width="560" alt="Card reward: Shrug It Off is tier A, Inflame and Anger are tier B, Skip is listed">
+
+### 🔮 Neow and events: gambling with statistics
+
+Options are ranked by how often real runs that took them went on to win, compared with the average pick, with curses, HP cost, locked and deadly options taken into account.
+
+<img src="docs/images/hud-event.en.png" width="560" alt="Neow: Large Capsule is tier A with plus 3.0 points to win rate, Winged Boots is C, Hefty Tablet is D">
+
+### 💰 Shop: spend it like you mean it
+
+What to buy together for the gold you have, card removal included, and what is out of reach.
+
+<img src="docs/images/hud-shop.en.png" width="560" alt="Shop: buy Battle Trance and remove Strike, 18 gold left">
+
+### 🔥 Rest site and 🗺️ map: live to see the boss
+
+Rest or upgrade, and which card. On the map: the route, the HP you can expect at the boss, elites and rests on the way.
+
+| Rest site | Map |
 |---|---|
-| ![Turn plan in combat](docs/images/hud-combat.en.png) | ![Card reward advice](docs/images/hud-reward.en.png) |
-| **Map** | **Shop** |
-| ![Route advice](docs/images/hud-map.en.png) | ![Shop advice](docs/images/hud-shop.en.png) |
+| ![Rest site: rest for 24 HP, the boss is 2 floors away](docs/images/hud-rest.en.png) | ![Map: go left, about 36 HP at the boss](docs/images/hud-map.en.png) |
 
-<sub>Pictures are made from synthetic test data with `scripts/readme-images.js`.</sub>
+### And also
 
-## What it advises on
+- **Potions**: when to drink one in combat, which to swap when the slots are full.
+- **Relics**: relic choices and chests.
+- **Cards from the deck**: what to remove, upgrade, transform or enchant.
+- **Crystal Sphere**: where to click ([how it is calculated](docs/CRYSTAL-SPHERE.md)).
+- **After the run**: `npm run review` finds the card choices where you and the numbers disagreed, and your habits.
 
-| Screen | Advice |
+### English or Russian, one key
+
+`Ctrl+Option+L` switches the HUD at any moment. Card names stay in English, so you can look them up. If your game runs in one of 15 other languages, the HUD adds the name you see in the game.
+
+| English | Русский |
 |---|---|
-| Combat | Order of cards and targets, lethal, HP after the enemy turn, when a potion is worth it |
-| Card reward, card choice | Which card fits this deck, or skip |
-| Relic choice, chest | Which relic fits the deck |
-| Shop | What to buy for your gold, card removal included |
-| Event | Which option, with locked and deadly options taken into account |
-| Rest site | Rest or upgrade, and which card to upgrade |
-| Map | Route: fights, elites and rest sites against your HP |
-| Choosing cards from the deck | What to remove, upgrade, transform or enchant |
-| Crystal Sphere | Where to click ([how it is calculated](docs/CRYSTAL-SPHERE.md)) |
+| ![The same turn plan in English](docs/images/hud-combat.en.png) | ![The same turn plan in Russian](docs/images/hud-combat.ru.png) |
 
-After a run, `npm run review` looks at your card choices in the local run history and points out habits.
+<sub>All pictures are the real HUD drawn from invented game states with `scripts/readme-images.js`, not screenshots of a run. They do not show translated names, because those belong to the game.</sub>
+
+## What it can and cannot do
+
+**It can**
+
+- advise on card rewards, combat, card choices in combat, shops, events, Neow, rest sites, potions, relics, routes, cards from the deck and the Crystal Sphere;
+- show the order of cards, the target of each and the HP you will have left;
+- say when it is not sure: a plan built on an estimate is marked;
+- review your finished runs;
+- speak English and Russian, move wherever you drag it, get smaller, larger, more or less transparent.
+
+**It cannot, and never will**
+
+- play for you: it sends no clicks and no keys to the game;
+- change your saves or the rules of the game;
+- go online while it runs.
+
+**Know before you install**
+
+- **macOS on Apple Silicon is the only system it has been played on.** On Windows and Linux the automatic tests and a trial run of the installer pass, but nobody has checked it with the game yet: see [Supported systems](#supported-systems).
+- **No ready-made app to download.** You need Node.js and the .NET SDK, because the mod is built on your computer.
+- **Mods use separate saves.** Your normal progress is safe, but it is not visible while mods are on: see [Mods and your saves](#mods-and-your-saves).
+- **Single player only.** Co-op is not supported.
+- **Game updates can break it.** The mod may need a rebuild, and new or changed cards can be judged wrong until the data is updated.
+- **It is an advisor, not an oracle.** The plan covers this turn and estimates the next ones. Random targets and draws are averaged.
+- **Big hands take longer.** The heaviest card choice in the tests takes under a second on Apple Silicon; an unusual deck can take longer.
+- **Statistics are not destiny.** They show what players pick and how often they win, not what is best for your exact run. For a rare option there may be no data.
+- **Event options keep the language of the game** when the HUD is in English and the game is not.
+- **OCR mode** (macOS, without the mod) is a fallback and makes mistakes.
 
 ## How it works
 
@@ -235,16 +318,7 @@ Numbers for v0.111.1 from `npm run combat:coverage`:
 | Combat potions (63) | 82.5 % | 100 % |
 | Enemy powers (87) | 100 % | 100 % |
 
-Of 120 monsters, 96 have a fully known move pattern; the other 24 choose moves at random. When a plan relies on an estimate, the HUD says so.
-
-## Limitations
-
-- Single player only. Multiplayer is not supported.
-- Windows and Linux are not tested with the game yet: see [Supported systems](#supported-systems).
-- The plan covers this turn and estimates the next ones. It is not a perfect solver.
-- Community statistics show what players pick and how often they win, not what is best for your run.
-- The game is in early access. After a patch, new or changed cards can be judged wrong until the data is rebuilt.
-- OCR mode is a fallback and makes mistakes.
+Of 120 monsters, 96 have a fully known move pattern; the other 24 choose moves at random. Random targets and random moves are calculated by their odds. When a plan relies on an estimate, the HUD says so.
 
 ## After a game update
 
@@ -263,6 +337,7 @@ npm test
 - [Architecture](docs/architecture.md)
 - [The mod and its JSON](docs/mod.md)
 - [Development, data and game patches](docs/development.md)
+- [Release notes for v0.1.0](docs/release-notes/v0.1.0.md)
 - [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
 ## Thanks

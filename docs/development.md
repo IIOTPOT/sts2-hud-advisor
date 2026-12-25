@@ -31,7 +31,7 @@ If you change a scoring rule on purpose, the golden tests will fail. Check the d
 
 ## Windows and Linux
 
-CI runs `check`, `test:clean`, a dry run of the installer and `smoke:hud` on Linux, Windows and macOS. Linux and Windows must pass; macOS is optional, because GitHub does not always have a free runner. `smoke:hud` does not fail the run yet.
+CI runs `check`, `test:clean`, a dry run of the installer and `smoke:hud` on Linux and Windows for every push and pull request to `main`. The same steps for macOS are in a separate workflow, "CI macOS", started by hand, because GitHub does not always have a free macOS runner. Run `npm run check` and `npm run test:clean` on a Mac before a release. `smoke:hud` does not fail the run yet.
 
 Never start Electron with a replaced `HOME`: macOS would tell the user that the keychain is missing and offer to reset it. Tests with an empty home folder are plain Node only. A script with its own Electron main process calls `disableKeychain(app)` from `src/advisor/no-keychain.js` first; `smoke:hud` checks on macOS that no keychain entry appears.
 

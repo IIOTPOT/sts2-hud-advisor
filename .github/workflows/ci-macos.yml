@@ -1,0 +1,32 @@
+name: CI macOS
+
+# Same steps as ci.yml. Started by hand (Actions → CI macOS → Run workflow), because GitHub does not
+# always have a free macOS runner. The project is developed on macOS, so the same commands are run
+# there before each release.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: macOS
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      # Only committed files and an empty home folder.
+      - run: npm run test:clean
+      # The installer through its wrapper; it changes nothing.
+      - run: ./install.sh --dry-run --skip-mod
+      # The real HUD window with a synthetic game state. Informative for now: runners have no real screen.
+      - name: HUD starts (informative)
+        continue-on-error: true
+        run: npm run smoke:hud
